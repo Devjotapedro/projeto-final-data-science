@@ -1,0 +1,126 @@
+# Registro de decisões
+
+Toda escolha que afeta os resultados fica registrada aqui, com o motivo e a consequência.
+O material da disciplina pede que mudanças de escopo sejam **justificadas e registradas**; este é o lugar.
+
+**Como acrescentar uma decisão:** copie o modelo no fim do arquivo, numere em sequência e faça o commit junto com a mudança no código ou no notebook.
+
+---
+
+## Escopo
+
+### D01 · Trilha A (inferência) como eixo; agrupamento como complemento condicionado
+- **Decisão:** o projeto segue a **Trilha A – Inferência estatística**. O agrupamento dos estados (notebook 04) é complemento exploratório e só entra na entrega **se o professor aprovar o escopo**.
+- **Motivo:** o material da disciplina pede *uma* trilha e diz que agrupamento exige aprovação específica. A proposta original tratava o agrupamento como modelo principal; ajustamos para que o projeto esteja completo mesmo sem ele.
+- **Consequência:** as subperguntas 1 e 2 são respondidas com descrição e inferência; a subpergunta 3 (perfis estaduais) é respondida de forma descritiva e, se aprovado, com o agrupamento.
+
+### D02 · Unidade de observação e período
+- **Decisão:** painel **UF × ano**, 27 UFs, **2014–2023** (270 observações).
+- **Motivo:** é a interseção das fontes: as finanças estaduais (SICONFI/DCA) existem na API desde 2014; o PIB por UF vai até 2023.
+- **Consequência:** as demais tabelas mantêm seus períodos completos (demografia 2000–2070; internações 2008–2025; previdência 1997–2025) e servem de contexto.
+
+### D03 · Idoso = 60 anos ou mais
+- **Motivo:** definição legal brasileira (Lei 10.741/2003) e único corte possível no SIH/SUS, cujas faixas são decenais (60–69, 70–79, 80+).
+- **Consequência:** a população em idade ativa é 15–59. As colunas `pop_65_mais` e `pct_65_mais` existem só para comparação internacional.
+
+### D04 · Previdência como série nacional separada
+- **Decisão:** o RGPS fica em `previdencia_brasil_ano.csv` e **não** entra no painel estadual.
+- **Motivo:** a fonte só existe em nível nacional. Repetir o valor nacional em cada UF criaria 27 observações falsas.
+- **Consequência:** a subpergunta 2 é respondida com análise descritiva e associação entre variações anuais, sem modelo estadual.
+
+## Fontes
+
+### D05 · Gasto em saúde: SICONFI (DCA) no lugar do SIOPS
+- **Decisão:** a despesa em saúde vem da **DCA, Anexo I-E, função 10 – Saúde**, declarada pelos governos estaduais ao Tesouro.
+- **Motivo:** o SIOPS, previsto na proposta, não oferece acesso automatizado; o SICONFI cobre as 27 UFs com o mesmo demonstrativo, traz também as receitas e permite coleta reproduzível. A proposta já previa reduzir o escopo do gasto caso o SIOPS não fosse compatível.
+- **Consequência (limitação):** medimos a despesa do **governo estadual** na função Saúde. Não é o gasto público total em saúde no território (faltam municípios e União) nem o conceito legal de “ações e serviços públicos de saúde” (ASPS). `desp_saude_pct_receita` não é o percentual mínimo constitucional.
+
+### D06 · Internações por local de residência e ano de processamento
+- **Decisão:** SIH/SUS tabulado por **UF de residência** do paciente e pelo **ano de processamento** da AIH.
+- **Motivo:** residência evita atribuir a um estado as internações de pacientes de fora; o ano de processamento é o padrão do TABNET e tem série fechada.
+- **Consequência:** registros com residência ignorada/exterior e com idade ignorada são descartados (volume medido no notebook 01; desprezível).
+
+### D07 · População: Projeções do IBGE, Revisão 2024
+- **Decisão:** uma única fonte de população para todo o período, inclusive como denominador das taxas.
+- **Motivo:** série homogênea por idade simples, já compatibilizada com o Censo 2022. A “população” informada no SICONFI é ignorada.
+- **Consequência:** anos após 2022 são projeção e estão marcados (`populacao_projetada`).
+
+### D08 · Dívida: RGF Anexo 02, posição do 3º quadrimestre
+- **Motivo:** é a posição de 31 de dezembro, comparável entre estados e anos.
+- **Consequência:** disponível só a partir de 2015; `divida_pct_rcl` é ausente em 2014.
+
+## Preparação
+
+### D09 · Valores monetários a preços de 2023 (IPCA)
+- **Decisão:** todo valor em reais é convertido para preços médios de **2023** pelo IPCA médio anual (fluxos mensais do RGPS: IPCA do próprio mês).
+- **Motivo:** tornar comparáveis valores de anos diferentes com um índice único, público e mensal.
+- **Consequência (limitação):** para o PIB, o ideal seria o deflator implícito de cada UF. Como o índice é o mesmo para todas, a comparação do **nível** entre UFs no mesmo ano não é afetada. Já a **variação anual** (`cresc_pib_real_pct`) mede o poder de compra do PIB, não o volume produzido: em 2020 a mediana das UFs é +2,1%, embora a produção do país tenha caído, porque os preços de exportação subiram muito mais que o IPCA. Essa variável não deve ser apresentada como “crescimento econômico” sem a ressalva.
+
+### D10 · Estágio da despesa: empenhada
+- **Decisão:** a despesa **empenhada** é a medida principal; a liquidada é mantida (`desp_saude_liquidada_pc_real`) para análise de sensibilidade.
+- **Motivo:** representa a decisão orçamentária do exercício e está disponível para todas as UFs e anos. Estágios não são misturados.
+
+### D11 · Receita corrente líquida de deduções
+- **Decisão:** `receita_corrente` = receitas correntes brutas − deduções (transferências constitucionais a municípios, FUNDEB e outras).
+- **Motivo:** as deduções passam pelo caixa do estado, mas não estão disponíveis para gasto.
+- **Consequência:** não é idêntica à RCL oficial da LRF (que tem outras exclusões). A dependência de transferências é calculada sobre a receita bruta.
+
+### D12 · Contas da receita identificadas pelo código, não pelo nome
+- **Motivo:** o plano de contas mudou em 2018 (formato do código e nome de rubricas). Os quatro primeiros níveis do código se mantiveram.
+
+### D13 · Valores ausentes não são imputados
+- **Decisão:** ausências permanecem como ausências.
+- **Motivo:** as que existem são estruturais (a fonte não cobre o ano), não aleatórias; imputar inventaria informação.
+- **Consequência:** análises com `divida_pct_rcl` ou com taxas de crescimento fiscais começam em 2015.
+
+### D14 · Valores extremos não são removidos automaticamente
+- **Decisão:** extremos são identificados (`docs/relatorio_qualidade.md`), investigados e mantidos quando legítimos. Análises sensíveis a extremos são apresentadas com e sem eles.
+- **Motivo:** orientação da disciplina; um extremo pode ser erro de registro ou observação legítima.
+
+### D15 · Perfil estadual = média de 2021–2023
+- **Motivo:** reduz o ruído de um único ano (a proposta sugere médias de 3 anos) e usa o período mais recente com todas as fontes.
+- **Consequência:** 2021 ainda carrega efeitos da pandemia sobre internações e gasto.
+
+### D16 · Dados brutos versionados no repositório
+- **Motivo:** são públicos, de licença aberta e pequenos; versioná-los garante que o projeto rode mesmo com os portais fora do ar e fixa a versão usada.
+
+---
+
+## Casos investigados (valores extremos e saltos)
+
+Origem: `docs/relatorio_qualidade.md`, seções 6 e 7. Nenhum valor foi alterado ou excluído; a coluna “Situação” diz o que ainda precisa ser conferido na fonte.
+
+| # | Caso | O que foi visto | Avaliação | Decisão | Situação |
+|---|---|---|---|---|---|
+| C01 | DF – PIB e receita por habitante, todos os anos | 3 a 4 vezes a mediana das UFs | Legítimo: UF-cidade, sede do governo federal | Mantido; análises por postos e refeitas sem o DF | fechado |
+| C02 | DF – despesa em saúde e previdência, 2015–2016 | saúde por habitante +79% em 2015, recuo em 2017; receita e transferências sobem junto | Suspeita de mudança de registro contábil dos repasses da União | Mantido com alerta; fora do perfil 2021–2023 | **conferir na DCA** |
+| C03 | AC, AP, RR, TO – despesa em saúde por habitante | cerca do dobro da mediana, persistente | Legítimo: pouca população, receita por habitante alta | Mantidos | fechado |
+| C04 | MG, RJ, RS, SP – dívida/RCL | 160% a 240% (mediana ~40%) | Legítimo: estados mais endividados | Mantidos | fechado |
+| C05 | AP – internações de idosos, 2023 | dobram (5,3 mil → 10,5 mil) e permanecem | Suspeita de mudança de cobertura/registro no SIH | Mantido com alerta; conferir resultados sem o AP | **conferir no TABNET** |
+| C06 | MT – despesa em saúde, 2016 | −38% e retorno no ano seguinte | Suspeita de registro incompleto | Mantido com alerta | **conferir na DCA** |
+| C07 | Previdência estadual (função 09) – PR 2016, AL 2016, DF, AP, PI, GO | saltos de 40% a 290% em um ano | Mudança de classificação contábil; série não comparável no tempo | Variável só como contexto; **fora** da análise principal e do agrupamento | fechado |
+| C08 | RJ 2014–2017 e RR 2022–2023 – permanência média de idosos | 10–11 dias (mediana 6,5) | Plausível, não confirmado | Mantidos | aberto |
+| C09 | AP – dívida/RCL, 2017 | linha da DCL ausente no RGF | Ausência na fonte | Não imputado (D13) | fechado |
+
+---
+
+## Pendências e melhorias possíveis
+
+- [ ] Aprovação do professor para o agrupamento (D01).
+- [ ] Conferir na fonte os casos C02, C05 e C06 da tabela acima.
+- [ ] Confirmar (antes de ver os resultados finais) a pergunta inferencial principal e o nível de significância do notebook 03.
+- [ ] (Opcional) Quantidade de contribuintes e de benefícios do RGPS (AEPS/BEPS), para a subpergunta 2.
+- [ ] (Opcional) Conferir a despesa em saúde de 2–3 UFs contra o SIOPS, para dimensionar a diferença de conceito (D05).
+- [ ] (Opcional) Índice de volume do PIB das Contas Regionais no lugar do IPCA (D09).
+
+---
+
+## Modelo
+
+```markdown
+### Dxx · Título curto
+- **Decisão:**
+- **Motivo:**
+- **Consequência:**
+- **Data / quem:**
+```
