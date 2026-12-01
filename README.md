@@ -21,7 +21,7 @@ Prof. Dr. André Fonseca · Apresentação: 7 de dezembro de 2026
 |---|---|---|
 | 1 | **Saúde** – como o envelhecimento se relaciona com as internações hospitalares e com o gasto estadual em saúde? | painel UF × ano; descrição e inferência |
 | 2 | **Previdência** – como evoluem as receitas e despesas do RGPS diante da mudança demográfica? | série nacional; descrição |
-| 3 | **Capacidade fiscal** – que características tornam alguns estados mais vulneráveis? | perfis estaduais; descrição (e agrupamento, se aprovado) |
+| 3 | **Capacidade fiscal** – que características tornam alguns estados mais vulneráveis? | perfis estaduais; descrição e agrupamento exploratório |
 
 **Trilha escolhida: A – Inferência estatística.**
 Pergunta inferencial principal: *entre as unidades da federação, a participação de idosos na população está associada à despesa estadual em saúde por habitante?* (correlação de Spearman, teste de permutação e intervalo de confiança por *bootstrap*).
@@ -37,7 +37,7 @@ Pergunta inferencial principal: *entre as unidades da federação, a participaç
 | 3 · Preparação | [`notebooks/01_dados_e_preparacao.ipynb`](notebooks/01_dados_e_preparacao.ipynb), [`docs/decisoes.md`](docs/decisoes.md), [`docs/relatorio_qualidade.md`](docs/relatorio_qualidade.md) | ✅ |
 | 4 · Exploração | [`notebooks/02_exploracao.ipynb`](notebooks/02_exploracao.ipynb) | 🟡 demografia e economia concluídas; saúde, fiscal e previdência com gráficos prontos e interpretação em andamento |
 | 5 · Método · 6 · Resultados | [`notebooks/03_inferencia.ipynb`](notebooks/03_inferencia.ipynb) | 🟡 estrutura e código prontos; decisões e interpretação em andamento |
-| (complementar) Agrupamento | [`notebooks/04_agrupamento.ipynb`](notebooks/04_agrupamento.ipynb) | ⏸️ aguardando aprovação de escopo |
+| (complementar) Agrupamento | [`notebooks/04_agrupamento.ipynb`](notebooks/04_agrupamento.ipynb) | 🟡 escopo aprovado pelo professor; estrutura e código prontos, decisões e interpretação em andamento |
 | 7 · Limitações | seção 8 | 🟡 |
 | 8 · Conclusão · 9 · Contribuições | seções 7 e 9 | ⬜ |
 

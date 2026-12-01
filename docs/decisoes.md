@@ -13,6 +13,7 @@ O material da disciplina pede que mudanças de escopo sejam **justificadas e reg
 - **Decisão:** o projeto segue a **Trilha A – Inferência estatística**. O agrupamento dos estados (notebook 04) é complemento exploratório e só entra na entrega **se o professor aprovar o escopo**.
 - **Motivo:** o material da disciplina pede *uma* trilha e diz que agrupamento exige aprovação específica. A proposta original tratava o agrupamento como modelo principal; ajustamos para que o projeto esteja completo mesmo sem ele.
 - **Consequência:** as subperguntas 1 e 2 são respondidas com descrição e inferência; a subpergunta 3 (perfis estaduais) é respondida de forma descritiva e, se aprovado, com o agrupamento.
+- **Atualização (01/12/2026, João Pedro):** o grupo decidiu **usar o agrupamento** como complemento exploratório da subpergunta 3, e **o professor aprovou a inclusão**. A Trilha A continua sendo o eixo avaliado.
 
 ### D02 · Unidade de observação e período
 - **Decisão:** painel **UF × ano**, 27 UFs, **2014–2023** (270 observações).
@@ -106,7 +107,7 @@ Origem: `docs/relatorio_qualidade.md`, seções 6 e 7. Nenhum valor foi alterado
 
 ## Pendências e melhorias possíveis
 
-- [ ] Aprovação do professor para o agrupamento (D01).
+- [x] Aprovação do professor para o agrupamento (D01) — confirmada em 01/12/2026.
 - [ ] Conferir na fonte os casos C02, C05 e C06 da tabela acima.
 - [ ] Confirmar (antes de ver os resultados finais) a pergunta inferencial principal e o nível de significância do notebook 03.
 - [ ] (Opcional) Quantidade de contribuintes e de benefícios do RGPS (AEPS/BEPS), para a subpergunta 2.
