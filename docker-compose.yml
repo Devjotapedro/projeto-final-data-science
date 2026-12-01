@@ -1,0 +1,20 @@
+# Uso:
+#   docker compose up jupyter                     -> abre o JupyterLab em http://localhost:8888
+#   docker compose run --rm pipeline              -> refaz limpeza + engenharia a partir de data/raw
+#   docker compose run --rm pipeline python -m envelhecimento.pipeline --coletar   -> baixa tudo de novo
+#   docker compose run --rm pipeline pytest       -> roda os testes de qualidade dos dados
+services:
+  jupyter:
+    build: .
+    image: envelhecimento-fiscal:latest
+    ports:
+      - "8888:8888"
+    volumes:
+      - .:/projeto
+
+  pipeline:
+    build: .
+    image: envelhecimento-fiscal:latest
+    volumes:
+      - .:/projeto
+    command: ["python", "-m", "envelhecimento.pipeline"]
