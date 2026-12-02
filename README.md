@@ -8,8 +8,8 @@ Prof. Dr. André Fonseca · Apresentação: 7 de dezembro de 2026
 | Integrante | Frente principal |
 |---|---|
 | João Pedro | Arquitetura do projeto, coleta e preparação dos dados; demografia e economia regional |
-| Lucas | Saúde (internações e gasto) e previdência |
-| Danilo | Inferência estatística; capacidade fiscal e perfis estaduais |
+| Lucas | Saúde (internações e gasto); inferência estatística (associação entre envelhecimento e gasto estadual em saúde) |
+| Danilo | Capacidade fiscal e previdência; agrupamento dos estados por perfil demográfico, econômico e fiscal |
 
 ---
 
@@ -185,4 +185,4 @@ Figuras em [`figures/`](figures/); tabelas e código nos notebooks.
 | Lucas | _a preencher_ |
 | Danilo | _a preencher_ |
 
-A divisão foi ajustada em relação à proposta inicial (que atribuía a integração dos dados a Danilo); o ajuste está registrado aqui conforme pede o material da disciplina. Todos os integrantes revisam as definições, os resultados e as conclusões.
+A divisão foi ajustada em relação à proposta inicial: a integração dos dados, prevista para Danilo, ficou com João Pedro; a inferência passou para Lucas, por ser a continuação da análise de saúde; e Danilo ficou com a capacidade fiscal, a previdência e o agrupamento. O ajuste está registrado aqui conforme pede o material da disciplina. Todos os integrantes revisam as definições, os resultados e as conclusões.
