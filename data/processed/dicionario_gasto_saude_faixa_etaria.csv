@@ -1,0 +1,16 @@
+variavel,unidade,descricao
+"cod_uf, sigla_uf, regiao",Identificador,"Código IBGE (11-53), sigla e macrorregião da UF."
+"ano, faixa_etaria, idoso",Chave temporal/etária,"Ano (2014-2025), faixa etária decenal DATASUS (00 a 80+) e indicador booleano 60+."
+populacao,Pessoas,População residente estimada/projetada pelo IBGE (Revisão 2024).
+valor_sih_real,R$ de 2023,"Valor aprovado das internações hospitalares (SIH/SUS), deflacionado pelo IPCA."
+valor_sia_id_real,R$ de 2023,"Valor ambulatorial (SIA/SUS) com idade identificada (APAC/BPA-I), deflacionado."
+valor_sia_est_real,R$ de 2023,Valor ambulatorial expandido pelo inverso da cobertura anual (100 / pct_sia_identificado).
+valor_af_est_real,R$ de 2023,Despesa estadual com Suporte Profilático e Terapêutico (10.303) rateada (71% 60+ / 29% 0-59).
+gasto_saude_faixa_real,R$ de 2023,Gasto total estimado na faixa: valor_sih_real + valor_sia_est_real + valor_af_est_real.
+gasto_saude_faixa_pc_real,R$ de 2023/hab,Gasto total estimado per capita na faixa etária (gasto_saude_faixa_real / populacao).
+valor_sih_faixa_pc_real,R$ de 2023/hab,Gasto hospitalar SIH per capita na faixa etária.
+valor_sia_faixa_pc_real,R$ de 2023/hab,Gasto ambulatorial SIA expandido per capita na faixa etária.
+valor_af_faixa_pc_real,R$ de 2023/hab,Gasto farmacêutico rateado per capita na faixa etária.
+tx_internacao_faixa,Internações/1.000,Taxa de internação hospitalar SUS por 1.000 habitantes da faixa.
+permanencia_media_faixa,Dias,Tempo médio de permanência hospitalar (dias_permanencia / internacoes).
+tx_mortalidade_hosp_faixa,%,Taxa de mortalidade hospitalar (100 * obitos_hospitalares / internacoes).
