@@ -1,0 +1,1940 @@
+cod_uf,sigla_uf,nome_uf,regiao,ano,subfuncao,desp_subfuncao_real,desp_subfuncao_pc_real,pct_desp_saude
+11,RO,Rondônia,Norte,2014,Assistência hospitalar e ambulatorial,274354962.829432,166.087201,19.176671
+11,RO,Rondônia,Norte,2014,Atenção básica,105673351.695903,63.971838,7.386282
+11,RO,Rondônia,Norte,2014,Demais subfunções,1000038322.039446,605.396615,69.899980
+11,RO,Rondônia,Norte,2014,Suporte profilático e terapêutico,36891471.559526,22.333116,2.578614
+11,RO,Rondônia,Norte,2014,Vigilância em saúde,13712297.385125,8.301060,0.958453
+11,RO,Rondônia,Norte,2015,Assistência hospitalar e ambulatorial,233980088.631754,140.367896,15.328914
+11,RO,Rondônia,Norte,2015,Atenção básica,156487871.164954,93.879242,10.252108
+11,RO,Rondônia,Norte,2015,Demais subfunções,1066048384.300110,639.537193,69.840834
+11,RO,Rondônia,Norte,2015,Suporte profilático e terapêutico,58209614.713464,34.920754,3.813530
+11,RO,Rondônia,Norte,2015,Vigilância em saúde,11671036.002145,7.001616,0.764613
+11,RO,Rondônia,Norte,2016,Administração geral,850563359.163837,506.262401,62.149985
+11,RO,Rondônia,Norte,2016,Assistência hospitalar e ambulatorial,413096243.605490,245.878327,30.184612
+11,RO,Rondônia,Norte,2016,Atenção básica,72943434.245101,43.416540,5.329918
+11,RO,Rondônia,Norte,2016,Demais subfunções,11937717.897833,7.105429,0.872280
+11,RO,Rondônia,Norte,2016,Suporte profilático e terapêutico,13817255.156055,8.224145,1.009616
+11,RO,Rondônia,Norte,2016,Vigilância em saúde,6207671.477990,3.694858,0.453590
+11,RO,Rondônia,Norte,2017,Administração geral,896921778.558701,530.230992,57.943247
+11,RO,Rondônia,Norte,2017,Assistência hospitalar e ambulatorial,503888706.286599,297.882619,32.552390
+11,RO,Rondônia,Norte,2017,Atenção básica,117569961.554590,69.503538,7.595295
+11,RO,Rondônia,Norte,2017,Demais subfunções,9989808.948848,5.905650,0.645365
+11,RO,Rondônia,Norte,2017,Suporte profilático e terapêutico,10567817.551933,6.247350,0.682706
+11,RO,Rondônia,Norte,2017,Vigilância em saúde,8993450.862428,5.316636,0.580998
+11,RO,Rondônia,Norte,2018,Administração geral,757262776.719550,444.953485,52.878338
+11,RO,Rondônia,Norte,2018,Assistência hospitalar e ambulatorial,551694777.817558,324.165563,38.523884
+11,RO,Rondônia,Norte,2018,Atenção básica,97425463.633979,57.245386,6.803050
+11,RO,Rondônia,Norte,2018,Demais subfunções,4223943.839122,2.481911,0.294951
+11,RO,Rondônia,Norte,2018,Suporte profilático e terapêutico,16263229.300924,9.555970,1.135633
+11,RO,Rondônia,Norte,2018,Vigilância em saúde,5214860.584868,3.064155,0.364145
+11,RO,Rondônia,Norte,2019,Administração geral,728940422.352474,425.643728,51.170802
+11,RO,Rondônia,Norte,2019,Assistência hospitalar e ambulatorial,561688079.976655,327.981548,39.429875
+11,RO,Rondônia,Norte,2019,Atenção básica,120553179.245332,70.393551,8.462698
+11,RO,Rondônia,Norte,2019,Demais subfunções,1883091.469261,1.099577,0.132191
+11,RO,Rondônia,Norte,2019,Suporte profilático e terapêutico,7954650.251625,4.644889,0.558408
+11,RO,Rondônia,Norte,2019,Vigilância em saúde,3504704.533240,2.046471,0.246026
+11,RO,Rondônia,Norte,2020,Administração geral,755586179.931008,438.592288,43.283398
+11,RO,Rondônia,Norte,2020,Assistência hospitalar e ambulatorial,913236700.660884,530.103097,52.314333
+11,RO,Rondônia,Norte,2020,Atenção básica,64954909.468942,37.704134,3.720911
+11,RO,Rondônia,Norte,2020,Demais subfunções,295134.876995,0.171316,0.016907
+11,RO,Rondônia,Norte,2020,Suporte profilático e terapêutico,8803551.537459,5.110165,0.504307
+11,RO,Rondônia,Norte,2020,Vigilância em saúde,2795590.338399,1.622746,0.160144
+11,RO,Rondônia,Norte,2021,Administração geral,738500743.341000,426.972335,37.328373
+11,RO,Rondônia,Norte,2021,Assistência hospitalar e ambulatorial,1076543576.122410,622.415520,54.415139
+11,RO,Rondônia,Norte,2021,Atenção básica,123771712.193190,71.559978,6.256184
+11,RO,Rondônia,Norte,2021,Demais subfunções,1255890.943890,0.726107,0.063480
+11,RO,Rondônia,Norte,2021,Suporte profilático e terapêutico,20250172.840950,11.707860,1.023568
+11,RO,Rondônia,Norte,2021,Vigilância em saúde,18067736.653380,10.446061,0.913255
+11,RO,Rondônia,Norte,2022,Administração geral,855358618.204522,493.102127,43.060212
+11,RO,Rondônia,Norte,2022,Assistência hospitalar e ambulatorial,1005609874.083982,579.719848,50.624117
+11,RO,Rondônia,Norte,2022,Atenção básica,99782446.364041,57.523167,5.023219
+11,RO,Rondônia,Norte,2022,Demais subfunções,4571667.280780,2.635501,0.230146
+11,RO,Rondônia,Norte,2022,Suporte profilático e terapêutico,11062348.233185,6.377287,0.556897
+11,RO,Rondônia,Norte,2022,Vigilância em saúde,10039574.527742,5.787673,0.505409
+11,RO,Rondônia,Norte,2023,Administração geral,931852944.350000,535.469195,42.221147
+11,RO,Rondônia,Norte,2023,Assistência hospitalar e ambulatorial,1103654350.190000,634.191167,50.005264
+11,RO,Rondônia,Norte,2023,Atenção básica,113881886.000000,65.439769,5.159853
+11,RO,Rondônia,Norte,2023,Demais subfunções,6695900.510000,3.847655,0.303383
+11,RO,Rondônia,Norte,2023,Suporte profilático e terapêutico,20830820.760000,11.969982,0.943820
+11,RO,Rondônia,Norte,2023,Vigilância em saúde,30160437.380000,17.331045,1.366533
+11,RO,Rondônia,Norte,2024,Administração geral,943204315.750584,540.138433,41.617416
+11,RO,Rondônia,Norte,2024,Assistência hospitalar e ambulatorial,1238298943.422014,709.128277,54.638006
+11,RO,Rondônia,Norte,2024,Atenção básica,50419760.217421,28.873543,2.224693
+11,RO,Rondônia,Norte,2024,Demais subfunções,7512478.468134,4.302120,0.331476
+11,RO,Rondônia,Norte,2024,Suporte profilático e terapêutico,16035430.197024,9.182901,0.707538
+11,RO,Rondônia,Norte,2024,Vigilância em saúde,10898298.483137,6.241055,0.480870
+11,RO,Rondônia,Norte,2025,Administração geral,908347253.456366,518.477841,35.659393
+11,RO,Rondônia,Norte,2025,Assistência hospitalar e ambulatorial,1547185279.703631,883.121824,60.738542
+11,RO,Rondônia,Norte,2025,Atenção básica,52474858.547571,29.952258,2.060029
+11,RO,Rondônia,Norte,2025,Demais subfunções,9399455.299644,5.365139,0.368999
+11,RO,Rondônia,Norte,2025,Suporte profilático e terapêutico,18480077.078971,10.548290,0.725481
+11,RO,Rondônia,Norte,2025,Vigilância em saúde,11400563.020105,6.507356,0.447557
+12,AC,Acre,Norte,2014,Assistência hospitalar e ambulatorial,986021196.136965,1209.061632,73.157673
+12,AC,Acre,Norte,2014,Atenção básica,3808340.211737,4.669796,0.282559
+12,AC,Acre,Norte,2014,Demais subfunções,349815469.063800,428.944594,25.954499
+12,AC,Acre,Norte,2014,Vigilância em saúde,8157830.799347,10.003152,0.605269
+12,AC,Acre,Norte,2015,Assistência hospitalar e ambulatorial,970764901.120537,1174.297702,80.864912
+12,AC,Acre,Norte,2015,Atenção básica,2202065.890760,2.663756,0.183433
+12,AC,Acre,Norte,2015,Demais subfunções,217816670.127978,263.484614,18.144173
+12,AC,Acre,Norte,2015,Vigilância em saúde,9693648.827395,11.726042,0.807483
+12,AC,Acre,Norte,2016,Administração geral,32177569.661797,38.476385,2.916542
+12,AC,Acre,Norte,2016,Assistência hospitalar e ambulatorial,1061658257.989451,1269.479702,96.227615
+12,AC,Acre,Norte,2016,Atenção básica,2396.674111,0.002866,0.000217
+12,AC,Acre,Norte,2016,Demais subfunções,291820.719638,0.348945,0.026450
+12,AC,Acre,Norte,2016,Suporte profilático e terapêutico,982145.083498,1.174402,0.089021
+12,AC,Acre,Norte,2016,Vigilância em saúde,8165963.635093,9.764465,0.740155
+12,AC,Acre,Norte,2017,Administração geral,29104500.507422,34.463752,2.593597
+12,AC,Acre,Norte,2017,Assistência hospitalar e ambulatorial,1081370965.578791,1280.492703,96.364486
+12,AC,Acre,Norte,2017,Atenção básica,1166861.595606,1.381725,0.103983
+12,AC,Acre,Norte,2017,Suporte profilático e terapêutico,1819430.177881,2.154457,0.162135
+12,AC,Acre,Norte,2017,Vigilância em saúde,8705767.377094,10.308832,0.775799
+12,AC,Acre,Norte,2018,Administração geral,22760040.878365,26.729224,1.921186
+12,AC,Acre,Norte,2018,Assistência hospitalar e ambulatorial,1147007878.106926,1347.037569,96.819512
+12,AC,Acre,Norte,2018,Atenção básica,1647391.231861,1.934684,0.139057
+12,AC,Acre,Norte,2018,Suporte profilático e terapêutico,50678.509961,0.059516,0.004278
+12,AC,Acre,Norte,2018,Vigilância em saúde,13220710.210579,15.526304,1.115967
+12,AC,Acre,Norte,2019,Administração geral,24298907.052462,28.323078,2.159581
+12,AC,Acre,Norte,2019,Alimentação e nutrição,41047.124689,0.047845,0.003648
+12,AC,Acre,Norte,2019,Assistência hospitalar e ambulatorial,1084028689.309715,1263.555988,96.343735
+12,AC,Acre,Norte,2019,Atenção básica,8955570.866156,10.438714,0.795932
+12,AC,Acre,Norte,2019,Suporte profilático e terapêutico,1535362.874916,1.789636,0.136456
+12,AC,Acre,Norte,2019,Vigilância em saúde,6308228.228135,7.352942,0.560648
+12,AC,Acre,Norte,2020,Administração geral,860987738.467949,996.909350,61.204725
+12,AC,Acre,Norte,2020,Alimentação e nutrição,6283.019257,0.007275,0.000447
+12,AC,Acre,Norte,2020,Assistência hospitalar e ambulatorial,537418749.689169,622.259473,38.203293
+12,AC,Acre,Norte,2020,Atenção básica,1060247.851136,1.227626,0.075369
+12,AC,Acre,Norte,2020,Demais subfunções,1312071.772974,1.519205,0.093271
+12,AC,Acre,Norte,2020,Suporte profilático e terapêutico,924677.252142,1.070653,0.065732
+12,AC,Acre,Norte,2020,Vigilância em saúde,5024324.763163,5.817500,0.357162
+12,AC,Acre,Norte,2021,Administração geral,829224293.395950,954.946868,57.522104
+12,AC,Acre,Norte,2021,Alimentação e nutrição,23449.273650,0.027005,0.001627
+12,AC,Acre,Norte,2021,Assistência hospitalar e ambulatorial,596761364.304450,687.239147,41.396483
+12,AC,Acre,Norte,2021,Atenção básica,7286934.227220,8.391740,0.505484
+12,AC,Acre,Norte,2021,Demais subfunções,234659.351610,0.270237,0.016278
+12,AC,Acre,Norte,2021,Suporte profilático e terapêutico,940570.242300,1.083174,0.065246
+12,AC,Acre,Norte,2021,Vigilância em saúde,7103764.602450,8.180800,0.492778
+12,AC,Acre,Norte,2022,Administração geral,620387.828297,0.710992,0.040099
+12,AC,Acre,Norte,2022,Alimentação e nutrição,15444.730269,0.017700,0.000998
+12,AC,Acre,Norte,2022,Assistência hospitalar e ambulatorial,1532729416.674541,1756.577057,99.068077
+12,AC,Acre,Norte,2022,Atenção básica,3649983.582600,4.183046,0.235917
+12,AC,Acre,Norte,2022,Demais subfunções,1553373.398385,1.780236,0.100402
+12,AC,Acre,Norte,2022,Suporte profilático e terapêutico,2473883.054324,2.835182,0.159900
+12,AC,Acre,Norte,2022,Vigilância em saúde,6105148.357081,6.996775,0.394607
+12,AC,Acre,Norte,2023,Administração geral,952573.840000,1.086691,0.054510
+12,AC,Acre,Norte,2023,Alimentação e nutrição,8983.440000,0.010248,0.000514
+12,AC,Acre,Norte,2023,Assistência hospitalar e ambulatorial,1732032018.450000,1975.892750,99.114286
+12,AC,Acre,Norte,2023,Atenção básica,5015206.700000,5.721321,0.286992
+12,AC,Acre,Norte,2023,Demais subfunções,1269503.300000,1.448242,0.072646
+12,AC,Acre,Norte,2023,Suporte profilático e terapêutico,2796049.020000,3.189718,0.160002
+12,AC,Acre,Norte,2023,Vigilância em saúde,5435624.620000,6.200931,0.311050
+12,AC,Acre,Norte,2024,Assistência hospitalar e ambulatorial,1968319273.229240,2235.123762,98.563998
+12,AC,Acre,Norte,2024,Atenção básica,19042129.449841,21.623279,0.953539
+12,AC,Acre,Norte,2024,Demais subfunções,795494.896273,0.903324,0.039835
+12,AC,Acre,Norte,2024,Suporte profilático e terapêutico,2407903.231398,2.734293,0.120576
+12,AC,Acre,Norte,2024,Vigilância em saúde,6431371.777916,7.303140,0.322052
+12,AC,Acre,Norte,2025,Assistência hospitalar e ambulatorial,2016810573.469278,2280.500257,98.224626
+12,AC,Acre,Norte,2025,Atenção básica,15546165.293748,17.578762,0.757144
+12,AC,Acre,Norte,2025,Demais subfunções,5517660.793464,6.239072,0.268726
+12,AC,Acre,Norte,2025,Suporte profilático e terapêutico,5203777.843329,5.884150,0.253439
+12,AC,Acre,Norte,2025,Vigilância em saúde,10185504.312993,11.517217,0.496064
+13,AM,Amazonas,Norte,2014,Assistência hospitalar e ambulatorial,1175959753.876590,309.620918,27.176501
+13,AM,Amazonas,Norte,2014,Atenção básica,5254149.428375,1.383376,0.121424
+13,AM,Amazonas,Norte,2014,Demais subfunções,2716621665.096348,715.265035,62.781292
+13,AM,Amazonas,Norte,2014,Suporte profilático e terapêutico,403566748.786061,106.255939,9.326452
+13,AM,Amazonas,Norte,2014,Vigilância em saúde,25717433.990752,6.771197,0.594331
+13,AM,Amazonas,Norte,2015,Assistência hospitalar e ambulatorial,1154418274.985829,299.141065,29.089675
+13,AM,Amazonas,Norte,2015,Atenção básica,3704913.870627,0.960044,0.093358
+13,AM,Amazonas,Norte,2015,Demais subfunções,2366112586.412116,613.123903,59.622624
+13,AM,Amazonas,Norte,2015,Suporte profilático e terapêutico,407132619.056008,105.499097,10.259155
+13,AM,Amazonas,Norte,2015,Vigilância em saúde,37112712.413368,9.616910,0.935187
+13,AM,Amazonas,Norte,2016,Administração geral,1284905769.584147,328.237094,33.234823
+13,AM,Amazonas,Norte,2016,Assistência hospitalar e ambulatorial,2043596905.796912,522.049419,52.858803
+13,AM,Amazonas,Norte,2016,Atenção básica,2567333.950253,0.655841,0.066406
+13,AM,Amazonas,Norte,2016,Demais subfunções,48570486.510668,12.407630,1.256303
+13,AM,Amazonas,Norte,2016,Suporte profilático e terapêutico,452492825.549117,115.592080,11.703986
+13,AM,Amazonas,Norte,2016,Vigilância em saúde,34009650.072231,8.687975,0.879679
+13,AM,Amazonas,Norte,2017,Administração geral,1171649571.174754,295.398764,35.818190
+13,AM,Amazonas,Norte,2017,Assistência hospitalar e ambulatorial,1702785625.992738,429.309908,52.055410
+13,AM,Amazonas,Norte,2017,Atenção básica,1535904.765494,0.387236,0.046954
+13,AM,Amazonas,Norte,2017,Demais subfunções,31706349.409752,7.993872,0.969286
+13,AM,Amazonas,Norte,2017,Suporte profilático e terapêutico,329191268.815347,82.996398,10.063619
+13,AM,Amazonas,Norte,2017,Vigilância em saúde,34233427.410074,8.631004,1.046541
+13,AM,Amazonas,Norte,2018,Administração geral,1309404843.493947,325.845560,36.318528
+13,AM,Amazonas,Norte,2018,Assistência hospitalar e ambulatorial,1814854060.115021,451.626661,50.338006
+13,AM,Amazonas,Norte,2018,Atenção básica,325056.851167,0.080890,0.009016
+13,AM,Amazonas,Norte,2018,Demais subfunções,43526598.009755,10.831599,1.207283
+13,AM,Amazonas,Norte,2018,Suporte profilático e terapêutico,404092927.028081,100.558576,11.208192
+13,AM,Amazonas,Norte,2018,Vigilância em saúde,33132151.068948,8.244940,0.918975
+13,AM,Amazonas,Norte,2019,Administração geral,1386479403.907744,340.384016,37.412750
+13,AM,Amazonas,Norte,2019,Assistência hospitalar e ambulatorial,1791682106.260074,439.862250,48.346737
+13,AM,Amazonas,Norte,2019,Atenção básica,2280761.112077,0.559932,0.061544
+13,AM,Amazonas,Norte,2019,Demais subfunções,13638190.588517,3.348208,0.368013
+13,AM,Amazonas,Norte,2019,Suporte profilático e terapêutico,484088580.027804,118.844906,13.062643
+13,AM,Amazonas,Norte,2019,Vigilância em saúde,27731728.462027,6.808206,0.748313
+13,AM,Amazonas,Norte,2020,Administração geral,1814843359.743877,440.364920,39.596995
+13,AM,Amazonas,Norte,2020,Assistência hospitalar e ambulatorial,2310414138.957128,560.613308,50.409561
+13,AM,Amazonas,Norte,2020,Atenção básica,41007.136041,0.009950,0.000895
+13,AM,Amazonas,Norte,2020,Demais subfunções,28033875.657919,6.802315,0.611655
+13,AM,Amazonas,Norte,2020,Suporte profilático e terapêutico,411349127.198750,99.812320,8.974984
+13,AM,Amazonas,Norte,2020,Vigilância em saúde,18604033.105035,4.514199,0.405910
+13,AM,Amazonas,Norte,2021,Administração geral,2111884093.889100,507.662859,44.540799
+13,AM,Amazonas,Norte,2021,Assistência hospitalar e ambulatorial,2172739078.359990,522.291416,45.824264
+13,AM,Amazonas,Norte,2021,Demais subfunções,38310793.062030,9.209296,0.807996
+13,AM,Amazonas,Norte,2021,Suporte profilático e terapêutico,410882241.289500,98.769461,8.665733
+13,AM,Amazonas,Norte,2021,Vigilância em saúde,7643637.026640,1.837407,0.161209
+13,AM,Amazonas,Norte,2022,Administração geral,1825590193.814821,434.685963,40.791942
+13,AM,Amazonas,Norte,2022,Assistência hospitalar e ambulatorial,2063890015.755556,491.426839,46.116638
+13,AM,Amazonas,Norte,2022,Atenção básica,12287.656128,0.002926,0.000275
+13,AM,Amazonas,Norte,2022,Demais subfunções,81114685.051832,19.313981,1.812469
+13,AM,Amazonas,Norte,2022,Suporte profilático e terapêutico,484763803.167732,115.425697,10.831816
+13,AM,Amazonas,Norte,2022,Vigilância em saúde,19998678.201693,4.761827,0.446861
+13,AM,Amazonas,Norte,2023,Administração geral,1739439001.690000,410.189807,37.462744
+13,AM,Amazonas,Norte,2023,Assistência hospitalar e ambulatorial,2281802079.690000,538.088404,49.143757
+13,AM,Amazonas,Norte,2023,Demais subfunções,116310969.250000,27.428139,2.505019
+13,AM,Amazonas,Norte,2023,Suporte profilático e terapêutico,487728319.150000,115.014775,10.504330
+13,AM,Amazonas,Norte,2023,Vigilância em saúde,17836491.030000,4.206153,0.384149
+13,AM,Amazonas,Norte,2024,Administração geral,1771036096.258209,413.676626,35.782608
+13,AM,Amazonas,Norte,2024,Assistência hospitalar e ambulatorial,2543803359.722063,594.178738,51.395858
+13,AM,Amazonas,Norte,2024,Demais subfunções,131616055.977902,30.742731,2.659215
+13,AM,Amazonas,Norte,2024,Suporte profilático e terapêutico,492595281.371727,115.059854,9.952561
+13,AM,Amazonas,Norte,2024,Vigilância em saúde,10381852.358532,2.424981,0.209758
+13,AM,Amazonas,Norte,2025,Administração geral,1700023930.411091,393.376906,34.634607
+13,AM,Amazonas,Norte,2025,Assistência hospitalar e ambulatorial,2692523971.216764,623.036376,54.854822
+13,AM,Amazonas,Norte,2025,Atenção básica,4113171.426408,0.951767,0.083798
+13,AM,Amazonas,Norte,2025,Demais subfunções,124148073.734744,28.727234,2.529270
+13,AM,Amazonas,Norte,2025,Suporte profilático e terapêutico,379203342.629634,87.745728,7.725514
+13,AM,Amazonas,Norte,2025,Vigilância em saúde,8441995.917500,1.953435,0.171989
+14,RR,Roraima,Norte,2014,Assistência hospitalar e ambulatorial,308461389.502579,592.546597,50.993967
+14,RR,Roraima,Norte,2014,Atenção básica,227883.807549,0.437759,0.037673
+14,RR,Roraima,Norte,2014,Demais subfunções,286991260.484630,551.303017,47.444586
+14,RR,Roraima,Norte,2014,Vigilância em saúde,9217278.810922,17.706162,1.523775
+14,RR,Roraima,Norte,2015,Assistência hospitalar e ambulatorial,389083422.492285,728.102516,49.275052
+14,RR,Roraima,Norte,2015,Atenção básica,726043.758069,1.358666,0.091949
+14,RR,Roraima,Norte,2015,Demais subfunções,390280333.475088,730.342328,49.426634
+14,RR,Roraima,Norte,2015,Vigilância em saúde,9525643.705684,17.825599,1.206365
+14,RR,Roraima,Norte,2016,Administração geral,394337770.580579,719.288643,47.435707
+14,RR,Roraima,Norte,2016,Assistência hospitalar e ambulatorial,424552838.719394,774.402195,51.070340
+14,RR,Roraima,Norte,2016,Atenção básica,772196.402984,1.408519,0.092889
+14,RR,Roraima,Norte,2016,Demais subfunções,2350260.540183,4.286974,0.282718
+14,RR,Roraima,Norte,2016,Vigilância em saúde,9296922.482168,16.957977,1.118346
+14,RR,Roraima,Norte,2017,Administração geral,384486979.581169,681.698790,41.007850
+14,RR,Roraima,Norte,2017,Assistência hospitalar e ambulatorial,542614862.839831,962.060915,57.873141
+14,RR,Roraima,Norte,2017,Atenção básica,2270280.899833,4.025228,0.242139
+14,RR,Roraima,Norte,2017,Demais subfunções,3806359.561243,6.748709,0.405971
+14,RR,Roraima,Norte,2017,Vigilância em saúde,4415113.984337,7.828036,0.470898
+14,RR,Roraima,Norte,2018,Administração geral,481084223.845898,818.870945,51.777652
+14,RR,Roraima,Norte,2018,Assistência hospitalar e ambulatorial,441367133.988535,751.267043,47.503021
+14,RR,Roraima,Norte,2018,Atenção básica,277522.286247,0.472381,0.029869
+14,RR,Roraima,Norte,2018,Demais subfunções,197132.608994,0.335547,0.021217
+14,RR,Roraima,Norte,2018,Vigilância em saúde,6208866.459592,10.568337,0.668242
+14,RR,Roraima,Norte,2019,Administração geral,514283370.521417,832.005453,53.502294
+14,RR,Roraima,Norte,2019,Assistência hospitalar e ambulatorial,443210065.208301,717.023361,46.108346
+14,RR,Roraima,Norte,2019,Atenção básica,432670.627221,0.699973,0.045012
+14,RR,Roraima,Norte,2019,Demais subfunções,302752.810417,0.489792,0.031496
+14,RR,Roraima,Norte,2019,Vigilância em saúde,3007243.966301,4.865107,0.312852
+14,RR,Roraima,Norte,2020,Administração geral,471940729.141144,736.285704,44.636274
+14,RR,Roraima,Norte,2020,Assistência hospitalar e ambulatorial,578433372.086640,902.427352,54.708375
+14,RR,Roraima,Norte,2020,Atenção básica,2253104.656618,3.515121,0.213099
+14,RR,Roraima,Norte,2020,Demais subfunções,654216.693941,1.020659,0.061876
+14,RR,Roraima,Norte,2020,Vigilância em saúde,4021717.832780,6.274375,0.380375
+14,RR,Roraima,Norte,2021,Administração geral,758831822.476830,1158.571393,54.949372
+14,RR,Roraima,Norte,2021,Assistência hospitalar e ambulatorial,607603226.453550,927.678170,43.998439
+14,RR,Roraima,Norte,2021,Atenção básica,9637810.701480,14.714844,0.697904
+14,RR,Roraima,Norte,2021,Demais subfunções,560778.660000,0.856187,0.040608
+14,RR,Roraima,Norte,2021,Vigilância em saúde,4331785.234050,6.613695,0.313678
+14,RR,Roraima,Norte,2022,Administração geral,973519884.512788,1445.669887,63.646121
+14,RR,Roraima,Norte,2022,Assistência hospitalar e ambulatorial,524240633.727085,778.493495,34.273448
+14,RR,Roraima,Norte,2022,Atenção básica,13857387.452917,20.578119,0.905959
+14,RR,Roraima,Norte,2022,Demais subfunções,8837786.742190,13.124048,0.577791
+14,RR,Roraima,Norte,2022,Vigilância em saúde,9126738.747345,13.553140,0.596682
+14,RR,Roraima,Norte,2023,Administração geral,1003754850.590000,1443.690725,71.572155
+14,RR,Roraima,Norte,2023,Assistência hospitalar e ambulatorial,374787888.640000,539.053733,26.724032
+14,RR,Roraima,Norte,2023,Atenção básica,9516648.410000,13.687702,0.678579
+14,RR,Roraima,Norte,2023,Demais subfunções,11975841.830000,17.224735,0.853930
+14,RR,Roraima,Norte,2023,Vigilância em saúde,2402426.760000,3.455387,0.171304
+14,RR,Roraima,Norte,2024,Administração geral,1005528083.976394,1402.815156,65.318873
+14,RR,Roraima,Norte,2024,Assistência hospitalar e ambulatorial,468710148.880240,653.898893,30.447303
+14,RR,Roraima,Norte,2024,Atenção básica,13220362.052027,18.443766,0.858792
+14,RR,Roraima,Norte,2024,Demais subfunções,46726288.015013,65.187980,3.035329
+14,RR,Roraima,Norte,2024,Vigilância em saúde,5229440.135580,7.295607,0.339703
+14,RR,Roraima,Norte,2025,Administração geral,961520777.133964,1301.512208,62.755821
+14,RR,Roraima,Norte,2025,Assistência hospitalar e ambulatorial,512295881.492465,693.442471,33.436146
+14,RR,Roraima,Norte,2025,Atenção básica,26332368.264836,35.643430,1.718641
+14,RR,Roraima,Norte,2025,Demais subfunções,26534586.291200,35.917152,1.731840
+14,RR,Roraima,Norte,2025,Vigilância em saúde,5478276.955218,7.415382,0.357552
+15,PA,Pará,Norte,2014,Alimentação e nutrição,172216.999501,0.021401,0.005033
+15,PA,Pará,Norte,2014,Assistência hospitalar e ambulatorial,1628017636.148592,202.308332,47.581323
+15,PA,Pará,Norte,2014,Atenção básica,28510970.663452,3.542963,0.833277
+15,PA,Pará,Norte,2014,Demais subfunções,1630957738.629785,202.673689,47.667252
+15,PA,Pará,Norte,2014,Suporte profilático e terapêutico,90888029.824195,11.294353,2.656343
+15,PA,Pará,Norte,2014,Vigilância em saúde,43001034.016003,5.343595,1.256771
+15,PA,Pará,Norte,2015,Alimentação e nutrição,158840.156468,0.019534,0.004685
+15,PA,Pará,Norte,2015,Assistência hospitalar e ambulatorial,1604585122.378596,197.331744,47.332155
+15,PA,Pará,Norte,2015,Atenção básica,45066443.152464,5.542267,1.329373
+15,PA,Pará,Norte,2015,Demais subfunções,1595083322.616856,196.163214,47.051871
+15,PA,Pará,Norte,2015,Suporte profilático e terapêutico,108484247.331963,13.341384,3.200075
+15,PA,Pará,Norte,2015,Vigilância em saúde,36674969.204278,4.510285,1.081841
+15,PA,Pará,Norte,2016,Administração geral,1395135069.050809,169.976117,41.707826
+15,PA,Pará,Norte,2016,Assistência hospitalar e ambulatorial,1698588052.098931,206.947275,50.779610
+15,PA,Pará,Norte,2016,Atenção básica,29092083.651720,3.544431,0.869713
+15,PA,Pará,Norte,2016,Demais subfunções,114677327.369215,13.971699,3.428300
+15,PA,Pará,Norte,2016,Suporte profilático e terapêutico,67489557.707241,8.222582,2.017613
+15,PA,Pará,Norte,2016,Vigilância em saúde,40037804.889013,4.878001,1.196938
+15,PA,Pará,Norte,2017,Administração geral,1375759499.689080,166.238009,39.047809
+15,PA,Pará,Norte,2017,Assistência hospitalar e ambulatorial,1888047474.719599,228.139623,53.587940
+15,PA,Pará,Norte,2017,Atenção básica,18610908.868220,2.248824,0.528228
+15,PA,Pará,Norte,2017,Demais subfunções,132881943.195363,16.056607,3.771552
+15,PA,Pará,Norte,2017,Suporte profilático e terapêutico,56023510.345421,6.769524,1.590100
+15,PA,Pará,Norte,2017,Vigilância em saúde,51946048.371227,6.276829,1.474371
+15,PA,Pará,Norte,2018,Administração geral,1392156043.340200,166.935854,34.111994
+15,PA,Pará,Norte,2018,Assistência hospitalar e ambulatorial,2410889393.900936,289.093943,59.074014
+15,PA,Pará,Norte,2018,Atenção básica,50996475.553790,6.115076,1.249566
+15,PA,Pará,Norte,2018,Demais subfunções,133871014.694752,16.052706,3.280241
+15,PA,Pará,Norte,2018,Suporte profilático e terapêutico,50331333.450101,6.035318,1.233268
+15,PA,Pará,Norte,2018,Vigilância em saúde,42889264.030906,5.142926,1.050915
+15,PA,Pará,Norte,2019,Administração geral,1377210969.962843,163.867266,38.125683
+15,PA,Pará,Norte,2019,Assistência hospitalar e ambulatorial,2006967454.450748,238.798759,55.559392
+15,PA,Pará,Norte,2019,Atenção básica,8132906.718840,0.967693,0.225145
+15,PA,Pará,Norte,2019,Demais subfunções,141006176.881791,16.777601,3.903510
+15,PA,Pará,Norte,2019,Suporte profilático e terapêutico,44845797.283626,5.335971,1.241478
+15,PA,Pará,Norte,2019,Vigilância em saúde,34128666.590528,4.060795,0.944793
+15,PA,Pará,Norte,2020,Administração geral,1412191851.246481,166.823369,29.744219
+15,PA,Pará,Norte,2020,Assistência hospitalar e ambulatorial,3091538168.467157,365.205912,65.115366
+15,PA,Pará,Norte,2020,Atenção básica,66063554.257763,7.804141,1.391460
+15,PA,Pará,Norte,2020,Demais subfunções,144150287.729092,17.028590,3.036158
+15,PA,Pará,Norte,2020,Vigilância em saúde,33842073.065174,3.997792,0.712797
+15,PA,Pará,Norte,2021,Administração geral,1377229995.718650,161.643810,27.844790
+15,PA,Pará,Norte,2021,Assistência hospitalar e ambulatorial,3302204708.535210,387.575752,66.763864
+15,PA,Pará,Norte,2021,Atenção básica,91830601.001880,10.778046,1.856628
+15,PA,Pará,Norte,2021,Demais subfunções,138646061.563050,16.272720,2.803141
+15,PA,Pará,Norte,2021,Vigilância em saúde,36184466.744460,4.246927,0.731576
+15,PA,Pará,Norte,2022,Administração geral,1489065107.025435,173.752309,28.718656
+15,PA,Pará,Norte,2022,Assistência hospitalar e ambulatorial,3329011175.920528,388.447339,64.204532
+15,PA,Pará,Norte,2022,Atenção básica,120002819.873793,14.002589,2.314418
+15,PA,Pará,Norte,2022,Demais subfunções,206566384.117880,24.103302,3.983915
+15,PA,Pará,Norte,2022,Vigilância em saúde,40364156.128060,4.709912,0.778478
+15,PA,Pará,Norte,2023,Administração geral,1562278278.140000,181.320395,28.421283
+15,PA,Pará,Norte,2023,Assistência hospitalar e ambulatorial,3569505124.870000,414.282197,64.937161
+15,PA,Pará,Norte,2023,Atenção básica,110421072.630000,12.815638,2.008803
+15,PA,Pará,Norte,2023,Demais subfunções,216792153.300000,25.161227,3.943927
+15,PA,Pará,Norte,2023,Vigilância em saúde,37863839.910000,4.394535,0.688827
+15,PA,Pará,Norte,2024,Administração geral,1668168913.262544,192.533472,29.486608
+15,PA,Pará,Norte,2024,Assistência hospitalar e ambulatorial,3533948785.174965,407.874420,62.466194
+15,PA,Pará,Norte,2024,Atenção básica,112089550.234698,12.936933,1.981299
+15,PA,Pará,Norte,2024,Demais subfunções,256549205.938562,29.609897,4.534772
+15,PA,Pará,Norte,2024,Suporte profilático e terapêutico,53839282.650981,6.213917,0.951665
+15,PA,Pará,Norte,2024,Vigilância em saúde,32782401.627432,3.783615,0.579463
+15,PA,Pará,Norte,2025,Administração geral,1586358640.621637,182.105722,26.503754
+15,PA,Pará,Norte,2025,Assistência hospitalar e ambulatorial,3889481381.960480,446.492236,64.982693
+15,PA,Pará,Norte,2025,Atenção básica,116564584.397975,13.381008,1.947478
+15,PA,Pará,Norte,2025,Demais subfunções,283043640.097127,32.491938,4.728892
+15,PA,Pará,Norte,2025,Suporte profilático e terapêutico,75573832.861535,8.675483,1.262634
+15,PA,Pará,Norte,2025,Vigilância em saúde,34389105.283372,3.947690,0.574549
+16,AP,Amapá,Norte,2014,Assistência hospitalar e ambulatorial,325809084.984423,442.745769,31.288399
+16,AP,Amapá,Norte,2014,Atenção básica,6094045.055178,8.281269,0.585229
+16,AP,Amapá,Norte,2014,Demais subfunções,700765813.284467,952.278845,67.296589
+16,AP,Amapá,Norte,2014,Vigilância em saúde,8640616.225694,11.741834,0.829784
+16,AP,Amapá,Norte,2015,Assistência hospitalar e ambulatorial,322315554.002319,431.451113,34.782492
+16,AP,Amapá,Norte,2015,Atenção básica,2501833.487751,3.348951,0.269984
+16,AP,Amapá,Norte,2015,Demais subfunções,597735059.469439,800.127246,64.504224
+16,AP,Amapá,Norte,2015,Vigilância em saúde,4107885.347910,5.498809,0.443300
+16,AP,Amapá,Norte,2016,Administração geral,688157427.299808,909.121138,68.528771
+16,AP,Amapá,Norte,2016,Assistência hospitalar e ambulatorial,299795139.026212,396.057773,29.854495
+16,AP,Amapá,Norte,2016,Atenção básica,10113477.026464,13.360861,1.007130
+16,AP,Amapá,Norte,2016,Demais subfunções,59600.408781,0.078738,0.005935
+16,AP,Amapá,Norte,2016,Vigilância em saúde,6061965.914919,8.008431,0.603669
+16,AP,Amapá,Norte,2017,Administração geral,598238385.088172,781.440969,65.100665
+16,AP,Amapá,Norte,2017,Assistência hospitalar e ambulatorial,308784020.418206,403.345038,33.602065
+16,AP,Amapá,Norte,2017,Atenção básica,4237953.052010,5.535770,0.461177
+16,AP,Amapá,Norte,2017,Demais subfunções,73693.989348,0.096262,0.008019
+16,AP,Amapá,Norte,2017,Vigilância em saúde,7609529.546882,9.939847,0.828074
+16,AP,Amapá,Norte,2018,Administração geral,673516182.744682,871.545196,68.394223
+16,AP,Amapá,Norte,2018,Assistência hospitalar e ambulatorial,307026911.082073,397.299777,31.177969
+16,AP,Amapá,Norte,2018,Atenção básica,168533.269429,0.218086,0.017114
+16,AP,Amapá,Norte,2018,Demais subfunções,5486.377464,0.007099,0.000557
+16,AP,Amapá,Norte,2018,Vigilância em saúde,4038845.555889,5.226358,0.410137
+16,AP,Amapá,Norte,2019,Administração geral,676087257.699522,867.370126,67.376738
+16,AP,Amapá,Norte,2019,Assistência hospitalar e ambulatorial,319051206.638821,409.319185,31.795644
+16,AP,Amapá,Norte,2019,Atenção básica,3022138.737816,3.877181,0.301177
+16,AP,Amapá,Norte,2019,Demais subfunções,60381.294431,0.077465,0.006017
+16,AP,Amapá,Norte,2019,Vigilância em saúde,5222159.215346,6.699645,0.520424
+16,AP,Amapá,Norte,2020,Administração geral,857234201.414018,1091.277135,59.430741
+16,AP,Amapá,Norte,2020,Assistência hospitalar e ambulatorial,569820240.027178,725.393128,39.504769
+16,AP,Amapá,Norte,2020,Atenção básica,10673462.888419,13.587542,0.739975
+16,AP,Amapá,Norte,2020,Demais subfunções,247006.635062,0.314445,0.017125
+16,AP,Amapá,Norte,2020,Vigilância em saúde,4433827.683604,5.644356,0.307391
+16,AP,Amapá,Norte,2021,Administração geral,1019875701.809160,1289.560120,63.927509
+16,AP,Amapá,Norte,2021,Assistência hospitalar e ambulatorial,547858091.290770,692.727501,34.340658
+16,AP,Amapá,Norte,2021,Atenção básica,17081752.837950,21.598659,1.070713
+16,AP,Amapá,Norte,2021,Demais subfunções,591012.930240,0.747294,0.037046
+16,AP,Amapá,Norte,2021,Vigilância em saúde,9956247.895440,12.588966,0.624074
+16,AP,Amapá,Norte,2022,Administração geral,791614213.325308,995.169083,55.087268
+16,AP,Amapá,Norte,2022,Assistência hospitalar e ambulatorial,629920348.218454,791.897423,43.835230
+16,AP,Amapá,Norte,2022,Atenção básica,8205653.408231,10.315647,0.571019
+16,AP,Amapá,Norte,2022,Demais subfunções,198072.404206,0.249005,0.013784
+16,AP,Amapá,Norte,2022,Vigilância em saúde,7080190.522139,8.900783,0.492700
+16,AP,Amapá,Norte,2023,Administração geral,1061058704.670000,1327.777297,58.219274
+16,AP,Amapá,Norte,2023,Assistência hospitalar e ambulatorial,734595180.920000,919.250556,40.306533
+16,AP,Amapá,Norte,2023,Atenção básica,22187029.800000,27.764189,1.217381
+16,AP,Amapá,Norte,2023,Demais subfunções,641756.730000,0.803075,0.035213
+16,AP,Amapá,Norte,2023,Vigilância em saúde,4038698.300000,5.053907,0.221600
+16,AP,Amapá,Norte,2024,Administração geral,1095401435.342394,1364.413244,53.406374
+16,AP,Amapá,Norte,2024,Assistência hospitalar e ambulatorial,662514841.872740,825.217126,32.300958
+16,AP,Amapá,Norte,2024,Demais subfunções,234721395.001631,292.364945,11.443858
+16,AP,Amapá,Norte,2024,Suporte profilático e terapêutico,56843155.122492,70.802859,2.771392
+16,AP,Amapá,Norte,2024,Vigilância em saúde,1587897.420808,1.977858,0.077418
+16,AP,Amapá,Norte,2025,Administração geral,1030579238.827372,1277.814651,48.454400
+16,AP,Amapá,Norte,2025,Assistência hospitalar e ambulatorial,899481643.711956,1115.266812,42.290628
+16,AP,Amapá,Norte,2025,Demais subfunções,142137180.870052,176.235815,6.682816
+16,AP,Amapá,Norte,2025,Suporte profilático e terapêutico,51626129.488703,64.011211,2.427288
+16,AP,Amapá,Norte,2025,Vigilância em saúde,3081200.561271,3.820379,0.144868
+17,TO,Tocantins,Norte,2014,Assistência hospitalar e ambulatorial,2016367208.218507,1384.667876,88.579814
+17,TO,Tocantins,Norte,2014,Atenção básica,53524159.566683,36.755797,2.351338
+17,TO,Tocantins,Norte,2014,Demais subfunções,122996960.816120,84.463752,5.403305
+17,TO,Tocantins,Norte,2014,Suporte profilático e terapêutico,14990440.543380,10.294148,0.658536
+17,TO,Tocantins,Norte,2014,Vigilância em saúde,68449353.193686,47.005139,3.007007
+17,TO,Tocantins,Norte,2015,Assistência hospitalar e ambulatorial,1700921342.752186,1155.975837,89.440623
+17,TO,Tocantins,Norte,2015,Atenção básica,44592933.934730,30.306136,2.344858
+17,TO,Tocantins,Norte,2015,Demais subfunções,84478092.148111,57.412786,4.442165
+17,TO,Tocantins,Norte,2015,Suporte profilático e terapêutico,14344500.341354,9.748773,0.754286
+17,TO,Tocantins,Norte,2015,Vigilância em saúde,57395580.615731,39.007039,3.018068
+17,TO,Tocantins,Norte,2016,Administração geral,86470842.999201,58.213216,4.484719
+17,TO,Tocantins,Norte,2016,Assistência hospitalar e ambulatorial,1712197538.449278,1152.672072,88.801323
+17,TO,Tocantins,Norte,2016,Atenção básica,42393181.375467,28.539602,2.198678
+17,TO,Tocantins,Norte,2016,Demais subfunções,9328806.604859,6.280265,0.483829
+17,TO,Tocantins,Norte,2016,Suporte profilático e terapêutico,20209341.276782,13.605173,1.048136
+17,TO,Tocantins,Norte,2016,Vigilância em saúde,57521946.732753,38.724470,2.983315
+17,TO,Tocantins,Norte,2017,Administração geral,104020433.205661,69.414658,5.560046
+17,TO,Tocantins,Norte,2017,Assistência hospitalar e ambulatorial,1666704165.377586,1112.220896,89.087803
+17,TO,Tocantins,Norte,2017,Atenção básica,34000256.715140,22.688967,1.817364
+17,TO,Tocantins,Norte,2017,Demais subfunções,13371321.911549,8.922917,0.714717
+17,TO,Tocantins,Norte,2017,Suporte profilático e terapêutico,15417184.121866,10.288157,0.824071
+17,TO,Tocantins,Norte,2017,Vigilância em saúde,37342249.869838,24.919138,1.995998
+17,TO,Tocantins,Norte,2018,Administração geral,88482924.542628,58.531989,4.065296
+17,TO,Tocantins,Norte,2018,Alimentação e nutrição,2406699.219672,1.592046,0.110574
+17,TO,Tocantins,Norte,2018,Assistência hospitalar e ambulatorial,2013174473.819650,1331.727069,92.494109
+17,TO,Tocantins,Norte,2018,Atenção básica,24072660.198778,15.924210,1.106004
+17,TO,Tocantins,Norte,2018,Demais subfunções,1993794.870539,1.318907,0.091604
+17,TO,Tocantins,Norte,2018,Suporte profilático e terapêutico,17396399.440813,11.507823,0.799267
+17,TO,Tocantins,Norte,2018,Vigilância em saúde,29016498.640682,19.194589,1.333146
+17,TO,Tocantins,Norte,2019,Administração geral,22638631.807252,14.843564,1.018954
+17,TO,Tocantins,Norte,2019,Alimentação e nutrição,11392790.744241,7.469958,0.512784
+17,TO,Tocantins,Norte,2019,Assistência hospitalar e ambulatorial,2135082855.387652,1399.918470,96.099092
+17,TO,Tocantins,Norte,2019,Atenção básica,9224886.760848,6.048519,0.415208
+17,TO,Tocantins,Norte,2019,Demais subfunções,11090184.709796,7.271547,0.499164
+17,TO,Tocantins,Norte,2019,Suporte profilático e terapêutico,19951068.183222,13.081398,0.897988
+17,TO,Tocantins,Norte,2019,Vigilância em saúde,12370922.779210,8.111293,0.556810
+17,TO,Tocantins,Norte,2020,Administração geral,1224333553.294666,796.114636,51.645499
+17,TO,Tocantins,Norte,2020,Assistência hospitalar e ambulatorial,1100362562.909188,715.503336,46.416088
+17,TO,Tocantins,Norte,2020,Atenção básica,1217681.329486,0.791789,0.051365
+17,TO,Tocantins,Norte,2020,Demais subfunções,19847175.603809,12.905492,0.837204
+17,TO,Tocantins,Norte,2020,Suporte profilático e terapêutico,10240993.497727,6.659137,0.431991
+17,TO,Tocantins,Norte,2020,Vigilância em saúde,14647112.170177,9.524186,0.617852
+17,TO,Tocantins,Norte,2021,Administração geral,1186258760.554950,766.062664,44.592109
+17,TO,Tocantins,Norte,2021,Assistência hospitalar e ambulatorial,1412542851.091020,912.192496,53.098250
+17,TO,Tocantins,Norte,2021,Atenção básica,5725541.386080,3.697442,0.215226
+17,TO,Tocantins,Norte,2021,Demais subfunções,16344085.612500,10.554690,0.614383
+17,TO,Tocantins,Norte,2021,Suporte profilático e terapêutico,19571500.051740,12.638891,0.735703
+17,TO,Tocantins,Norte,2021,Vigilância em saúde,19800965.337030,12.787075,0.744329
+17,TO,Tocantins,Norte,2022,Administração geral,1242977266.871661,798.018251,44.500501
+17,TO,Tocantins,Norte,2022,Assistência hospitalar e ambulatorial,1485675752.850368,953.835920,53.189481
+17,TO,Tocantins,Norte,2022,Atenção básica,8676323.007949,5.570387,0.310626
+17,TO,Tocantins,Norte,2022,Demais subfunções,21188458.600128,13.603448,0.758579
+17,TO,Tocantins,Norte,2022,Suporte profilático e terapêutico,13842512.182503,8.887192,0.495583
+17,TO,Tocantins,Norte,2022,Vigilância em saúde,20815559.436914,13.364039,0.745229
+17,TO,Tocantins,Norte,2023,Administração geral,1429511818.610000,912.149073,44.544280
+17,TO,Tocantins,Norte,2023,Assistência hospitalar e ambulatorial,1695761154.990000,1082.038600,52.840738
+17,TO,Tocantins,Norte,2023,Atenção básica,12933830.360000,8.252874,0.403024
+17,TO,Tocantins,Norte,2023,Demais subfunções,32243112.690000,20.573825,1.004711
+17,TO,Tocantins,Norte,2023,Suporte profilático e terapêutico,19816516.240000,12.644608,0.617492
+17,TO,Tocantins,Norte,2023,Vigilância em saúde,18926347.000000,12.076605,0.589754
+17,TO,Tocantins,Norte,2024,Administração geral,1555050812.150716,985.867879,44.757906
+17,TO,Tocantins,Norte,2024,Assistência hospitalar e ambulatorial,1810592874.918019,1147.875904,52.112989
+17,TO,Tocantins,Norte,2024,Atenção básica,21085922.228973,13.368009,0.606901
+17,TO,Tocantins,Norte,2024,Demais subfunções,47174381.545464,29.907516,1.357786
+17,TO,Tocantins,Norte,2024,Suporte profilático e terapêutico,22053982.645972,13.981738,0.634764
+17,TO,Tocantins,Norte,2024,Vigilância em saúde,18402114.922379,11.666535,0.529655
+17,TO,Tocantins,Norte,2025,Administração geral,579096714.447053,364.932684,15.892474
+17,TO,Tocantins,Norte,2025,Assistência hospitalar e ambulatorial,2946471163.423345,1856.794563,80.861648
+17,TO,Tocantins,Norte,2025,Atenção básica,22360430.260389,14.091000,0.613650
+17,TO,Tocantins,Norte,2025,Demais subfunções,61926653.203699,39.024673,1.699488
+17,TO,Tocantins,Norte,2025,Suporte profilático e terapêutico,16219952.932496,10.221420,0.445133
+17,TO,Tocantins,Norte,2025,Vigilância em saúde,17767647.513711,11.196740,0.487607
+21,MA,Maranhão,Nordeste,2014,Alimentação e nutrição,10878214.415595,1.601455,0.340818
+21,MA,Maranhão,Nordeste,2014,Assistência hospitalar e ambulatorial,2101435370.819898,309.366454,65.838660
+21,MA,Maranhão,Nordeste,2014,Atenção básica,8535311.112809,1.256541,0.267414
+21,MA,Maranhão,Nordeste,2014,Demais subfunções,987131141.342792,145.322224,30.927143
+21,MA,Maranhão,Nordeste,2014,Suporte profilático e terapêutico,67933144.446056,10.000896,2.128368
+21,MA,Maranhão,Nordeste,2014,Vigilância em saúde,15882292.408135,2.338139,0.497597
+21,MA,Maranhão,Nordeste,2015,Alimentação e nutrição,187541.861794,0.027453,0.006915
+21,MA,Maranhão,Nordeste,2015,Assistência hospitalar e ambulatorial,1874704513.046669,274.424001,69.122473
+21,MA,Maranhão,Nordeste,2015,Atenção básica,276800.721592,0.040519,0.010206
+21,MA,Maranhão,Nordeste,2015,Demais subfunções,778124671.805601,113.903863,28.690336
+21,MA,Maranhão,Nordeste,2015,Suporte profilático e terapêutico,53119641.278412,7.775788,1.958581
+21,MA,Maranhão,Nordeste,2015,Vigilância em saúde,5735904.072944,0.839636,0.211489
+21,MA,Maranhão,Nordeste,2016,Administração geral,543032884.306384,79.114589,18.609520
+21,MA,Maranhão,Nordeste,2016,Alimentação e nutrição,3730108.074088,0.543440,0.127829
+21,MA,Maranhão,Nordeste,2016,Assistência hospitalar e ambulatorial,2223162521.947784,323.893071,76.186891
+21,MA,Maranhão,Nordeste,2016,Atenção básica,9158869.903312,1.334358,0.313871
+21,MA,Maranhão,Nordeste,2016,Demais subfunções,51284546.689084,7.471658,1.757501
+21,MA,Maranhão,Nordeste,2016,Suporte profilático e terapêutico,69437715.655142,10.116397,2.379603
+21,MA,Maranhão,Nordeste,2016,Vigilância em saúde,18231465.891684,2.656147,0.624785
+21,MA,Maranhão,Nordeste,2017,Administração geral,474589219.354580,68.877125,15.825431
+21,MA,Maranhão,Nordeste,2017,Alimentação e nutrição,13739113.132517,1.993957,0.458138
+21,MA,Maranhão,Nordeste,2017,Assistência hospitalar e ambulatorial,2328698243.583459,337.963934,77.651685
+21,MA,Maranhão,Nordeste,2017,Atenção básica,38227746.747930,5.547992,1.274725
+21,MA,Maranhão,Nordeste,2017,Demais subfunções,46423408.874857,6.737428,1.548013
+21,MA,Maranhão,Nordeste,2017,Suporte profilático e terapêutico,62761718.272258,9.108607,2.092823
+21,MA,Maranhão,Nordeste,2017,Vigilância em saúde,34462950.220173,5.001607,1.149185
+21,MA,Maranhão,Nordeste,2018,Administração geral,459984552.896173,66.500432,15.278510
+21,MA,Maranhão,Nordeste,2018,Alimentação e nutrição,20242649.089598,2.926500,0.672365
+21,MA,Maranhão,Nordeste,2018,Assistência hospitalar e ambulatorial,2365809241.461520,342.027435,78.580985
+21,MA,Maranhão,Nordeste,2018,Atenção básica,47020197.125743,6.797757,1.561788
+21,MA,Maranhão,Nordeste,2018,Demais subfunções,47708789.225495,6.897308,1.584660
+21,MA,Maranhão,Nordeste,2018,Suporte profilático e terapêutico,37347001.816597,5.399294,1.240491
+21,MA,Maranhão,Nordeste,2018,Vigilância em saúde,32551315.353547,4.705977,1.081201
+21,MA,Maranhão,Nordeste,2019,Administração geral,431218305.599573,62.075051,13.967450
+21,MA,Maranhão,Nordeste,2019,Alimentação e nutrição,19509046.362716,2.808380,0.631911
+21,MA,Maranhão,Nordeste,2019,Assistência hospitalar e ambulatorial,2484136851.558827,357.598271,80.462860
+21,MA,Maranhão,Nordeste,2019,Atenção básica,39866929.272187,5.738953,1.291317
+21,MA,Maranhão,Nordeste,2019,Demais subfunções,34220656.706457,4.926157,1.108430
+21,MA,Maranhão,Nordeste,2019,Suporte profilático e terapêutico,47561597.254773,6.846622,1.540552
+21,MA,Maranhão,Nordeste,2019,Vigilância em saúde,30795288.521492,4.433066,0.997480
+21,MA,Maranhão,Nordeste,2020,Administração geral,470487048.158328,67.492162,12.434666
+21,MA,Maranhão,Nordeste,2020,Assistência hospitalar e ambulatorial,3098912050.600653,444.544167,81.902224
+21,MA,Maranhão,Nordeste,2020,Atenção básica,32877452.244744,4.716326,0.868930
+21,MA,Maranhão,Nordeste,2020,Demais subfunções,38202568.335277,5.480223,1.009669
+21,MA,Maranhão,Nordeste,2020,Suporte profilático e terapêutico,96180755.696415,13.797292,2.541995
+21,MA,Maranhão,Nordeste,2020,Vigilância em saúde,47012765.431959,6.744061,1.242517
+21,MA,Maranhão,Nordeste,2021,Administração geral,377681424.734700,54.045950,9.384576
+21,MA,Maranhão,Nordeste,2021,Assistência hospitalar e ambulatorial,3466495421.004690,496.053095,86.135005
+21,MA,Maranhão,Nordeste,2021,Atenção básica,45245915.009640,6.474659,1.124264
+21,MA,Maranhão,Nordeste,2021,Demais subfunções,7695131.119740,1.101168,0.191208
+21,MA,Maranhão,Nordeste,2021,Suporte profilático e terapêutico,76889325.347280,11.002809,1.910535
+21,MA,Maranhão,Nordeste,2021,Vigilância em saúde,50483658.811500,7.224177,1.254411
+21,MA,Maranhão,Nordeste,2022,Administração geral,332892633.376549,47.569090,8.690110
+21,MA,Maranhão,Nordeste,2022,Assistência hospitalar e ambulatorial,3369555006.783712,481.496587,87.961710
+21,MA,Maranhão,Nordeste,2022,Atenção básica,21441861.573079,3.063960,0.559736
+21,MA,Maranhão,Nordeste,2022,Demais subfunções,6238957.501645,0.891523,0.162867
+21,MA,Maranhão,Nordeste,2022,Suporte profilático e terapêutico,52585893.844535,7.514324,1.372747
+21,MA,Maranhão,Nordeste,2022,Vigilância em saúde,47992217.078938,6.857905,1.252829
+21,MA,Maranhão,Nordeste,2023,Administração geral,331223089.050000,47.295734,7.859020
+21,MA,Maranhão,Nordeste,2023,Assistência hospitalar e ambulatorial,3722262147.600000,531.506180,88.319119
+21,MA,Maranhão,Nordeste,2023,Atenção básica,27278258.910000,3.895095,0.647239
+21,MA,Maranhão,Nordeste,2023,Demais subfunções,8969714.030000,1.280796,0.212827
+21,MA,Maranhão,Nordeste,2023,Suporte profilático e terapêutico,53955524.280000,7.704373,1.280217
+21,MA,Maranhão,Nordeste,2023,Vigilância em saúde,70871152.380000,10.119775,1.681579
+21,MA,Maranhão,Nordeste,2024,Administração geral,333527394.594067,47.572286,7.245116
+21,MA,Maranhão,Nordeste,2024,Assistência hospitalar e ambulatorial,4103204643.244314,585.255749,89.132695
+21,MA,Maranhão,Nordeste,2024,Atenção básica,33906175.867220,4.836167,0.736534
+21,MA,Maranhão,Nordeste,2024,Demais subfunções,10077299.958969,1.437364,0.218906
+21,MA,Maranhão,Nordeste,2024,Suporte profilático e terapêutico,79053655.701995,11.275725,1.717259
+21,MA,Maranhão,Nordeste,2024,Vigilância em saúde,43709537.296476,6.234458,0.949489
+21,MA,Maranhão,Nordeste,2025,Administração geral,335140346.062371,47.752960,6.664889
+21,MA,Maranhão,Nordeste,2025,Assistência hospitalar e ambulatorial,4486373871.295399,639.247505,89.219885
+21,MA,Maranhão,Nordeste,2025,Atenção básica,62280894.487978,8.874184,1.238571
+21,MA,Maranhão,Nordeste,2025,Demais subfunções,14144844.781011,2.015449,0.281297
+21,MA,Maranhão,Nordeste,2025,Suporte profilático e terapêutico,77534921.033165,11.047676,1.541926
+21,MA,Maranhão,Nordeste,2025,Vigilância em saúde,52971294.237348,7.547692,1.053433
+22,PI,Piauí,Nordeste,2014,Assistência hospitalar e ambulatorial,424963808.830156,131.162843,22.282222
+22,PI,Piauí,Nordeste,2014,Atenção básica,352404959.446528,108.767936,18.477728
+22,PI,Piauí,Nordeste,2014,Demais subfunções,1118414353.219791,345.192705,58.642070
+22,PI,Piauí,Nordeste,2014,Suporte profilático e terapêutico,11359750.853085,3.506127,0.595628
+22,PI,Piauí,Nordeste,2014,Vigilância em saúde,44852.050398,0.013843,0.002352
+22,PI,Piauí,Nordeste,2015,Assistência hospitalar e ambulatorial,389110053.873224,119.512445,20.520180
+22,PI,Piauí,Nordeste,2015,Atenção básica,379025801.763494,116.415138,19.988375
+22,PI,Piauí,Nordeste,2015,Demais subfunções,1116289296.445045,342.860490,58.868841
+22,PI,Piauí,Nordeste,2015,Suporte profilático e terapêutico,11684631.314140,3.588853,0.616203
+22,PI,Piauí,Nordeste,2015,Vigilância em saúde,121368.553884,0.037278,0.006401
+22,PI,Piauí,Nordeste,2016,Administração geral,843702232.862247,257.926624,43.220136
+22,PI,Piauí,Nordeste,2016,Assistência hospitalar e ambulatorial,596604491.738218,182.386838,30.562118
+22,PI,Piauí,Nordeste,2016,Atenção básica,476979474.726780,145.816499,24.434116
+22,PI,Piauí,Nordeste,2016,Demais subfunções,2227202.488617,0.680874,0.114092
+22,PI,Piauí,Nordeste,2016,Suporte profilático e terapêutico,30454098.241782,9.310065,1.560065
+22,PI,Piauí,Nordeste,2016,Vigilância em saúde,2137012.513638,0.653302,0.109472
+22,PI,Piauí,Nordeste,2017,Administração geral,662335086.048590,201.578298,30.903187
+22,PI,Piauí,Nordeste,2017,Alimentação e nutrição,79185.168137,0.024100,0.003695
+22,PI,Piauí,Nordeste,2017,Assistência hospitalar e ambulatorial,1195630612.519392,363.884065,55.785654
+22,PI,Piauí,Nordeste,2017,Atenção básica,225802348.387627,68.721791,10.535471
+22,PI,Piauí,Nordeste,2017,Demais subfunções,1030638.264999,0.313669,0.048087
+22,PI,Piauí,Nordeste,2017,Suporte profilático e terapêutico,57849093.652412,17.606076,2.699119
+22,PI,Piauí,Nordeste,2017,Vigilância em saúde,531239.697168,0.161680,0.024787
+22,PI,Piauí,Nordeste,2018,Administração geral,798242380.769209,241.728500,38.307172
+22,PI,Piauí,Nordeste,2018,Alimentação e nutrição,79854.597734,0.024182,0.003832
+22,PI,Piauí,Nordeste,2018,Assistência hospitalar e ambulatorial,998033291.343333,302.230371,47.895018
+22,PI,Piauí,Nordeste,2018,Atenção básica,204175990.801094,61.829787,9.798283
+22,PI,Piauí,Nordeste,2018,Demais subfunções,5674906.283796,1.718509,0.272335
+22,PI,Piauí,Nordeste,2018,Suporte profilático e terapêutico,76545378.434831,23.179926,3.673367
+22,PI,Piauí,Nordeste,2018,Vigilância em saúde,1041752.971166,0.315470,0.049993
+22,PI,Piauí,Nordeste,2019,Administração geral,906831442.526995,273.123244,41.669917
+22,PI,Piauí,Nordeste,2019,Alimentação e nutrição,20036.683395,0.006035,0.000921
+22,PI,Piauí,Nordeste,2019,Assistência hospitalar e ambulatorial,1043994629.848293,314.434620,47.972718
+22,PI,Piauí,Nordeste,2019,Atenção básica,177833809.448075,53.560722,8.171662
+22,PI,Piauí,Nordeste,2019,Demais subfunções,350170.955215,0.105466,0.016091
+22,PI,Piauí,Nordeste,2019,Suporte profilático e terapêutico,46696359.272457,14.064203,2.145750
+22,PI,Piauí,Nordeste,2019,Vigilância em saúde,499273.112214,0.150373,0.022942
+22,PI,Piauí,Nordeste,2020,Administração geral,762475656.381995,228.569236,27.600741
+22,PI,Piauí,Nordeste,2020,Assistência hospitalar e ambulatorial,1718611087.758326,515.192347,62.211742
+22,PI,Piauí,Nordeste,2020,Atenção básica,244573063.588420,73.316279,8.853263
+22,PI,Piauí,Nordeste,2020,Demais subfunções,193197.643034,0.057915,0.006994
+22,PI,Piauí,Nordeste,2020,Suporte profilático e terapêutico,36245512.363837,10.865408,1.312046
+22,PI,Piauí,Nordeste,2020,Vigilância em saúde,420313.686960,0.125998,0.015215
+22,PI,Piauí,Nordeste,2021,Administração geral,765017078.554350,228.509553,27.876662
+22,PI,Piauí,Nordeste,2021,Alimentação e nutrição,900.112500,0.000269,0.000033
+22,PI,Piauí,Nordeste,2021,Assistência hospitalar e ambulatorial,1776753077.885010,530.713710,64.743580
+22,PI,Piauí,Nordeste,2021,Atenção básica,177677129.093850,53.071915,6.474424
+22,PI,Piauí,Nordeste,2021,Demais subfunções,1055887.180830,0.315392,0.038476
+22,PI,Piauí,Nordeste,2021,Suporte profilático e terapêutico,23364568.468890,6.978965,0.851388
+22,PI,Piauí,Nordeste,2021,Vigilância em saúde,423653.178600,0.126545,0.015438
+22,PI,Piauí,Nordeste,2022,Administração geral,716497161.344312,213.431035,23.796925
+22,PI,Piauí,Nordeste,2022,Alimentação e nutrição,20118.055992,0.005993,0.000668
+22,PI,Piauí,Nordeste,2022,Assistência hospitalar e ambulatorial,1946903578.316117,579.945976,64.662250
+22,PI,Piauí,Nordeste,2022,Atenção básica,311216259.428318,92.705473,10.336384
+22,PI,Piauí,Nordeste,2022,Demais subfunções,7854659.931146,2.339756,0.260876
+22,PI,Piauí,Nordeste,2022,Suporte profilático e terapêutico,27682873.690484,8.246208,0.919428
+22,PI,Piauí,Nordeste,2022,Vigilância em saúde,706621.245563,0.210489,0.023469
+22,PI,Piauí,Nordeste,2023,Administração geral,861669984.660000,256.001322,29.464305
+22,PI,Piauí,Nordeste,2023,Alimentação e nutrição,3600.000000,0.001070,0.000123
+22,PI,Piauí,Nordeste,2023,Assistência hospitalar e ambulatorial,1752298912.620000,520.606318,59.918844
+22,PI,Piauí,Nordeste,2023,Atenção básica,276930260.450000,82.275713,9.469470
+22,PI,Piauí,Nordeste,2023,Demais subfunções,3461981.350000,1.028551,0.118380
+22,PI,Piauí,Nordeste,2023,Suporte profilático e terapêutico,27416623.370000,8.145452,0.937496
+22,PI,Piauí,Nordeste,2023,Vigilância em saúde,2672432.720000,0.793977,0.091382
+22,PI,Piauí,Nordeste,2024,Administração geral,1080540130.651080,320.098769,33.326195
+22,PI,Piauí,Nordeste,2024,Alimentação e nutrição,16863.492800,0.004996,0.000520
+22,PI,Piauí,Nordeste,2024,Assistência hospitalar e ambulatorial,1889923351.091902,559.870126,58.289325
+22,PI,Piauí,Nordeste,2024,Atenção básica,235457034.223717,69.751696,7.262004
+22,PI,Piauí,Nordeste,2024,Demais subfunções,66304.187600,0.019642,0.002045
+22,PI,Piauí,Nordeste,2024,Suporte profilático e terapêutico,27435559.608398,8.127499,0.846172
+22,PI,Piauí,Nordeste,2024,Vigilância em saúde,8875467.878312,2.629265,0.273739
+22,PI,Piauí,Nordeste,2025,Administração geral,963431526.983118,284.655975,28.366083
+22,PI,Piauí,Nordeste,2025,Alimentação e nutrição,8320.914720,0.002459,0.000245
+22,PI,Piauí,Nordeste,2025,Assistência hospitalar e ambulatorial,2245831404.916196,663.554504,66.123474
+22,PI,Piauí,Nordeste,2025,Atenção básica,135238203.207066,39.957549,3.981786
+22,PI,Piauí,Nordeste,2025,Demais subfunções,6972853.280290,2.060203,0.205300
+22,PI,Piauí,Nordeste,2025,Suporte profilático e terapêutico,33872738.575907,10.008057,0.997307
+22,PI,Piauí,Nordeste,2025,Vigilância em saúde,11065717.450457,3.269483,0.325805
+23,CE,Ceará,Nordeste,2014,Assistência hospitalar e ambulatorial,2935274201.108134,335.188578,60.831228
+23,CE,Ceará,Nordeste,2014,Atenção básica,142878607.698414,16.315776,2.961046
+23,CE,Ceará,Nordeste,2014,Demais subfunções,1356200185.255346,154.868943,28.106173
+23,CE,Ceará,Nordeste,2014,Suporte profilático e terapêutico,301428350.452549,34.421091,6.246863
+23,CE,Ceará,Nordeste,2014,Vigilância em saúde,89493899.524588,10.219602,1.854690
+23,CE,Ceará,Nordeste,2015,Assistência hospitalar e ambulatorial,2747373348.348195,311.627202,63.138633
+23,CE,Ceará,Nordeste,2015,Atenção básica,83769958.710511,9.501802,1.925155
+23,CE,Ceará,Nordeste,2015,Demais subfunções,1256917148.846652,142.568746,28.885783
+23,CE,Ceará,Nordeste,2015,Suporte profilático e terapêutico,178784525.698042,20.279050,4.108728
+23,CE,Ceará,Nordeste,2015,Vigilância em saúde,84489900.327274,9.583463,1.941701
+23,CE,Ceará,Nordeste,2016,Administração geral,1046633755.659215,117.955046,24.149695
+23,CE,Ceará,Nordeste,2016,Assistência hospitalar e ambulatorial,2811473785.106461,316.851541,64.871053
+23,CE,Ceará,Nordeste,2016,Atenção básica,170715776.289699,19.239574,3.939042
+23,CE,Ceará,Nordeste,2016,Demais subfunções,60728745.598361,6.844096,1.401236
+23,CE,Ceará,Nordeste,2016,Suporte profilático e terapêutico,169771494.720253,19.133154,3.917254
+23,CE,Ceará,Nordeste,2016,Vigilância em saúde,74618369.866281,8.409449,1.721721
+23,CE,Ceará,Nordeste,2017,Administração geral,1014446301.936352,113.673844,23.157993
+23,CE,Ceará,Nordeste,2017,Assistência hospitalar e ambulatorial,2956612666.675067,331.303419,67.494174
+23,CE,Ceará,Nordeste,2017,Atenção básica,168564299.220643,18.888483,3.848021
+23,CE,Ceará,Nordeste,2017,Demais subfunções,50260345.704708,5.631926,1.147354
+23,CE,Ceará,Nordeste,2017,Suporte profilático e terapêutico,122215318.154738,13.694845,2.789957
+23,CE,Ceará,Nordeste,2017,Vigilância em saúde,68446080.269134,7.669730,1.562501
+23,CE,Ceará,Nordeste,2018,Administração geral,1067431026.773767,118.912249,23.024693
+23,CE,Ceará,Nordeste,2018,Assistência hospitalar e ambulatorial,3167920061.520194,352.907580,68.332646
+23,CE,Ceará,Nordeste,2018,Atenção básica,149559862.553541,16.661029,3.226035
+23,CE,Ceará,Nordeste,2018,Demais subfunções,51183992.251188,5.701917,1.104049
+23,CE,Ceará,Nordeste,2018,Suporte profilático e terapêutico,125621516.312890,13.994288,2.709680
+23,CE,Ceará,Nordeste,2018,Vigilância em saúde,74310755.489503,8.278248,1.602897
+23,CE,Ceará,Nordeste,2019,Administração geral,452408529.751588,50.069390,9.800899
+23,CE,Ceará,Nordeste,2019,Assistência hospitalar e ambulatorial,3455476072.776059,382.427754,74.858830
+23,CE,Ceará,Nordeste,2019,Atenção básica,429900708.784587,47.578383,9.313294
+23,CE,Ceará,Nordeste,2019,Demais subfunções,59055775.175721,6.535877,1.279374
+23,CE,Ceará,Nordeste,2019,Suporte profilático e terapêutico,144745663.126061,16.019431,3.135745
+23,CE,Ceará,Nordeste,2019,Vigilância em saúde,74403216.796366,8.234424,1.611858
+23,CE,Ceará,Nordeste,2020,Administração geral,313141820.022424,34.453104,5.578114
+23,CE,Ceará,Nordeste,2020,Assistência hospitalar e ambulatorial,4366136982.861767,480.379700,77.775651
+23,CE,Ceará,Nordeste,2020,Atenção básica,315699552.181088,34.734516,5.623676
+23,CE,Ceará,Nordeste,2020,Demais subfunções,100942655.273472,11.106111,1.798130
+23,CE,Ceará,Nordeste,2020,Suporte profilático e terapêutico,142317173.670926,15.658300,2.535150
+23,CE,Ceará,Nordeste,2020,Vigilância em saúde,375519981.803887,41.316197,6.689280
+23,CE,Ceará,Nordeste,2021,Administração geral,321459655.960530,35.211014,5.523773
+23,CE,Ceará,Nordeste,2021,Assistência hospitalar e ambulatorial,4847692943.642220,530.990999,83.299901
+23,CE,Ceará,Nordeste,2021,Atenção básica,327027859.647570,35.820926,5.619454
+23,CE,Ceará,Nordeste,2021,Demais subfunções,85168788.447960,9.328945,1.463490
+23,CE,Ceará,Nordeste,2021,Suporte profilático e terapêutico,129421116.829080,14.176114,2.223896
+23,CE,Ceará,Nordeste,2021,Vigilância em saúde,108795894.152760,11.916935,1.869485
+23,CE,Ceará,Nordeste,2022,Administração geral,367629730.627689,40.121307,6.056113
+23,CE,Ceará,Nordeste,2022,Assistência hospitalar e ambulatorial,4890148318.603510,533.686820,80.557393
+23,CE,Ceará,Nordeste,2022,Atenção básica,522672523.090459,57.041917,8.610196
+23,CE,Ceará,Nordeste,2022,Demais subfunções,78992954.434438,8.620904,1.301283
+23,CE,Ceará,Nordeste,2022,Suporte profilático e terapêutico,118465643.317336,12.928760,1.951532
+23,CE,Ceará,Nordeste,2022,Vigilância em saúde,92481329.558288,10.092959,1.523482
+23,CE,Ceará,Nordeste,2023,Administração geral,638205528.850000,69.395269,10.661858
+23,CE,Ceará,Nordeste,2023,Assistência hospitalar e ambulatorial,4582481307.130000,498.276040,76.554904
+23,CE,Ceará,Nordeste,2023,Atenção básica,478187907.850000,51.995755,7.988604
+23,CE,Ceará,Nordeste,2023,Demais subfunções,69015609.380000,7.504411,1.152974
+23,CE,Ceará,Nordeste,2023,Suporte profilático e terapêutico,130700308.140000,14.211696,2.183479
+23,CE,Ceará,Nordeste,2023,Vigilância em saúde,87284942.950000,9.490927,1.458182
+23,CE,Ceará,Nordeste,2024,Administração geral,617650438.242882,66.891212,9.318644
+23,CE,Ceará,Nordeste,2024,Assistência hospitalar e ambulatorial,5255276992.887363,569.143684,79.287653
+23,CE,Ceará,Nordeste,2024,Atenção básica,469769225.026812,50.875755,7.087524
+23,CE,Ceará,Nordeste,2024,Demais subfunções,70159187.266432,7.598202,1.058509
+23,CE,Ceará,Nordeste,2024,Suporte profilático e terapêutico,133721076.927904,14.481921,2.017483
+23,CE,Ceará,Nordeste,2024,Vigilância em saúde,81538292.051088,8.830553,1.230188
+23,CE,Ceará,Nordeste,2025,Administração geral,666143089.607707,71.869120,9.641457
+23,CE,Ceará,Nordeste,2025,Assistência hospitalar e ambulatorial,5502767184.210263,593.684815,79.644591
+23,CE,Ceará,Nordeste,2025,Atenção básica,456010996.501527,49.198302,6.600099
+23,CE,Ceará,Nordeste,2025,Demais subfunções,66489864.587310,7.173486,0.962345
+23,CE,Ceará,Nordeste,2025,Suporte profilático e terapêutico,154169155.902121,16.633065,2.231375
+23,CE,Ceará,Nordeste,2025,Vigilância em saúde,63573378.686140,6.858831,0.920133
+24,RN,Rio Grande do Norte,Nordeste,2014,Assistência hospitalar e ambulatorial,1914933184.297955,580.478035,96.704451
+24,RN,Rio Grande do Norte,Nordeste,2014,Atenção básica,17783262.429747,5.390681,0.898058
+24,RN,Rio Grande do Norte,Nordeste,2014,Demais subfunções,7691904.978572,2.331665,0.388443
+24,RN,Rio Grande do Norte,Nordeste,2014,Suporte profilático e terapêutico,39783005.337296,12.059513,2.009049
+24,RN,Rio Grande do Norte,Nordeste,2015,Assistência hospitalar e ambulatorial,1808615828.565911,544.433864,93.862953
+24,RN,Rio Grande do Norte,Nordeste,2015,Atenção básica,16159662.305621,4.864420,0.838649
+24,RN,Rio Grande do Norte,Nordeste,2015,Demais subfunções,4639660.841990,1.396642,0.240788
+24,RN,Rio Grande do Norte,Nordeste,2015,Suporte profilático e terapêutico,97453504.919544,29.335687,5.057610
+24,RN,Rio Grande do Norte,Nordeste,2016,Administração geral,1239158266.625471,370.752048,64.297601
+24,RN,Rio Grande do Norte,Nordeste,2016,Assistência hospitalar e ambulatorial,611263243.407022,182.887937,31.717305
+24,RN,Rio Grande do Norte,Nordeste,2016,Atenção básica,4589377.695548,1.373127,0.238134
+24,RN,Rio Grande do Norte,Nordeste,2016,Demais subfunções,1891924.878326,0.566058,0.098168
+24,RN,Rio Grande do Norte,Nordeste,2016,Suporte profilático e terapêutico,55699615.653772,16.665140,2.890149
+24,RN,Rio Grande do Norte,Nordeste,2016,Vigilância em saúde,14620743.200241,4.374478,0.758643
+24,RN,Rio Grande do Norte,Nordeste,2017,Administração geral,1030482738.686393,306.762778,54.820536
+24,RN,Rio Grande do Norte,Nordeste,2017,Assistência hospitalar e ambulatorial,766297061.951631,228.117761,40.766152
+24,RN,Rio Grande do Norte,Nordeste,2017,Atenção básica,12349503.165954,3.676304,0.656980
+24,RN,Rio Grande do Norte,Nordeste,2017,Demais subfunções,3773053.705389,1.123194,0.200722
+24,RN,Rio Grande do Norte,Nordeste,2017,Suporte profilático e terapêutico,47072545.166411,14.012952,2.504207
+24,RN,Rio Grande do Norte,Nordeste,2017,Vigilância em saúde,19763633.125723,5.883405,1.051403
+24,RN,Rio Grande do Norte,Nordeste,2018,Administração geral,957389824.795698,283.628116,46.018597
+24,RN,Rio Grande do Norte,Nordeste,2018,Assistência hospitalar e ambulatorial,980569743.670701,290.495200,47.132780
+24,RN,Rio Grande do Norte,Nordeste,2018,Atenção básica,235153.750860,0.069665,0.011303
+24,RN,Rio Grande do Norte,Nordeste,2018,Demais subfunções,4533929.334664,1.343183,0.217931
+24,RN,Rio Grande do Norte,Nordeste,2018,Suporte profilático e terapêutico,119242994.299211,35.325909,5.731621
+24,RN,Rio Grande do Norte,Nordeste,2018,Vigilância em saúde,18469500.188623,5.471616,0.887768
+24,RN,Rio Grande do Norte,Nordeste,2019,Administração geral,931843788.179080,274.682953,52.168983
+24,RN,Rio Grande do Norte,Nordeste,2019,Alimentação e nutrição,24770.361825,0.007302,0.001387
+24,RN,Rio Grande do Norte,Nordeste,2019,Assistência hospitalar e ambulatorial,821101397.511276,242.039019,45.969105
+24,RN,Rio Grande do Norte,Nordeste,2019,Atenção básica,336768.320910,0.099270,0.018854
+24,RN,Rio Grande do Norte,Nordeste,2019,Demais subfunções,3533011.342535,1.041438,0.197795
+24,RN,Rio Grande do Norte,Nordeste,2019,Suporte profilático e terapêutico,20205581.258582,5.956072,1.131203
+24,RN,Rio Grande do Norte,Nordeste,2019,Vigilância em saúde,9157390.153632,2.699357,0.512674
+24,RN,Rio Grande do Norte,Nordeste,2020,Administração geral,1339790173.575458,393.174990,60.649017
+24,RN,Rio Grande do Norte,Nordeste,2020,Alimentação e nutrição,20484.356014,0.006011,0.000927
+24,RN,Rio Grande do Norte,Nordeste,2020,Assistência hospitalar e ambulatorial,813270856.312453,238.662566,36.814778
+24,RN,Rio Grande do Norte,Nordeste,2020,Atenção básica,11869.293816,0.003483,0.000537
+24,RN,Rio Grande do Norte,Nordeste,2020,Demais subfunções,2271055.614993,0.666464,0.102805
+24,RN,Rio Grande do Norte,Nordeste,2020,Suporte profilático e terapêutico,42902172.251748,12.590077,1.942076
+24,RN,Rio Grande do Norte,Nordeste,2020,Vigilância em saúde,10821422.272888,3.175656,0.489859
+24,RN,Rio Grande do Norte,Nordeste,2021,Administração geral,1299349844.762220,379.995521,59.094832
+24,RN,Rio Grande do Norte,Nordeste,2021,Alimentação e nutrição,77126.211000,0.022556,0.003508
+24,RN,Rio Grande do Norte,Nordeste,2021,Assistência hospitalar e ambulatorial,852823014.810300,249.408523,38.786654
+24,RN,Rio Grande do Norte,Nordeste,2021,Atenção básica,237648.730950,0.069500,0.010808
+24,RN,Rio Grande do Norte,Nordeste,2021,Demais subfunções,2389760.682750,0.698887,0.108687
+24,RN,Rio Grande do Norte,Nordeste,2021,Suporte profilático e terapêutico,29050297.107570,8.495774,1.321216
+24,RN,Rio Grande do Norte,Nordeste,2021,Vigilância em saúde,14826089.875320,4.335898,0.674295
+24,RN,Rio Grande do Norte,Nordeste,2022,Administração geral,1223402374.282620,356.889858,54.217065
+24,RN,Rio Grande do Norte,Nordeste,2022,Alimentação e nutrição,52296.800000,0.015256,0.002318
+24,RN,Rio Grande do Norte,Nordeste,2022,Assistência hospitalar e ambulatorial,988122947.467867,288.254352,43.790274
+24,RN,Rio Grande do Norte,Nordeste,2022,Atenção básica,10543.034880,0.003076,0.000467
+24,RN,Rio Grande do Norte,Nordeste,2022,Demais subfunções,2432362.177314,0.709567,0.107794
+24,RN,Rio Grande do Norte,Nordeste,2022,Suporte profilático e terapêutico,33041706.150166,9.638897,1.464297
+24,RN,Rio Grande do Norte,Nordeste,2022,Vigilância em saúde,9427275.508257,2.750116,0.417785
+24,RN,Rio Grande do Norte,Nordeste,2023,Administração geral,1223965976.250000,356.189452,51.351626
+24,RN,Rio Grande do Norte,Nordeste,2023,Alimentação e nutrição,62858.000000,0.018292,0.002637
+24,RN,Rio Grande do Norte,Nordeste,2023,Assistência hospitalar e ambulatorial,1092264746.930000,317.862742,45.826087
+24,RN,Rio Grande do Norte,Nordeste,2023,Atenção básica,744.800000,0.000217,0.000031
+24,RN,Rio Grande do Norte,Nordeste,2023,Demais subfunções,2023100.040000,0.588747,0.084879
+24,RN,Rio Grande do Norte,Nordeste,2023,Suporte profilático e terapêutico,53896975.510000,15.684696,2.261253
+24,RN,Rio Grande do Norte,Nordeste,2023,Vigilância em saúde,11285530.440000,3.284231,0.473486
+24,RN,Rio Grande do Norte,Nordeste,2024,Administração geral,1141207505.321026,331.161925,42.800883
+24,RN,Rio Grande do Norte,Nordeste,2024,Alimentação e nutrição,51534.259105,0.014954,0.001933
+24,RN,Rio Grande do Norte,Nordeste,2024,Assistência hospitalar e ambulatorial,1413114780.788875,410.065486,52.998740
+24,RN,Rio Grande do Norte,Nordeste,2024,Atenção básica,357199.438400,0.103654,0.013397
+24,RN,Rio Grande do Norte,Nordeste,2024,Demais subfunções,3237960.833480,0.939609,0.121439
+24,RN,Rio Grande do Norte,Nordeste,2024,Suporte profilático e terapêutico,96814623.972072,28.094205,3.631024
+24,RN,Rio Grande do Norte,Nordeste,2024,Vigilância em saúde,11534091.963373,3.347027,0.432585
+24,RN,Rio Grande do Norte,Nordeste,2025,Administração geral,1159790375.097282,335.661696,42.403173
+24,RN,Rio Grande do Norte,Nordeste,2025,Alimentação e nutrição,10834.524375,0.003136,0.000396
+24,RN,Rio Grande do Norte,Nordeste,2025,Assistência hospitalar e ambulatorial,1467274130.510827,424.652363,53.645106
+24,RN,Rio Grande do Norte,Nordeste,2025,Atenção básica,1391714.956446,0.402784,0.050883
+24,RN,Rio Grande do Norte,Nordeste,2025,Demais subfunções,7915057.560875,2.290743,0.289383
+24,RN,Rio Grande do Norte,Nordeste,2025,Suporte profilático e terapêutico,87867754.860019,25.430319,3.212539
+24,RN,Rio Grande do Norte,Nordeste,2025,Vigilância em saúde,10900134.641586,3.154672,0.398521
+25,PB,Paraíba,Nordeste,2014,Assistência hospitalar e ambulatorial,774739540.778390,198.346270,39.504093
+25,PB,Paraíba,Nordeste,2014,Atenção básica,3678496.679523,0.941757,0.187567
+25,PB,Paraíba,Nordeste,2014,Demais subfunções,1054274754.677665,269.911957,53.757639
+25,PB,Paraíba,Nordeste,2014,Suporte profilático e terapêutico,103166299.009348,26.412297,5.260466
+25,PB,Paraíba,Nordeste,2014,Vigilância em saúde,25303601.383367,6.478145,1.290235
+25,PB,Paraíba,Nordeste,2015,Assistência hospitalar e ambulatorial,774781534.823624,197.043197,41.884367
+25,PB,Paraíba,Nordeste,2015,Atenção básica,1181760.682725,0.300547,0.063885
+25,PB,Paraíba,Nordeste,2015,Demais subfunções,925797513.765888,235.449728,50.048228
+25,PB,Paraíba,Nordeste,2015,Suporte profilático e terapêutico,134310697.690226,34.158028,7.260780
+25,PB,Paraíba,Nordeste,2015,Vigilância em saúde,13739279.169689,3.494187,0.742740
+25,PB,Paraíba,Nordeste,2016,Administração geral,747064592.643477,188.773996,41.098406
+25,PB,Paraíba,Nordeste,2016,Assistência hospitalar e ambulatorial,758867392.612646,191.756417,41.747715
+25,PB,Paraíba,Nordeste,2016,Atenção básica,11035419.853575,2.788514,0.607094
+25,PB,Paraíba,Nordeste,2016,Demais subfunções,195905965.350653,49.503018,10.777412
+25,PB,Paraíba,Nordeste,2016,Suporte profilático e terapêutico,80638058.793834,20.376241,4.436157
+25,PB,Paraíba,Nordeste,2016,Vigilância em saúde,24234484.908302,6.123755,1.333216
+25,PB,Paraíba,Nordeste,2017,Administração geral,751068621.917212,188.639045,41.175075
+25,PB,Paraíba,Nordeste,2017,Assistência hospitalar e ambulatorial,770935294.891940,193.628776,42.264206
+25,PB,Paraíba,Nordeste,2017,Atenção básica,14022929.552993,3.522011,0.768765
+25,PB,Paraíba,Nordeste,2017,Demais subfunções,173497614.775279,43.575811,9.511484
+25,PB,Paraíba,Nordeste,2017,Suporte profilático e terapêutico,92479996.468694,23.227356,5.069937
+25,PB,Paraíba,Nordeste,2017,Vigilância em saúde,22081140.292705,5.545918,1.210532
+25,PB,Paraíba,Nordeste,2018,Administração geral,758201619.504848,189.152570,39.938764
+25,PB,Paraíba,Nordeste,2018,Assistência hospitalar e ambulatorial,900435668.747047,224.636451,47.431035
+25,PB,Paraíba,Nordeste,2018,Atenção básica,12608680.325440,3.145554,0.664170
+25,PB,Paraíba,Nordeste,2018,Demais subfunções,105978540.314194,26.439027,5.582489
+25,PB,Paraíba,Nordeste,2018,Suporte profilático e terapêutico,100349217.323743,25.034650,5.285960
+25,PB,Paraíba,Nordeste,2018,Vigilância em saúde,20836613.450745,5.198220,1.097582
+25,PB,Paraíba,Nordeste,2019,Administração geral,648844722.898204,160.692237,37.838019
+25,PB,Paraíba,Nordeste,2019,Assistência hospitalar e ambulatorial,836357097.671456,207.131365,48.772988
+25,PB,Paraíba,Nordeste,2019,Atenção básica,14468764.999960,3.583320,0.843760
+25,PB,Paraíba,Nordeste,2019,Demais subfunções,81265639.232094,20.126167,4.739086
+25,PB,Paraíba,Nordeste,2019,Suporte profilático e terapêutico,113842200.942827,28.194046,6.638820
+25,PB,Paraíba,Nordeste,2019,Vigilância em saúde,20017254.871101,4.957453,1.167326
+25,PB,Paraíba,Nordeste,2020,Administração geral,1092437364.973606,268.746577,55.415324
+25,PB,Paraíba,Nordeste,2020,Assistência hospitalar e ambulatorial,680117933.765694,167.313360,34.499878
+25,PB,Paraíba,Nordeste,2020,Atenção básica,18237857.700424,4.486630,0.925139
+25,PB,Paraíba,Nordeste,2020,Demais subfunções,29968108.347752,7.372346,1.520172
+25,PB,Paraíba,Nordeste,2020,Suporte profilático e terapêutico,122227848.467383,30.068832,6.200169
+25,PB,Paraíba,Nordeste,2020,Vigilância em saúde,28374192.234422,6.980233,1.439318
+25,PB,Paraíba,Nordeste,2021,Administração geral,1283665944.428280,314.024973,55.478111
+25,PB,Paraíba,Nordeste,2021,Assistência hospitalar e ambulatorial,867876811.716870,212.309903,37.508330
+25,PB,Paraíba,Nordeste,2021,Atenção básica,8649987.158970,2.116058,0.373839
+25,PB,Paraíba,Nordeste,2021,Demais subfunções,49962433.666500,12.222379,2.159301
+25,PB,Paraíba,Nordeste,2021,Suporte profilático e terapêutico,78218611.681590,19.134727,3.380491
+25,PB,Paraíba,Nordeste,2021,Vigilância em saúde,25450391.427030,6.225964,1.099928
+25,PB,Paraíba,Nordeste,2022,Administração geral,1174829271.208919,286.123193,53.168100
+25,PB,Paraíba,Nordeste,2022,Assistência hospitalar e ambulatorial,809767423.765640,197.214393,36.646853
+25,PB,Paraíba,Nordeste,2022,Atenção básica,8248124.246154,2.008785,0.373277
+25,PB,Paraíba,Nordeste,2022,Demais subfunções,72134737.292903,17.568018,3.264531
+25,PB,Paraíba,Nordeste,2022,Suporte profilático e terapêutico,119883327.679006,29.196924,5.425443
+25,PB,Paraíba,Nordeste,2022,Vigilância em saúde,24787779.762321,6.036927,1.121796
+25,PB,Paraíba,Nordeste,2023,Administração geral,1272612456.370000,308.551904,48.112719
+25,PB,Paraíba,Nordeste,2023,Assistência hospitalar e ambulatorial,1111766468.030000,269.553908,42.031734
+25,PB,Paraíba,Nordeste,2023,Atenção básica,11276373.710000,2.734019,0.426318
+25,PB,Paraíba,Nordeste,2023,Demais subfunções,69542097.120000,16.860865,2.629127
+25,PB,Paraíba,Nordeste,2023,Suporte profilático e terapêutico,154720029.490000,37.512724,5.849386
+25,PB,Paraíba,Nordeste,2023,Vigilância em saúde,25147082.210000,6.097049,0.950717
+25,PB,Paraíba,Nordeste,2024,Administração geral,1411938810.790733,340.633338,46.439259
+25,PB,Paraíba,Nordeste,2024,Assistência hospitalar e ambulatorial,1381479511.695814,333.284965,45.437440
+25,PB,Paraíba,Nordeste,2024,Atenção básica,14660157.361201,3.536795,0.482179
+25,PB,Paraíba,Nordeste,2024,Demais subfunções,61790205.569780,14.907023,2.032306
+25,PB,Paraíba,Nordeste,2024,Suporte profilático e terapêutico,150600342.219791,36.332663,4.953308
+25,PB,Paraíba,Nordeste,2024,Vigilância em saúde,19930094.063284,4.808179,0.655509
+25,PB,Paraíba,Nordeste,2025,Administração geral,1648076026.323671,395.747074,44.849555
+25,PB,Paraíba,Nordeste,2025,Assistência hospitalar e ambulatorial,1653553275.700663,397.062308,44.998609
+25,PB,Paraíba,Nordeste,2025,Atenção básica,15361598.500420,3.688730,0.418039
+25,PB,Paraíba,Nordeste,2025,Demais subfunções,149409313.895142,35.877167,4.065918
+25,PB,Paraíba,Nordeste,2025,Suporte profilático e terapêutico,183133037.096072,43.975134,4.983651
+25,PB,Paraíba,Nordeste,2025,Vigilância em saúde,25143188.560503,6.037551,0.684229
+26,PE,Pernambuco,Nordeste,2014,Assistência hospitalar e ambulatorial,6265058271.558716,684.340541,81.099774
+26,PE,Pernambuco,Nordeste,2014,Atenção básica,49586327.908078,5.416380,0.641884
+26,PE,Pernambuco,Nordeste,2014,Demais subfunções,992317603.521678,108.392155,12.845329
+26,PE,Pernambuco,Nordeste,2014,Suporte profilático e terapêutico,360005117.605834,39.323832,4.660186
+26,PE,Pernambuco,Nordeste,2014,Vigilância em saúde,58156869.528264,6.352551,0.752828
+26,PE,Pernambuco,Nordeste,2015,Assistência hospitalar e ambulatorial,5935305039.792105,644.224043,86.637105
+26,PE,Pernambuco,Nordeste,2015,Atenção básica,23864531.169992,2.590280,0.348348
+26,PE,Pernambuco,Nordeste,2015,Demais subfunções,628522420.040063,68.220462,9.174484
+26,PE,Pernambuco,Nordeste,2015,Suporte profilático e terapêutico,221596540.757528,24.052314,3.234624
+26,PE,Pernambuco,Nordeste,2015,Vigilância em saúde,41477138.371034,4.501971,0.605438
+26,PE,Pernambuco,Nordeste,2016,Administração geral,423233719.422518,45.692341,6.568878
+26,PE,Pernambuco,Nordeste,2016,Assistência hospitalar e ambulatorial,5641836028.918341,609.093005,87.565176
+26,PE,Pernambuco,Nordeste,2016,Atenção básica,16742030.785835,1.807471,0.259848
+26,PE,Pernambuco,Nordeste,2016,Demais subfunções,91977027.805835,9.929846,1.427547
+26,PE,Pernambuco,Nordeste,2016,Suporte profilático e terapêutico,233101949.039513,25.165702,3.617903
+26,PE,Pernambuco,Nordeste,2016,Vigilância em saúde,36122641.069325,3.899803,0.560648
+26,PE,Pernambuco,Nordeste,2017,Administração geral,362784792.780656,38.991580,5.415149
+26,PE,Pernambuco,Nordeste,2017,Assistência hospitalar e ambulatorial,5921522183.898560,636.436556,88.388280
+26,PE,Pernambuco,Nordeste,2017,Atenção básica,24611396.891083,2.645197,0.367365
+26,PE,Pernambuco,Nordeste,2017,Demais subfunções,102597141.027803,11.026991,1.531428
+26,PE,Pernambuco,Nordeste,2017,Suporte profilático e terapêutico,244799116.038464,26.310651,3.654022
+26,PE,Pernambuco,Nordeste,2017,Vigilância em saúde,43128111.094359,4.635346,0.643757
+26,PE,Pernambuco,Nordeste,2018,Administração geral,325039317.713604,34.769911,4.930600
+26,PE,Pernambuco,Nordeste,2018,Assistência hospitalar e ambulatorial,5917470673.372027,633.000129,89.763552
+26,PE,Pernambuco,Nordeste,2018,Atenção básica,30953279.147123,3.311116,0.469538
+26,PE,Pernambuco,Nordeste,2018,Demais subfunções,96232912.046246,10.294169,1.459780
+26,PE,Pernambuco,Nordeste,2018,Suporte profilático e terapêutico,183537116.156606,19.633222,2.784119
+26,PE,Pernambuco,Nordeste,2018,Vigilância em saúde,39053376.271393,4.177594,0.592410
+26,PE,Pernambuco,Nordeste,2019,Administração geral,307977067.565727,32.775704,4.535283
+26,PE,Pernambuco,Nordeste,2019,Assistência hospitalar e ambulatorial,6117957332.537036,651.088605,90.093297
+26,PE,Pernambuco,Nordeste,2019,Atenção básica,29080426.361991,3.094813,0.428240
+26,PE,Pernambuco,Nordeste,2019,Demais subfunções,80317481.883837,8.547591,1.182759
+26,PE,Pernambuco,Nordeste,2019,Suporte profilático e terapêutico,214815908.649172,22.861256,3.163388
+26,PE,Pernambuco,Nordeste,2019,Vigilância em saúde,40542691.126163,4.314656,0.597033
+26,PE,Pernambuco,Nordeste,2020,Administração geral,435991491.191181,46.190618,5.348319
+26,PE,Pernambuco,Nordeste,2020,Assistência hospitalar e ambulatorial,7277197733.694318,770.974365,89.269577
+26,PE,Pernambuco,Nordeste,2020,Atenção básica,26888426.458453,2.848663,0.329841
+26,PE,Pernambuco,Nordeste,2020,Demais subfunções,84904401.496258,8.995099,1.041525
+26,PE,Pernambuco,Nordeste,2020,Suporte profilático e terapêutico,278651126.354312,29.521374,3.418221
+26,PE,Pernambuco,Nordeste,2020,Vigilância em saúde,48301670.669640,5.117265,0.592518
+26,PE,Pernambuco,Nordeste,2021,Administração geral,448315865.496270,47.339761,5.234587
+26,PE,Pernambuco,Nordeste,2021,Assistência hospitalar e ambulatorial,7575101947.100070,799.890303,88.447753
+26,PE,Pernambuco,Nordeste,2021,Atenção básica,31141854.965340,3.288414,0.363616
+26,PE,Pernambuco,Nordeste,2021,Demais subfunções,63051965.333460,6.657951,0.736202
+26,PE,Pernambuco,Nordeste,2021,Suporte profilático e terapêutico,411038639.145360,43.403485,4.799334
+26,PE,Pernambuco,Nordeste,2021,Vigilância em saúde,35843073.458490,3.784837,0.418508
+26,PE,Pernambuco,Nordeste,2022,Administração geral,588806139.482043,62.025127,6.762459
+26,PE,Pernambuco,Nordeste,2022,Assistência hospitalar e ambulatorial,7444796400.142090,784.238493,85.503744
+26,PE,Pernambuco,Nordeste,2022,Atenção básica,93182188.867939,9.815857,1.070201
+26,PE,Pernambuco,Nordeste,2022,Demais subfunções,78074003.672891,8.224354,0.896683
+26,PE,Pernambuco,Nordeste,2022,Suporte profilático e terapêutico,467265780.457160,49.222006,5.366564
+26,PE,Pernambuco,Nordeste,2022,Vigilância em saúde,34858415.493292,3.672003,0.400350
+26,PE,Pernambuco,Nordeste,2023,Administração geral,2145514984.580000,225.499902,25.524571
+26,PE,Pernambuco,Nordeste,2023,Assistência hospitalar e ambulatorial,5808674569.020000,610.508692,69.104120
+26,PE,Pernambuco,Nordeste,2023,Atenção básica,35025803.420000,3.681314,0.416692
+26,PE,Pernambuco,Nordeste,2023,Demais subfunções,69042259.170000,7.256543,0.821376
+26,PE,Pernambuco,Nordeste,2023,Suporte profilático e terapêutico,323025271.890000,33.950901,3.842938
+26,PE,Pernambuco,Nordeste,2023,Vigilância em saúde,24402051.440000,2.564727,0.290304
+26,PE,Pernambuco,Nordeste,2024,Administração geral,2268676828.646486,237.831002,24.622747
+26,PE,Pernambuco,Nordeste,2024,Assistência hospitalar e ambulatorial,6480514855.676600,679.368399,70.335305
+26,PE,Pernambuco,Nordeste,2024,Atenção básica,34629701.544188,3.630317,0.375848
+26,PE,Pernambuco,Nordeste,2024,Demais subfunções,5344155.204717,0.560241,0.058002
+26,PE,Pernambuco,Nordeste,2024,Suporte profilático e terapêutico,399654053.459964,41.896723,4.337586
+26,PE,Pernambuco,Nordeste,2024,Vigilância em saúde,24924234.022469,2.612869,0.270511
+26,PE,Pernambuco,Nordeste,2025,Administração geral,944415347.410282,98.767481,9.393118
+26,PE,Pernambuco,Nordeste,2025,Assistência hospitalar e ambulatorial,8611114050.716064,900.555088,85.645804
+26,PE,Pernambuco,Nordeste,2025,Atenção básica,40771427.342574,4.263899,0.405511
+26,PE,Pernambuco,Nordeste,2025,Demais subfunções,4907597.392919,0.513239,0.048811
+26,PE,Pernambuco,Nordeste,2025,Suporte profilático e terapêutico,425129049.969315,44.460232,4.228317
+26,PE,Pernambuco,Nordeste,2025,Vigilância em saúde,27995251.969168,2.927759,0.278440
+27,AL,Alagoas,Nordeste,2014,Assistência hospitalar e ambulatorial,996843555.241102,314.225673,61.239219
+27,AL,Alagoas,Nordeste,2014,Atenção básica,32925436.508192,10.378777,2.022713
+27,AL,Alagoas,Nordeste,2014,Demais subfunções,570153404.689016,179.724127,35.026308
+27,AL,Alagoas,Nordeste,2014,Suporte profilático e terapêutico,3128181.654345,0.986067,0.192174
+27,AL,Alagoas,Nordeste,2014,Vigilância em saúde,24735622.441065,7.797179,1.519587
+27,AL,Alagoas,Nordeste,2015,Assistência hospitalar e ambulatorial,1069246355.627393,336.116481,64.388311
+27,AL,Alagoas,Nordeste,2015,Atenção básica,20621158.443816,6.482240,1.241773
+27,AL,Alagoas,Nordeste,2015,Demais subfunções,556134018.780644,174.820151,33.489504
+27,AL,Alagoas,Nordeste,2015,Suporte profilático e terapêutico,4974311.459939,1.563670,0.299545
+27,AL,Alagoas,Nordeste,2015,Vigilância em saúde,9645985.095171,3.032205,0.580866
+27,AL,Alagoas,Nordeste,2016,Administração geral,374977272.973603,117.624947,24.388894
+27,AL,Alagoas,Nordeste,2016,Assistência hospitalar e ambulatorial,1112127059.287120,348.858172,72.333846
+27,AL,Alagoas,Nordeste,2016,Atenção básica,9562099.172620,2.999492,0.621928
+27,AL,Alagoas,Nordeste,2016,Demais subfunções,2480258.344056,0.778021,0.161318
+27,AL,Alagoas,Nordeste,2016,Suporte profilático e terapêutico,33714910.805289,10.575880,2.192851
+27,AL,Alagoas,Nordeste,2016,Vigilância em saúde,4630340.299816,1.452471,0.301162
+27,AL,Alagoas,Nordeste,2017,Administração geral,341448883.371014,106.931509,23.163385
+27,AL,Alagoas,Nordeste,2017,Assistência hospitalar e ambulatorial,1068170323.023296,334.518783,72.463088
+27,AL,Alagoas,Nordeste,2017,Atenção básica,5535553.586554,1.733569,0.375524
+27,AL,Alagoas,Nordeste,2017,Demais subfunções,5239953.035257,1.640996,0.355471
+27,AL,Alagoas,Nordeste,2017,Suporte profilático e terapêutico,47786800.690155,14.965387,3.241786
+27,AL,Alagoas,Nordeste,2017,Vigilância em saúde,5907374.158746,1.850012,0.400747
+27,AL,Alagoas,Nordeste,2018,Administração geral,449048546.770385,140.322058,26.464276
+27,AL,Alagoas,Nordeste,2018,Assistência hospitalar e ambulatorial,1099277943.810667,343.510617,64.784965
+27,AL,Alagoas,Nordeste,2018,Atenção básica,26593913.378887,8.310266,1.567289
+27,AL,Alagoas,Nordeste,2018,Demais subfunções,4577945.148391,1.430551,0.269797
+27,AL,Alagoas,Nordeste,2018,Suporte profilático e terapêutico,96728423.724293,30.226423,5.700603
+27,AL,Alagoas,Nordeste,2018,Vigilância em saúde,20583492.158279,6.432084,1.213070
+27,AL,Alagoas,Nordeste,2019,Administração geral,432317797.714556,134.732838,25.672038
+27,AL,Alagoas,Nordeste,2019,Assistência hospitalar e ambulatorial,1183187648.492279,368.743159,70.260438
+27,AL,Alagoas,Nordeste,2019,Atenção básica,14098207.656863,4.393739,0.837184
+27,AL,Alagoas,Nordeste,2019,Demais subfunções,1168604.458884,0.364198,0.069394
+27,AL,Alagoas,Nordeste,2019,Suporte profilático e terapêutico,38815988.612333,12.097092,2.304984
+27,AL,Alagoas,Nordeste,2019,Vigilância em saúde,14414414.284084,4.492285,0.855961
+27,AL,Alagoas,Nordeste,2020,Administração geral,408820602.439181,127.167375,21.359191
+27,AL,Alagoas,Nordeste,2020,Alimentação e nutrição,1007159.717844,0.313286,0.052620
+27,AL,Alagoas,Nordeste,2020,Assistência hospitalar e ambulatorial,1404484425.919917,436.877684,73.378521
+27,AL,Alagoas,Nordeste,2020,Atenção básica,13673468.849422,4.253257,0.714382
+27,AL,Alagoas,Nordeste,2020,Demais subfunções,570080.052220,0.177329,0.029784
+27,AL,Alagoas,Nordeste,2020,Suporte profilático e terapêutico,65746169.339873,20.450945,3.434966
+27,AL,Alagoas,Nordeste,2020,Vigilância em saúde,19724704.065092,6.135549,1.030534
+27,AL,Alagoas,Nordeste,2021,Administração geral,367268591.556090,114.135876,14.176999
+27,AL,Alagoas,Nordeste,2021,Alimentação e nutrição,929958.516000,0.289003,0.035897
+27,AL,Alagoas,Nordeste,2021,Assistência hospitalar e ambulatorial,2079721195.000650,646.313915,80.279681
+27,AL,Alagoas,Nordeste,2021,Atenção básica,37331109.976950,11.601370,1.441025
+27,AL,Alagoas,Nordeste,2021,Demais subfunções,3239245.369350,1.006659,0.125039
+27,AL,Alagoas,Nordeste,2021,Suporte profilático e terapêutico,59996265.121530,18.645009,2.315926
+27,AL,Alagoas,Nordeste,2021,Vigilância em saúde,42108386.181840,13.086002,1.625433
+27,AL,Alagoas,Nordeste,2022,Administração geral,466892712.699522,145.070678,18.267569
+27,AL,Alagoas,Nordeste,2022,Alimentação e nutrição,850986.080832,0.264414,0.033296
+27,AL,Alagoas,Nordeste,2022,Assistência hospitalar e ambulatorial,1995286710.450251,619.965974,78.067264
+27,AL,Alagoas,Nordeste,2022,Atenção básica,33151526.710733,10.300684,1.297081
+27,AL,Alagoas,Nordeste,2022,Demais subfunções,1115708.455578,0.346668,0.043653
+27,AL,Alagoas,Nordeste,2022,Suporte profilático e terapêutico,40224266.832016,12.498292,1.573808
+27,AL,Alagoas,Nordeste,2022,Vigilância em saúde,18333900.329560,5.696622,0.717329
+27,AL,Alagoas,Nordeste,2023,Administração geral,503775362.940000,156.519688,20.032195
+27,AL,Alagoas,Nordeste,2023,Alimentação e nutrição,1305300.900000,0.405548,0.051904
+27,AL,Alagoas,Nordeste,2023,Assistência hospitalar e ambulatorial,1916881701.220000,595.562522,76.223156
+27,AL,Alagoas,Nordeste,2023,Atenção básica,29196311.310000,9.071102,1.160966
+27,AL,Alagoas,Nordeste,2023,Demais subfunções,1314672.100000,0.408460,0.052277
+27,AL,Alagoas,Nordeste,2023,Suporte profilático e terapêutico,43503110.810000,13.516130,1.729864
+27,AL,Alagoas,Nordeste,2023,Vigilância em saúde,18852101.490000,5.857224,0.749638
+27,AL,Alagoas,Nordeste,2024,Administração geral,131692881.231589,40.897089,4.512299
+27,AL,Alagoas,Nordeste,2024,Assistência hospitalar e ambulatorial,2357498451.816710,732.118730,80.776857
+27,AL,Alagoas,Nordeste,2024,Atenção básica,39091312.397402,12.139767,1.339417
+27,AL,Alagoas,Nordeste,2024,Demais subfunções,332925079.075467,103.389542,11.407279
+27,AL,Alagoas,Nordeste,2024,Suporte profilático e terapêutico,34320607.231121,10.658229,1.175954
+27,AL,Alagoas,Nordeste,2024,Vigilância em saúde,23003690.054261,7.143772,0.788194
+27,AL,Alagoas,Nordeste,2025,Administração geral,515545048.549208,160.065004,18.145175
+27,AL,Alagoas,Nordeste,2025,Assistência hospitalar e ambulatorial,2237400527.702381,694.661942,78.747774
+27,AL,Alagoas,Nordeste,2025,Atenção básica,46152599.998533,14.329332,1.624392
+27,AL,Alagoas,Nordeste,2025,Demais subfunções,3208289.477447,0.996101,0.112919
+27,AL,Alagoas,Nordeste,2025,Suporte profilático e terapêutico,26606803.756397,8.260807,0.936456
+27,AL,Alagoas,Nordeste,2025,Vigilância em saúde,12310554.284418,3.822147,0.433284
+28,SE,Sergipe,Nordeste,2014,Assistência hospitalar e ambulatorial,1125159178.153638,519.898280,73.130135
+28,SE,Sergipe,Nordeste,2014,Atenção básica,116085398.709119,53.639165,7.545013
+28,SE,Sergipe,Nordeste,2014,Demais subfunções,171324997.383034,79.163529,11.135331
+28,SE,Sergipe,Nordeste,2014,Suporte profilático e terapêutico,71337372.605322,32.962605,4.636599
+28,SE,Sergipe,Nordeste,2014,Vigilância em saúde,54664232.089658,25.258506,3.552922
+28,SE,Sergipe,Nordeste,2015,Assistência hospitalar e ambulatorial,1034760312.095842,474.170862,72.123838
+28,SE,Sergipe,Nordeste,2015,Atenção básica,113769961.398367,52.134200,7.929881
+28,SE,Sergipe,Nordeste,2015,Demais subfunções,162395419.581291,74.416438,11.319125
+28,SE,Sergipe,Nordeste,2015,Suporte profilático e terapêutico,72586232.414426,33.262076,5.059334
+28,SE,Sergipe,Nordeste,2015,Vigilância em saúde,51187528.418721,23.456287,3.567822
+28,SE,Sergipe,Nordeste,2016,Administração geral,143093116.445932,65.092269,10.133739
+28,SE,Sergipe,Nordeste,2016,Assistência hospitalar e ambulatorial,984526077.407511,447.855481,69.723342
+28,SE,Sergipe,Nordeste,2016,Atenção básica,141797243.210839,64.502784,10.041966
+28,SE,Sergipe,Nordeste,2016,Demais subfunções,10512685.815614,4.782163,0.744500
+28,SE,Sergipe,Nordeste,2016,Suporte profilático e terapêutico,77985642.642615,35.475239,5.522880
+28,SE,Sergipe,Nordeste,2016,Vigilância em saúde,54131826.558626,24.624269,3.833572
+28,SE,Sergipe,Nordeste,2017,Administração geral,385051553.821453,174.017140,27.211618
+28,SE,Sergipe,Nordeste,2017,Assistência hospitalar e ambulatorial,904850878.705054,408.931117,63.945871
+28,SE,Sergipe,Nordeste,2017,Atenção básica,149712.333848,0.067660,0.010580
+28,SE,Sergipe,Nordeste,2017,Demais subfunções,9191927.048443,4.154126,0.649594
+28,SE,Sergipe,Nordeste,2017,Suporte profilático e terapêutico,79280195.708469,35.829262,5.602737
+28,SE,Sergipe,Nordeste,2017,Vigilância em saúde,36502020.844939,16.496433,2.579600
+28,SE,Sergipe,Nordeste,2018,Administração geral,484331142.225416,217.474788,31.684495
+28,SE,Sergipe,Nordeste,2018,Assistência hospitalar e ambulatorial,968472768.676846,434.864480,63.356592
+28,SE,Sergipe,Nordeste,2018,Atenção básica,200724.200874,0.090129,0.013131
+28,SE,Sergipe,Nordeste,2018,Demais subfunções,9257017.052131,4.156594,0.605585
+28,SE,Sergipe,Nordeste,2018,Suporte profilático e terapêutico,34715731.407644,15.588088,2.271071
+28,SE,Sergipe,Nordeste,2018,Vigilância em saúde,31628769.730839,14.201978,2.069125
+28,SE,Sergipe,Nordeste,2019,Administração geral,132752583.721791,59.230172,8.428357
+28,SE,Sergipe,Nordeste,2019,Assistência hospitalar e ambulatorial,1364432502.308248,608.768350,86.626746
+28,SE,Sergipe,Nordeste,2019,Atenção básica,197972.090946,0.088329,0.012569
+28,SE,Sergipe,Nordeste,2019,Demais subfunções,36037613.947985,16.078889,2.288000
+28,SE,Sergipe,Nordeste,2019,Suporte profilático e terapêutico,38776443.794917,17.300872,2.461886
+28,SE,Sergipe,Nordeste,2019,Vigilância em saúde,2873598.745057,1.282112,0.182443
+28,SE,Sergipe,Nordeste,2020,Administração geral,189967822.905307,84.272161,10.094396
+28,SE,Sergipe,Nordeste,2020,Assistência hospitalar e ambulatorial,1606586871.551695,712.702530,85.369846
+28,SE,Sergipe,Nordeste,2020,Atenção básica,8497124.395293,3.769433,0.451515
+28,SE,Sergipe,Nordeste,2020,Demais subfunções,38933815.506343,17.271540,2.068842
+28,SE,Sergipe,Nordeste,2020,Suporte profilático e terapêutico,33094727.854511,14.681245,1.758568
+28,SE,Sergipe,Nordeste,2020,Vigilância em saúde,4833378.923235,2.144149,0.256833
+28,SE,Sergipe,Nordeste,2021,Administração geral,192641689.327230,85.053884,9.175415
+28,SE,Sergipe,Nordeste,2021,Assistência hospitalar e ambulatorial,1828342599.689250,807.237729,87.082930
+28,SE,Sergipe,Nordeste,2021,Atenção básica,9265090.345830,4.090661,0.441291
+28,SE,Sergipe,Nordeste,2021,Demais subfunções,38266611.802920,16.895221,1.822617
+28,SE,Sergipe,Nordeste,2021,Suporte profilático e terapêutico,22986710.396820,10.148940,1.094844
+28,SE,Sergipe,Nordeste,2021,Vigilância em saúde,8039196.053910,3.549413,0.382902
+28,SE,Sergipe,Nordeste,2022,Administração geral,308156140.155106,135.537311,13.131458
+28,SE,Sergipe,Nordeste,2022,Alimentação e nutrição,1265.582560,0.000557,0.000054
+28,SE,Sergipe,Nordeste,2022,Assistência hospitalar e ambulatorial,1939486618.680415,853.050670,82.647348
+28,SE,Sergipe,Nordeste,2022,Atenção básica,88169.507557,0.038780,0.003757
+28,SE,Sergipe,Nordeste,2022,Demais subfunções,42426672.731393,18.660661,1.807928
+28,SE,Sergipe,Nordeste,2022,Suporte profilático e terapêutico,51737412.142402,22.755833,2.204686
+28,SE,Sergipe,Nordeste,2022,Vigilância em saúde,4805306.832800,2.113534,0.204769
+28,SE,Sergipe,Nordeste,2023,Administração geral,306023102.590000,134.103377,13.307716
+28,SE,Sergipe,Nordeste,2023,Assistência hospitalar e ambulatorial,1890403920.240000,828.400040,82.206075
+28,SE,Sergipe,Nordeste,2023,Atenção básica,158894.000000,0.069629,0.006910
+28,SE,Sergipe,Nordeste,2023,Demais subfunções,53677229.680000,23.522073,2.334207
+28,SE,Sergipe,Nordeste,2023,Suporte profilático e terapêutico,46208877.520000,20.249342,2.009439
+28,SE,Sergipe,Nordeste,2023,Vigilância em saúde,3119495.720000,1.367004,0.135654
+28,SE,Sergipe,Nordeste,2024,Administração geral,374655817.573253,163.528252,13.156888
+28,SE,Sergipe,Nordeste,2024,Assistência hospitalar e ambulatorial,2335701132.000649,1019.477360,82.023439
+28,SE,Sergipe,Nordeste,2024,Atenção básica,435078.114240,0.189901,0.015279
+28,SE,Sergipe,Nordeste,2024,Demais subfunções,55284086.235468,24.130174,1.941426
+28,SE,Sergipe,Nordeste,2024,Suporte profilático e terapêutico,79881535.920548,34.866369,2.805221
+28,SE,Sergipe,Nordeste,2024,Vigilância em saúde,1644399.109164,0.717741,0.057747
+28,SE,Sergipe,Nordeste,2025,Administração geral,496835373.838940,216.069397,16.133824
+28,SE,Sergipe,Nordeste,2025,Assistência hospitalar e ambulatorial,2358609916.767920,1025.739007,76.591562
+28,SE,Sergipe,Nordeste,2025,Atenção básica,5562135.115518,2.418924,0.180620
+28,SE,Sergipe,Nordeste,2025,Demais subfunções,72551047.448170,31.551822,2.355963
+28,SE,Sergipe,Nordeste,2025,Suporte profilático e terapêutico,76149577.771546,33.116791,2.472819
+28,SE,Sergipe,Nordeste,2025,Vigilância em saúde,69756379.747625,30.336445,2.265211
+29,BA,Bahia,Nordeste,2014,Assistência hospitalar e ambulatorial,6359359515.023093,441.327633,69.058783
+29,BA,Bahia,Nordeste,2014,Atenção básica,80312868.620477,5.573563,0.872149
+29,BA,Bahia,Nordeste,2014,Demais subfunções,2428365684.658870,168.524028,26.370577
+29,BA,Bahia,Nordeste,2014,Suporte profilático e terapêutico,264381125.839079,18.347555,2.871018
+29,BA,Bahia,Nordeste,2014,Vigilância em saúde,76198791.108469,5.288053,0.827473
+29,BA,Bahia,Nordeste,2015,Assistência hospitalar e ambulatorial,5978523171.155341,413.154008,69.221976
+29,BA,Bahia,Nordeste,2015,Atenção básica,1594222608.199097,110.170930,18.458612
+29,BA,Bahia,Nordeste,2015,Demais subfunções,808754626.784973,55.890093,9.364117
+29,BA,Bahia,Nordeste,2015,Suporte profilático e terapêutico,203615057.266938,14.071097,2.357545
+29,BA,Bahia,Nordeste,2015,Vigilância em saúde,51626143.642675,3.567695,0.597750
+29,BA,Bahia,Nordeste,2016,Administração geral,1798097708.072706,123.775611,20.656118
+29,BA,Bahia,Nordeste,2016,Assistência hospitalar e ambulatorial,6356891215.278757,437.589176,73.026452
+29,BA,Bahia,Nordeste,2016,Atenção básica,103628179.673896,7.133451,1.190456
+29,BA,Bahia,Nordeste,2016,Demais subfunções,173230303.435106,11.924650,1.990028
+29,BA,Bahia,Nordeste,2016,Suporte profilático e terapêutico,229988204.631382,15.831693,2.642050
+29,BA,Bahia,Nordeste,2016,Vigilância em saúde,43080296.330754,2.965517,0.494896
+29,BA,Bahia,Nordeste,2017,Administração geral,1726519681.623860,118.427612,18.793538
+29,BA,Bahia,Nordeste,2017,Assistência hospitalar e ambulatorial,6847501128.350912,469.692420,74.536523
+29,BA,Bahia,Nordeste,2017,Atenção básica,95652693.218673,6.561130,1.041200
+29,BA,Bahia,Nordeste,2017,Demais subfunções,196409373.310657,13.472359,2.137958
+29,BA,Bahia,Nordeste,2017,Suporte profilático e terapêutico,263957674.761706,18.105717,2.873236
+29,BA,Bahia,Nordeste,2017,Vigilância em saúde,56732413.579038,3.891461,0.617545
+29,BA,Bahia,Nordeste,2018,Administração geral,1547515979.023333,105.757725,16.529708
+29,BA,Bahia,Nordeste,2018,Assistência hospitalar e ambulatorial,7199340880.998572,492.005200,76.899371
+29,BA,Bahia,Nordeste,2018,Atenção básica,143109189.017008,9.780127,1.528613
+29,BA,Bahia,Nordeste,2018,Demais subfunções,182171051.241620,12.449626,1.945850
+29,BA,Bahia,Nordeste,2018,Suporte profilático e terapêutico,241355787.550997,16.494330,2.578029
+29,BA,Bahia,Nordeste,2018,Vigilância em saúde,48535465.319032,3.316929,0.518429
+29,BA,Bahia,Nordeste,2019,Administração geral,1513234621.188226,102.988421,15.881982
+29,BA,Bahia,Nordeste,2019,Assistência hospitalar e ambulatorial,7377047881.477812,502.070535,77.424970
+29,BA,Bahia,Nordeste,2019,Atenção básica,145323757.273588,9.890511,1.525229
+29,BA,Bahia,Nordeste,2019,Demais subfunções,176104176.512603,11.985379,1.848281
+29,BA,Bahia,Nordeste,2019,Suporte profilático e terapêutico,267351081.036853,18.195503,2.805953
+29,BA,Bahia,Nordeste,2019,Vigilância em saúde,48934258.772549,3.330390,0.513584
+29,BA,Bahia,Nordeste,2020,Administração geral,1391008907.741590,94.314954,13.443452
+29,BA,Bahia,Nordeste,2020,Assistência hospitalar e ambulatorial,7441434543.221400,504.553603,71.917992
+29,BA,Bahia,Nordeste,2020,Atenção básica,116600533.373901,7.905898,1.126890
+29,BA,Bahia,Nordeste,2020,Demais subfunções,187646058.635793,12.723017,1.813512
+29,BA,Bahia,Nordeste,2020,Suporte profilático e terapêutico,324417413.677187,21.996562,3.135343
+29,BA,Bahia,Nordeste,2020,Vigilância em saúde,886003724.436134,60.073951,8.562812
+29,BA,Bahia,Nordeste,2021,Administração geral,1300536274.613130,87.943774,12.244937
+29,BA,Bahia,Nordeste,2021,Assistência hospitalar e ambulatorial,7444880188.786170,503.431449,70.095770
+29,BA,Bahia,Nordeste,2021,Atenção básica,124134669.854370,8.394131,1.168765
+29,BA,Bahia,Nordeste,2021,Demais subfunções,163540815.372630,11.058820,1.539786
+29,BA,Bahia,Nordeste,2021,Suporte profilático e terapêutico,337028014.150650,22.790226,3.173219
+29,BA,Bahia,Nordeste,2021,Vigilância em saúde,1250892052.683840,84.586774,11.777522
+29,BA,Bahia,Nordeste,2022,Administração geral,1427603804.748351,96.385871,13.435950
+29,BA,Bahia,Nordeste,2022,Assistência hospitalar e ambulatorial,8108296154.728457,547.438429,76.311551
+29,BA,Bahia,Nordeste,2022,Atenção básica,115011139.598297,7.765074,1.082432
+29,BA,Bahia,Nordeste,2022,Demais subfunções,279745040.793877,18.887222,2.632832
+29,BA,Bahia,Nordeste,2022,Suporte profilático e terapêutico,386062235.475416,26.065316,3.633440
+29,BA,Bahia,Nordeste,2022,Vigilância em saúde,308535705.162582,20.831047,2.903796
+29,BA,Bahia,Nordeste,2023,Administração geral,1501655400.390000,101.266103,12.637582
+29,BA,Bahia,Nordeste,2023,Assistência hospitalar e ambulatorial,9249292024.469999,623.738150,77.839888
+29,BA,Bahia,Nordeste,2023,Atenção básica,118523584.180000,7.992793,0.997467
+29,BA,Bahia,Nordeste,2023,Demais subfunções,351858763.720000,23.728058,2.961161
+29,BA,Bahia,Nordeste,2023,Suporte profilático e terapêutico,519223147.740000,35.014495,4.369661
+29,BA,Bahia,Nordeste,2023,Vigilância em saúde,141905174.790000,9.569562,1.194241
+29,BA,Bahia,Nordeste,2024,Administração geral,1600566147.081731,107.778509,12.111269
+29,BA,Bahia,Nordeste,2024,Assistência hospitalar e ambulatorial,10280297327.859173,692.252000,77.789631
+29,BA,Bahia,Nordeste,2024,Atenção básica,117186731.960462,7.891090,0.886736
+29,BA,Bahia,Nordeste,2024,Demais subfunções,454697977.314150,30.618335,3.440639
+29,BA,Bahia,Nordeste,2024,Suporte profilático e terapêutico,647927772.652335,43.629993,4.902783
+29,BA,Bahia,Nordeste,2024,Vigilância em saúde,114835104.695735,7.732737,0.868942
+29,BA,Bahia,Nordeste,2025,Administração geral,1664604939.053168,111.937015,12.248950
+29,BA,Bahia,Nordeste,2025,Assistência hospitalar e ambulatorial,10525993138.600145,707.824556,77.455232
+29,BA,Bahia,Nordeste,2025,Atenção básica,137712657.821603,9.260542,1.013355
+29,BA,Bahia,Nordeste,2025,Demais subfunções,502600513.544482,33.797570,3.698372
+29,BA,Bahia,Nordeste,2025,Suporte profilático e terapêutico,648788965.105654,43.628070,4.774096
+29,BA,Bahia,Nordeste,2025,Vigilância em saúde,110076619.129602,7.402146,0.809996
+31,MG,Minas Gerais,Sudeste,2014,Alimentação e nutrição,5321061.045387,0.261594,0.047647
+31,MG,Minas Gerais,Sudeste,2014,Assistência hospitalar e ambulatorial,5299500912.317490,260.534022,47.453808
+31,MG,Minas Gerais,Sudeste,2014,Atenção básica,1053454260.680624,51.789910,9.433042
+31,MG,Minas Gerais,Sudeste,2014,Demais subfunções,3654703482.152044,179.672504,32.725647
+31,MG,Minas Gerais,Sudeste,2014,Suporte profilático e terapêutico,979277051.581302,48.143211,8.768831
+31,MG,Minas Gerais,Sudeste,2014,Vigilância em saúde,175447388.641937,8.625343,1.571025
+31,MG,Minas Gerais,Sudeste,2015,Alimentação e nutrição,5220633.790737,0.255036,0.043290
+31,MG,Minas Gerais,Sudeste,2015,Assistência hospitalar e ambulatorial,6153678754.495968,300.616401,51.026761
+31,MG,Minas Gerais,Sudeste,2015,Atenção básica,731108863.517796,35.715760,6.062409
+31,MG,Minas Gerais,Sudeste,2015,Demais subfunções,3658467543.976203,178.721605,30.336285
+31,MG,Minas Gerais,Sudeste,2015,Suporte profilático e terapêutico,1298252303.882516,63.421565,10.765205
+31,MG,Minas Gerais,Sudeste,2015,Vigilância em saúde,212980593.084208,10.404420,1.766051
+31,MG,Minas Gerais,Sudeste,2016,Administração geral,2766118147.588858,134.354749,24.499123
+31,MG,Minas Gerais,Sudeste,2016,Assistência hospitalar e ambulatorial,5632063245.675821,273.558252,49.882399
+31,MG,Minas Gerais,Sudeste,2016,Atenção básica,1128551261.424152,54.815526,9.995421
+31,MG,Minas Gerais,Sudeste,2016,Demais subfunções,263851295.672711,12.815676,2.336894
+31,MG,Minas Gerais,Sudeste,2016,Suporte profilático e terapêutico,1285145765.917872,62.421570,11.382357
+31,MG,Minas Gerais,Sudeste,2016,Vigilância em saúde,214952639.922582,10.440591,1.903806
+31,MG,Minas Gerais,Sudeste,2017,Administração geral,2834552536.961162,136.967969,24.191852
+31,MG,Minas Gerais,Sudeste,2017,Assistência hospitalar e ambulatorial,6309291096.444798,304.870267,53.847453
+31,MG,Minas Gerais,Sudeste,2017,Atenção básica,878591695.876100,42.454292,7.498453
+31,MG,Minas Gerais,Sudeste,2017,Demais subfunções,251033945.300954,12.130172,2.142481
+31,MG,Minas Gerais,Sudeste,2017,Suporte profilático e terapêutico,1189688741.131608,57.486763,10.153551
+31,MG,Minas Gerais,Sudeste,2017,Vigilância em saúde,253814227.981717,12.264518,2.166210
+31,MG,Minas Gerais,Sudeste,2018,Administração geral,2882621875.517100,138.579342,29.234266
+31,MG,Minas Gerais,Sudeste,2018,Assistência hospitalar e ambulatorial,4668077949.601698,224.413468,47.341566
+31,MG,Minas Gerais,Sudeste,2018,Atenção básica,551376821.276640,26.506923,5.591818
+31,MG,Minas Gerais,Sudeste,2018,Demais subfunções,655895016.361870,31.531538,6.651795
+31,MG,Minas Gerais,Sudeste,2018,Suporte profilático e terapêutico,805257331.938866,38.711991,8.166561
+31,MG,Minas Gerais,Sudeste,2018,Vigilância em saúde,297192509.036032,14.287251,3.013994
+31,MG,Minas Gerais,Sudeste,2019,Administração geral,2769183537.785885,132.390711,21.449666
+31,MG,Minas Gerais,Sudeste,2019,Assistência hospitalar e ambulatorial,5536175799.226805,264.676660,42.882358
+31,MG,Minas Gerais,Sudeste,2019,Atenção básica,1808070071.305017,86.441249,14.005030
+31,MG,Minas Gerais,Sudeste,2019,Demais subfunções,595810621.161741,28.484855,4.615057
+31,MG,Minas Gerais,Sudeste,2019,Suporte profilático e terapêutico,1013838806.254480,48.470186,7.853038
+31,MG,Minas Gerais,Sudeste,2019,Vigilância em saúde,1187068889.943542,56.752069,9.194851
+31,MG,Minas Gerais,Sudeste,2020,Administração geral,622929342.827695,29.618157,5.171232
+31,MG,Minas Gerais,Sudeste,2020,Assistência hospitalar e ambulatorial,6818113250.151620,324.177935,56.600393
+31,MG,Minas Gerais,Sudeste,2020,Atenção básica,1189057888.815768,56.535630,9.870934
+31,MG,Minas Gerais,Sudeste,2020,Demais subfunções,523692757.504777,24.899797,4.347422
+31,MG,Minas Gerais,Sudeste,2020,Suporte profilático e terapêutico,1372555992.118339,65.260337,11.394238
+31,MG,Minas Gerais,Sudeste,2020,Vigilância em saúde,1519703668.123068,72.256705,12.615781
+31,MG,Minas Gerais,Sudeste,2021,Administração geral,668840792.021100,31.673072,4.980521
+31,MG,Minas Gerais,Sudeste,2021,Assistência hospitalar e ambulatorial,8533842493.741380,404.121590,63.547228
+31,MG,Minas Gerais,Sudeste,2021,Atenção básica,1490940554.630580,70.603748,11.102283
+31,MG,Minas Gerais,Sudeste,2021,Demais subfunções,1167418495.759050,55.283305,8.693178
+31,MG,Minas Gerais,Sudeste,2021,Suporte profilático e terapêutico,797950782.272790,37.787098,5.941938
+31,MG,Minas Gerais,Sudeste,2021,Vigilância em saúde,770141132.455320,36.470167,5.734853
+31,MG,Minas Gerais,Sudeste,2022,Administração geral,814370386.832175,38.452874,6.392788
+31,MG,Minas Gerais,Sudeste,2022,Assistência hospitalar e ambulatorial,8482882821.681812,400.544065,66.590422
+31,MG,Minas Gerais,Sudeste,2022,Atenção básica,1495404034.420561,70.609865,11.738885
+31,MG,Minas Gerais,Sudeste,2022,Demais subfunções,865055789.454332,40.846133,6.790667
+31,MG,Minas Gerais,Sudeste,2022,Suporte profilático e terapêutico,662454792.091300,31.279736,5.200254
+31,MG,Minas Gerais,Sudeste,2022,Vigilância em saúde,418725480.540798,19.771345,3.286985
+31,MG,Minas Gerais,Sudeste,2023,Administração geral,912132474.080000,42.929132,6.741205
+31,MG,Minas Gerais,Sudeste,2023,Assistência hospitalar e ambulatorial,9251910340.260000,435.437273,68.377156
+31,MG,Minas Gerais,Sudeste,2023,Atenção básica,1314368278.590000,61.860191,9.713968
+31,MG,Minas Gerais,Sudeste,2023,Demais subfunções,1008585180.920000,47.468638,7.454048
+31,MG,Minas Gerais,Sudeste,2023,Suporte profilático e terapêutico,614919238.200000,28.940916,4.544621
+31,MG,Minas Gerais,Sudeste,2023,Vigilância em saúde,428788068.740000,20.180730,3.169001
+31,MG,Minas Gerais,Sudeste,2024,Administração geral,1008591658.060671,47.301331,7.402150
+31,MG,Minas Gerais,Sudeste,2024,Assistência hospitalar e ambulatorial,9061283195.645363,424.959645,66.501619
+31,MG,Minas Gerais,Sudeste,2024,Atenção básica,849820351.571750,39.855211,6.236912
+31,MG,Minas Gerais,Sudeste,2024,Demais subfunções,1356128845.376049,63.600267,9.952758
+31,MG,Minas Gerais,Sudeste,2024,Suporte profilático e terapêutico,853566695.126193,40.030909,6.264407
+31,MG,Minas Gerais,Sudeste,2024,Vigilância em saúde,496267365.318771,23.274143,3.642153
+31,MG,Minas Gerais,Sudeste,2025,Administração geral,2583127564.822397,120.743903,18.319486
+31,MG,Minas Gerais,Sudeste,2025,Assistência hospitalar e ambulatorial,7784124609.709778,363.855661,55.204848
+31,MG,Minas Gerais,Sudeste,2025,Atenção básica,1051383970.489119,49.145155,7.456393
+31,MG,Minas Gerais,Sudeste,2025,Demais subfunções,1297477032.569433,60.648356,9.201680
+31,MG,Minas Gerais,Sudeste,2025,Suporte profilático e terapêutico,903347660.878817,42.225449,6.406523
+31,MG,Minas Gerais,Sudeste,2025,Vigilância em saúde,480975907.712382,22.482400,3.411071
+32,ES,Espírito Santo,Sudeste,2014,Assistência hospitalar e ambulatorial,2289240220.906538,603.397231,60.810238
+32,ES,Espírito Santo,Sudeste,2014,Atenção básica,41156251.440535,10.847952,1.093254
+32,ES,Espírito Santo,Sudeste,2014,Demais subfunções,1234501235.455979,325.389455,32.792677
+32,ES,Espírito Santo,Sudeste,2014,Suporte profilático e terapêutico,173472807.406391,45.723909,4.608045
+32,ES,Espírito Santo,Sudeste,2014,Vigilância em saúde,26193305.097825,6.904023,0.695786
+32,ES,Espírito Santo,Sudeste,2015,Assistência hospitalar e ambulatorial,2452759012.834598,639.733412,67.297730
+32,ES,Espírito Santo,Sudeste,2015,Atenção básica,2241500.098612,0.584632,0.061501
+32,ES,Espírito Santo,Sudeste,2015,Demais subfunções,1002671755.298164,261.518812,27.510870
+32,ES,Espírito Santo,Sudeste,2015,Suporte profilático e terapêutico,166497266.492086,43.426143,4.568279
+32,ES,Espírito Santo,Sudeste,2015,Vigilância em saúde,20468994.570016,5.338763,0.561619
+32,ES,Espírito Santo,Sudeste,2016,Administração geral,798054195.901332,206.169206,25.680078
+32,ES,Espírito Santo,Sudeste,2016,Assistência hospitalar e ambulatorial,2071502301.241448,535.151607,66.657554
+32,ES,Espírito Santo,Sudeste,2016,Demais subfunções,58502261.586111,15.113466,1.882507
+32,ES,Espírito Santo,Sudeste,2016,Suporte profilático e terapêutico,156600112.196642,40.456050,5.039135
+32,ES,Espírito Santo,Sudeste,2016,Vigilância em saúde,23019388.516262,5.946826,0.740726
+32,ES,Espírito Santo,Sudeste,2017,Administração geral,791754019.315509,202.777226,24.582574
+32,ES,Espírito Santo,Sudeste,2017,Assistência hospitalar e ambulatorial,2128997325.687418,545.260473,66.101634
+32,ES,Espírito Santo,Sudeste,2017,Demais subfunções,54531478.995889,13.966133,1.693107
+32,ES,Espírito Santo,Sudeste,2017,Suporte profilático e terapêutico,226317648.024329,57.962528,7.026766
+32,ES,Espírito Santo,Sudeste,2017,Vigilância em saúde,19193344.679677,4.915634,0.595920
+32,ES,Espírito Santo,Sudeste,2018,Administração geral,822032108.352284,208.790262,23.796534
+32,ES,Espírito Santo,Sudeste,2018,Assistência hospitalar e ambulatorial,2328959314.071124,591.538969,67.419701
+32,ES,Espírito Santo,Sudeste,2018,Demais subfunções,50812777.744081,12.906081,1.470950
+32,ES,Espírito Santo,Sudeste,2018,Suporte profilático e terapêutico,230817108.973802,58.625891,6.681792
+32,ES,Espírito Santo,Sudeste,2018,Vigilância em saúde,21798197.546303,5.536586,0.631023
+32,ES,Espírito Santo,Sudeste,2019,Administração geral,743639509.274006,187.314313,22.404927
+32,ES,Espírito Santo,Sudeste,2019,Assistência hospitalar e ambulatorial,2333980094.670444,587.902973,70.319896
+32,ES,Espírito Santo,Sudeste,2019,Atenção básica,1426510.872584,0.359322,0.042979
+32,ES,Espírito Santo,Sudeste,2019,Demais subfunções,37714572.400804,9.499871,1.136293
+32,ES,Espírito Santo,Sudeste,2019,Suporte profilático e terapêutico,184613703.528644,46.502087,5.562180
+32,ES,Espírito Santo,Sudeste,2019,Vigilância em saúde,17714861.742951,4.462172,0.533727
+32,ES,Espírito Santo,Sudeste,2020,Administração geral,803357353.445960,200.765708,20.377175
+32,ES,Espírito Santo,Sudeste,2020,Assistência hospitalar e ambulatorial,2842435512.201921,710.348358,72.098432
+32,ES,Espírito Santo,Sudeste,2020,Atenção básica,6153084.448245,1.537707,0.156073
+32,ES,Espírito Santo,Sudeste,2020,Demais subfunções,46869690.130648,11.713127,1.188851
+32,ES,Espírito Santo,Sudeste,2020,Suporte profilático e terapêutico,222065462.156376,55.496012,5.632695
+32,ES,Espírito Santo,Sudeste,2020,Vigilância em saúde,21556231.560626,5.387082,0.546774
+32,ES,Espírito Santo,Sudeste,2021,Administração geral,906584137.642170,225.096191,21.144557
+32,ES,Espírito Santo,Sudeste,2021,Assistência hospitalar e ambulatorial,3095189879.441490,768.506113,72.190120
+32,ES,Espírito Santo,Sudeste,2021,Atenção básica,17166145.500000,4.262190,0.400372
+32,ES,Espírito Santo,Sudeste,2021,Demais subfunções,60729700.469490,15.078605,1.416419
+32,ES,Espírito Santo,Sudeste,2021,Suporte profilático e terapêutico,179950072.364820,44.679886,4.197034
+32,ES,Espírito Santo,Sudeste,2021,Vigilância em saúde,27933354.661500,6.935585,0.651499
+32,ES,Espírito Santo,Sudeste,2022,Administração geral,302072930.828593,74.569099,7.250023
+32,ES,Espírito Santo,Sudeste,2022,Assistência hospitalar e ambulatorial,3498717109.609356,863.686065,83.972373
+32,ES,Espírito Santo,Sudeste,2022,Atenção básica,55498580.353462,13.700265,1.332016
+32,ES,Espírito Santo,Sudeste,2022,Demais subfunções,94662248.250531,23.368127,2.271980
+32,ES,Espírito Santo,Sudeste,2022,Suporte profilático e terapêutico,197295945.478618,48.704069,4.735281
+32,ES,Espírito Santo,Sudeste,2022,Vigilância em saúde,18262947.754852,4.508353,0.438327
+32,ES,Espírito Santo,Sudeste,2023,Administração geral,296650225.700000,72.778527,6.585630
+32,ES,Espírito Santo,Sudeste,2023,Assistência hospitalar e ambulatorial,3816518157.420000,936.323476,84.726632
+32,ES,Espírito Santo,Sudeste,2023,Atenção básica,108047531.020000,26.507784,2.398653
+32,ES,Espírito Santo,Sudeste,2023,Demais subfunções,50666595.470000,12.430263,1.124797
+32,ES,Espírito Santo,Sudeste,2023,Suporte profilático e terapêutico,212375307.150000,52.102984,4.714728
+32,ES,Espírito Santo,Sudeste,2023,Vigilância em saúde,20250455.930000,4.968135,0.449560
+32,ES,Espírito Santo,Sudeste,2024,Administração geral,355080426.490310,86.560034,7.185684
+32,ES,Espírito Santo,Sudeste,2024,Assistência hospitalar e ambulatorial,4110331831.997150,1001.999652,83.179871
+32,ES,Espírito Santo,Sudeste,2024,Atenção básica,130324724.760984,31.770021,2.637352
+32,ES,Espírito Santo,Sudeste,2024,Demais subfunções,55154698.509529,13.445384,1.116153
+32,ES,Espírito Santo,Sudeste,2024,Suporte profilático e terapêutico,257322488.855336,62.729009,5.207378
+32,ES,Espírito Santo,Sudeste,2024,Vigilância em saúde,33284023.314218,8.113841,0.673561
+32,ES,Espírito Santo,Sudeste,2025,Administração geral,364105374.885640,88.228315,7.042439
+32,ES,Espírito Santo,Sudeste,2025,Assistência hospitalar e ambulatorial,4350000694.435515,1054.071866,84.136671
+32,ES,Espírito Santo,Sudeste,2025,Atenção básica,140647450.465062,34.081034,2.720369
+32,ES,Espírito Santo,Sudeste,2025,Demais subfunções,64484295.515359,15.625534,1.247240
+32,ES,Espírito Santo,Sudeste,2025,Suporte profilático e terapêutico,225349401.188231,54.605615,4.358654
+32,ES,Espírito Santo,Sudeste,2025,Vigilância em saúde,25573008.576327,6.196732,0.494627
+33,RJ,Rio de Janeiro,Sudeste,2014,Assistência hospitalar e ambulatorial,5928103202.026885,351.068594,68.948486
+33,RJ,Rio de Janeiro,Sudeste,2014,Atenção básica,100826389.400899,5.971046,1.172690
+33,RJ,Rio de Janeiro,Sudeste,2014,Demais subfunções,2095825884.423969,124.117044,24.376097
+33,RJ,Rio de Janeiro,Sudeste,2014,Suporte profilático e terapêutico,409024647.030623,24.222876,4.757277
+33,RJ,Rio de Janeiro,Sudeste,2014,Vigilância em saúde,64092825.431847,3.795645,0.745450
+33,RJ,Rio de Janeiro,Sudeste,2015,Assistência hospitalar e ambulatorial,5818932760.292095,342.857773,73.274641
+33,RJ,Rio de Janeiro,Sudeste,2015,Atenção básica,8555363.272247,0.504091,0.107733
+33,RJ,Rio de Janeiro,Sudeste,2015,Demais subfunções,1706224462.451029,100.532579,21.485552
+33,RJ,Rio de Janeiro,Sudeste,2015,Suporte profilático e terapêutico,326344396.080276,19.228563,4.109477
+33,RJ,Rio de Janeiro,Sudeste,2015,Vigilância em saúde,81207116.049807,4.784811,1.022597
+33,RJ,Rio de Janeiro,Sudeste,2016,Administração geral,1095797528.790533,64.293304,16.372944
+33,RJ,Rio de Janeiro,Sudeste,2016,Assistência hospitalar e ambulatorial,4923957900.066191,288.901477,73.571701
+33,RJ,Rio de Janeiro,Sudeste,2016,Atenção básica,214713030.499012,12.597775,3.208152
+33,RJ,Rio de Janeiro,Sudeste,2016,Demais subfunções,165525972.363332,9.711841,2.473219
+33,RJ,Rio de Janeiro,Sudeste,2016,Suporte profilático e terapêutico,255976828.681095,15.018829,3.824698
+33,RJ,Rio de Janeiro,Sudeste,2016,Vigilância em saúde,36762226.891439,2.156936,0.549286
+33,RJ,Rio de Janeiro,Sudeste,2017,Administração geral,991215195.663607,57.964452,11.811242
+33,RJ,Rio de Janeiro,Sudeste,2017,Assistência hospitalar e ambulatorial,5800554915.230150,339.205843,69.118956
+33,RJ,Rio de Janeiro,Sudeste,2017,Atenção básica,858923277.077109,50.228262,10.234862
+33,RJ,Rio de Janeiro,Sudeste,2017,Demais subfunções,202250390.329664,11.827233,2.410000
+33,RJ,Rio de Janeiro,Sudeste,2017,Suporte profilático e terapêutico,297258517.791549,17.383134,3.542109
+33,RJ,Rio de Janeiro,Sudeste,2017,Vigilância em saúde,241930959.068052,14.147680,2.882830
+33,RJ,Rio de Janeiro,Sudeste,2018,Administração geral,959400103.569233,55.945145,12.354115
+33,RJ,Rio de Janeiro,Sudeste,2018,Assistência hospitalar e ambulatorial,5545685853.550625,323.383538,71.411335
+33,RJ,Rio de Janeiro,Sudeste,2018,Atenção básica,529900198.992844,30.899875,6.823481
+33,RJ,Rio de Janeiro,Sudeste,2018,Demais subfunções,206255195.060882,12.027283,2.655931
+33,RJ,Rio de Janeiro,Sudeste,2018,Suporte profilático e terapêutico,271159113.989866,15.812002,3.491693
+33,RJ,Rio de Janeiro,Sudeste,2018,Vigilância em saúde,253433744.485749,14.778389,3.263445
+33,RJ,Rio de Janeiro,Sudeste,2019,Administração geral,1005831586.031645,58.499263,14.236187
+33,RJ,Rio de Janeiro,Sudeste,2019,Assistência hospitalar e ambulatorial,5417663027.606643,315.091808,76.679702
+33,RJ,Rio de Janeiro,Sudeste,2019,Atenção básica,194628043.370567,11.319586,2.754697
+33,RJ,Rio de Janeiro,Sudeste,2019,Demais subfunções,196164225.293228,11.408930,2.776440
+33,RJ,Rio de Janeiro,Sudeste,2019,Suporte profilático e terapêutico,168993700.306962,9.828690,2.391878
+33,RJ,Rio de Janeiro,Sudeste,2019,Vigilância em saúde,82035092.259884,4.771169,1.161096
+33,RJ,Rio de Janeiro,Sudeste,2020,Administração geral,931827118.989538,54.105831,11.523251
+33,RJ,Rio de Janeiro,Sudeste,2020,Assistência hospitalar e ambulatorial,6310785925.157283,366.430970,78.041053
+33,RJ,Rio de Janeiro,Sudeste,2020,Atenção básica,302867788.459523,17.585787,3.745353
+33,RJ,Rio de Janeiro,Sudeste,2020,Demais subfunções,220040442.177883,12.776480,2.721085
+33,RJ,Rio de Janeiro,Sudeste,2020,Suporte profilático e terapêutico,131660562.051586,7.644770,1.628154
+33,RJ,Rio de Janeiro,Sudeste,2020,Vigilância em saúde,189313299.190632,10.992332,2.341104
+33,RJ,Rio de Janeiro,Sudeste,2021,Administração geral,1028647772.226630,59.734065,10.880233
+33,RJ,Rio de Janeiro,Sudeste,2021,Alimentação e nutrição,253207.647000,0.014704,0.002678
+33,RJ,Rio de Janeiro,Sudeste,2021,Assistência hospitalar e ambulatorial,7387244569.919971,428.980800,78.136507
+33,RJ,Rio de Janeiro,Sudeste,2021,Atenção básica,682438530.554550,39.629530,7.218302
+33,RJ,Rio de Janeiro,Sudeste,2021,Demais subfunções,140437966.391730,8.155299,1.485443
+33,RJ,Rio de Janeiro,Sudeste,2021,Suporte profilático e terapêutico,131685178.578570,7.647021,1.392863
+33,RJ,Rio de Janeiro,Sudeste,2021,Vigilância em saúde,83573306.820540,4.853142,0.883973
+33,RJ,Rio de Janeiro,Sudeste,2022,Administração geral,1246587117.785347,72.426476,12.735735
+33,RJ,Rio de Janeiro,Sudeste,2022,Alimentação e nutrição,87.858624,0.000005,0.000001
+33,RJ,Rio de Janeiro,Sudeste,2022,Assistência hospitalar e ambulatorial,7668387630.304070,445.531871,78.343945
+33,RJ,Rio de Janeiro,Sudeste,2022,Atenção básica,311002991.299826,18.069215,3.177357
+33,RJ,Rio de Janeiro,Sudeste,2022,Demais subfunções,196849593.985034,11.436924,2.011110
+33,RJ,Rio de Janeiro,Sudeste,2022,Suporte profilático e terapêutico,228342045.193490,13.266630,2.332852
+33,RJ,Rio de Janeiro,Sudeste,2022,Vigilância em saúde,136935526.926326,7.955928,1.398999
+33,RJ,Rio de Janeiro,Sudeste,2023,Administração geral,1351086552.680000,78.488511,16.268803
+33,RJ,Rio de Janeiro,Sudeste,2023,Alimentação e nutrição,1100.080000,0.000064,0.000013
+33,RJ,Rio de Janeiro,Sudeste,2023,Assistência hospitalar e ambulatorial,6502988399.340000,377.777335,78.304264
+33,RJ,Rio de Janeiro,Sudeste,2023,Atenção básica,112385304.160000,6.528786,1.353262
+33,RJ,Rio de Janeiro,Sudeste,2023,Demais subfunções,209971629.930000,12.197857,2.528326
+33,RJ,Rio de Janeiro,Sudeste,2023,Suporte profilático e terapêutico,114057083.720000,6.625905,1.373393
+33,RJ,Rio de Janeiro,Sudeste,2023,Vigilância em saúde,14279110.490000,0.829515,0.171939
+33,RJ,Rio de Janeiro,Sudeste,2024,Administração geral,1296937285.669374,75.317158,12.966173
+33,RJ,Rio de Janeiro,Sudeste,2024,Assistência hospitalar e ambulatorial,8317823464.376369,483.041726,83.157713
+33,RJ,Rio de Janeiro,Sudeste,2024,Demais subfunções,178052947.810810,10.340085,1.780090
+33,RJ,Rio de Janeiro,Sudeste,2024,Suporte profilático e terapêutico,165090679.427313,9.587326,1.650499
+33,RJ,Rio de Janeiro,Sudeste,2024,Vigilância em saúde,44563444.773539,2.587937,0.445525
+33,RJ,Rio de Janeiro,Sudeste,2025,Administração geral,1240419697.941531,72.018830,12.434713
+33,RJ,Rio de Janeiro,Sudeste,2025,Assistência hospitalar e ambulatorial,8337205716.199841,484.058581,83.577161
+33,RJ,Rio de Janeiro,Sudeste,2025,Atenção básica,15801033.059489,0.917409,0.158399
+33,RJ,Rio de Janeiro,Sudeste,2025,Demais subfunções,173574613.156760,10.077751,1.740016
+33,RJ,Rio de Janeiro,Sudeste,2025,Suporte profilático e terapêutico,161491543.438367,9.376207,1.618888
+33,RJ,Rio de Janeiro,Sudeste,2025,Vigilância em saúde,46966774.205445,2.726893,0.470823
+35,SP,São Paulo,Sudeste,2014,Alimentação e nutrição,190070481.600000,4.332268,0.564164
+35,SP,São Paulo,Sudeste,2014,Assistência hospitalar e ambulatorial,27767821584.932598,632.910788,82.419953
+35,SP,São Paulo,Sudeste,2014,Atenção básica,416303135.737045,9.488780,1.235664
+35,SP,São Paulo,Sudeste,2014,Demais subfunções,1895566551.095138,43.205569,5.626387
+35,SP,São Paulo,Sudeste,2014,Suporte profilático e terapêutico,3240225567.182513,73.854325,9.617580
+35,SP,São Paulo,Sudeste,2014,Vigilância em saúde,180667081.240786,4.117937,0.536253
+35,SP,São Paulo,Sudeste,2015,Alimentação e nutrição,155346835.233134,3.513209,0.469707
+35,SP,São Paulo,Sudeste,2015,Assistência hospitalar e ambulatorial,26296141719.649483,594.694078,79.508994
+35,SP,São Paulo,Sudeste,2015,Atenção básica,537259696.156261,12.150268,1.624458
+35,SP,São Paulo,Sudeste,2015,Demais subfunções,2822101801.403288,63.822566,8.532905
+35,SP,São Paulo,Sudeste,2015,Suporte profilático e terapêutico,3099258544.050822,70.090537,9.370916
+35,SP,São Paulo,Sudeste,2015,Vigilância em saúde,163057695.614211,3.687592,0.493021
+35,SP,São Paulo,Sudeste,2016,Administração geral,1505726647.277451,33.813675,4.835835
+35,SP,São Paulo,Sudeste,2016,Alimentação e nutrição,160197693.459042,3.597514,0.514496
+35,SP,São Paulo,Sudeste,2016,Assistência hospitalar e ambulatorial,25528379381.966366,573.283546,81.987683
+35,SP,São Paulo,Sudeste,2016,Atenção básica,597690965.980088,13.422176,1.919562
+35,SP,São Paulo,Sudeste,2016,Demais subfunções,587613126.686108,13.195861,1.887195
+35,SP,São Paulo,Sudeste,2016,Suporte profilático e terapêutico,2589625006.050281,58.154471,8.316915
+35,SP,São Paulo,Sudeste,2016,Vigilância em saúde,167614122.358426,3.764063,0.538314
+35,SP,São Paulo,Sudeste,2017,Administração geral,1631886726.101530,36.418673,5.118589
+35,SP,São Paulo,Sudeste,2017,Alimentação e nutrição,142887649.201262,3.188811,0.448183
+35,SP,São Paulo,Sudeste,2017,Assistência hospitalar e ambulatorial,26211018596.831169,584.949006,82.213693
+35,SP,São Paulo,Sudeste,2017,Atenção básica,452880435.170835,10.106893,1.420508
+35,SP,São Paulo,Sudeste,2017,Demais subfunções,475765049.319107,10.617607,1.492289
+35,SP,São Paulo,Sudeste,2017,Suporte profilático e terapêutico,2815499778.411516,62.833262,8.831119
+35,SP,São Paulo,Sudeste,2017,Vigilância em saúde,151634736.539509,3.384019,0.475619
+35,SP,São Paulo,Sudeste,2018,Administração geral,1525486982.037966,33.852943,4.764371
+35,SP,São Paulo,Sudeste,2018,Alimentação e nutrição,190133276.400000,4.219355,0.593820
+35,SP,São Paulo,Sudeste,2018,Assistência hospitalar e ambulatorial,26530623251.647522,588.756046,82.859915
+35,SP,São Paulo,Sudeste,2018,Atenção básica,516752050.603876,11.467537,1.613910
+35,SP,São Paulo,Sudeste,2018,Demais subfunções,482389360.296671,10.704975,1.506589
+35,SP,São Paulo,Sudeste,2018,Suporte profilático e terapêutico,2634830113.271881,58.471003,8.229049
+35,SP,São Paulo,Sudeste,2018,Vigilância em saúde,138431595.370997,3.072014,0.432347
+35,SP,São Paulo,Sudeste,2019,Administração geral,1137298384.854557,25.102523,3.554746
+35,SP,São Paulo,Sudeste,2019,Alimentação e nutrição,187034077.554784,4.128228,0.584595
+35,SP,São Paulo,Sudeste,2019,Assistência hospitalar e ambulatorial,26862824929.153919,592.917991,83.962584
+35,SP,São Paulo,Sudeste,2019,Atenção básica,518555038.819193,11.445580,1.620798
+35,SP,São Paulo,Sudeste,2019,Demais subfunções,527557993.167610,11.644294,1.648938
+35,SP,São Paulo,Sudeste,2019,Suporte profilático e terapêutico,2616477529.096730,57.751059,8.178076
+35,SP,São Paulo,Sudeste,2019,Vigilância em saúde,144056582.042511,3.179626,0.450264
+35,SP,São Paulo,Sudeste,2020,Administração geral,1046304446.542780,22.983987,2.989522
+35,SP,São Paulo,Sudeste,2020,Alimentação e nutrição,171919984.659696,3.776536,0.491213
+35,SP,São Paulo,Sudeste,2020,Assistência hospitalar e ambulatorial,29848953529.041702,655.686758,85.285025
+35,SP,São Paulo,Sudeste,2020,Atenção básica,856735343.710256,18.819756,2.447881
+35,SP,São Paulo,Sudeste,2020,Demais subfunções,564621268.137545,12.402937,1.613247
+35,SP,São Paulo,Sudeste,2020,Suporte profilático e terapêutico,2232423848.915360,49.039265,6.378526
+35,SP,São Paulo,Sudeste,2020,Vigilância em saúde,278097573.665659,6.108921,0.794586
+35,SP,São Paulo,Sudeste,2021,Administração geral,1324615751.725860,29.015557,3.905232
+35,SP,São Paulo,Sudeste,2021,Alimentação e nutrição,151346555.497800,3.315229,0.446200
+35,SP,São Paulo,Sudeste,2021,Assistência hospitalar e ambulatorial,28711445436.610741,628.920943,84.647085
+35,SP,São Paulo,Sudeste,2021,Atenção básica,584104704.305400,12.794747,1.722058
+35,SP,São Paulo,Sudeste,2021,Demais subfunções,601977854.158470,13.186256,1.774751
+35,SP,São Paulo,Sudeste,2021,Suporte profilático e terapêutico,2126093445.504630,46.571835,6.268149
+35,SP,São Paulo,Sudeste,2021,Vigilância em saúde,419417064.089010,9.187283,1.236525
+35,SP,São Paulo,Sudeste,2022,Administração geral,1205910112.367889,26.366196,3.551226
+35,SP,São Paulo,Sudeste,2022,Alimentação e nutrição,135971680.000000,2.972905,0.400416
+35,SP,São Paulo,Sudeste,2022,Assistência hospitalar e ambulatorial,28935815114.228348,632.656909,85.211680
+35,SP,São Paulo,Sudeste,2022,Atenção básica,408167923.874915,8.924243,1.201994
+35,SP,São Paulo,Sudeste,2022,Demais subfunções,743506819.897300,16.256142,2.189517
+35,SP,São Paulo,Sudeste,2022,Suporte profilático e terapêutico,2360333971.008590,51.606688,6.950833
+35,SP,São Paulo,Sudeste,2022,Vigilância em saúde,167863581.634839,3.670194,0.494333
+35,SP,São Paulo,Sudeste,2023,Administração geral,1144920994.470000,24.970704,3.436298
+35,SP,São Paulo,Sudeste,2023,Alimentação e nutrição,123198316.510000,2.686953,0.369760
+35,SP,São Paulo,Sudeste,2023,Assistência hospitalar e ambulatorial,28659020297.400002,625.052650,86.015491
+35,SP,São Paulo,Sudeste,2023,Atenção básica,404856077.410000,8.829903,1.215111
+35,SP,São Paulo,Sudeste,2023,Demais subfunções,686722425.530000,14.977402,2.061088
+35,SP,São Paulo,Sudeste,2023,Suporte profilático e terapêutico,2225476935.490000,48.537607,6.679415
+35,SP,São Paulo,Sudeste,2023,Vigilância em saúde,74245624.790000,1.619296,0.222836
+35,SP,São Paulo,Sudeste,2024,Administração geral,1316764632.665198,28.642009,3.399394
+35,SP,São Paulo,Sudeste,2024,Alimentação e nutrição,109772787.570628,2.387756,0.283392
+35,SP,São Paulo,Sudeste,2024,Assistência hospitalar e ambulatorial,32814115519.877865,713.766277,84.713782
+35,SP,São Paulo,Sudeste,2024,Atenção básica,622772889.318551,13.546435,1.607767
+35,SP,São Paulo,Sudeste,2024,Demais subfunções,646531910.181674,14.063237,1.669104
+35,SP,São Paulo,Sudeste,2024,Suporte profilático e terapêutico,3134929119.498551,68.190370,8.093215
+35,SP,São Paulo,Sudeste,2024,Vigilância em saúde,90387025.410252,1.966081,0.233346
+35,SP,São Paulo,Sudeste,2025,Administração geral,1440003008.854939,31.248844,3.569583
+35,SP,São Paulo,Sudeste,2025,Alimentação e nutrição,98614094.564016,2.139979,0.244452
+35,SP,São Paulo,Sudeste,2025,Assistência hospitalar e ambulatorial,34278920817.058029,743.871118,84.973050
+35,SP,São Paulo,Sudeste,2025,Atenção básica,734601668.138282,15.941253,1.820983
+35,SP,São Paulo,Sudeste,2025,Demais subfunções,635413216.578232,13.788810,1.575108
+35,SP,São Paulo,Sudeste,2025,Suporte profilático e terapêutico,3048808028.317241,66.160783,7.557604
+35,SP,São Paulo,Sudeste,2025,Vigilância em saúde,104571898.891328,2.269267,0.259220
+41,PR,Paraná,Sul,2014,Alimentação e nutrição,136695401.793534,12.422633,2.005511
+41,PR,Paraná,Sul,2014,Assistência hospitalar e ambulatorial,3471091686.777603,315.446595,50.925721
+41,PR,Paraná,Sul,2014,Atenção básica,454009193.522230,41.259542,6.660943
+41,PR,Paraná,Sul,2014,Demais subfunções,2067582537.817773,187.898198,30.334298
+41,PR,Paraná,Sul,2014,Suporte profilático e terapêutico,537787238.626126,48.873141,7.890083
+41,PR,Paraná,Sul,2014,Vigilância em saúde,148823259.949989,13.524791,2.183443
+41,PR,Paraná,Sul,2015,Alimentação e nutrição,120423106.385724,10.847107,1.788288
+41,PR,Paraná,Sul,2015,Assistência hospitalar e ambulatorial,3620806927.317432,326.144054,53.769137
+41,PR,Paraná,Sul,2015,Atenção básica,345813488.633520,31.149138,5.135345
+41,PR,Paraná,Sul,2015,Demais subfunções,1912943357.423923,172.308304,28.407290
+41,PR,Paraná,Sul,2015,Suporte profilático e terapêutico,616423616.098398,55.524335,9.153917
+41,PR,Paraná,Sul,2015,Vigilância em saúde,117576909.894561,10.590736,1.746022
+41,PR,Paraná,Sul,2016,Administração geral,1940036511.238552,173.284632,29.443022
+41,PR,Paraná,Sul,2016,Alimentação e nutrição,145130032.973214,12.963057,2.202570
+41,PR,Paraná,Sul,2016,Assistência hospitalar e ambulatorial,3553952353.379952,317.440069,53.936665
+41,PR,Paraná,Sul,2016,Atenção básica,229115436.730415,20.464658,3.477177
+41,PR,Paraná,Sul,2016,Demais subfunções,32753047.400571,2.925512,0.497078
+41,PR,Paraná,Sul,2016,Suporte profilático e terapêutico,522170975.912034,46.640465,7.924743
+41,PR,Paraná,Sul,2016,Vigilância em saúde,165963128.734181,14.823875,2.518744
+41,PR,Paraná,Sul,2017,Administração geral,1963852691.275514,174.020302,27.743003
+41,PR,Paraná,Sul,2017,Alimentação e nutrição,131855263.195433,11.683917,1.862696
+41,PR,Paraná,Sul,2017,Assistência hospitalar e ambulatorial,3819847849.775758,338.483165,53.962322
+41,PR,Paraná,Sul,2017,Atenção básica,454439350.500018,40.268638,6.419785
+41,PR,Paraná,Sul,2017,Demais subfunções,13597630.951471,1.204909,0.192091
+41,PR,Paraná,Sul,2017,Suporte profilático e terapêutico,605401409.016552,53.645641,8.552400
+41,PR,Paraná,Sul,2017,Vigilância em saúde,89737244.420110,7.951769,1.267702
+41,PR,Paraná,Sul,2018,Administração geral,1801005165.463297,158.344323,25.772016
+41,PR,Paraná,Sul,2018,Alimentação e nutrição,135652966.291953,11.926605,1.941166
+41,PR,Paraná,Sul,2018,Assistência hospitalar e ambulatorial,3965390809.819144,348.637048,56.743932
+41,PR,Paraná,Sul,2018,Atenção básica,402109228.955504,35.353432,5.754101
+41,PR,Paraná,Sul,2018,Demais subfunções,6626448.940844,0.582597,0.094823
+41,PR,Paraná,Sul,2018,Suporte profilático e terapêutico,611180670.976094,53.734987,8.745871
+41,PR,Paraná,Sul,2018,Vigilância em saúde,66254697.982066,5.825111,0.948091
+41,PR,Paraná,Sul,2019,Administração geral,1664323931.010434,145.124781,24.790031
+41,PR,Paraná,Sul,2019,Alimentação e nutrição,126676823.221685,11.045894,1.886846
+41,PR,Paraná,Sul,2019,Assistência hospitalar e ambulatorial,3839606544.753036,334.803849,57.190770
+41,PR,Paraná,Sul,2019,Atenção básica,277750983.803624,24.219174,4.137089
+41,PR,Paraná,Sul,2019,Demais subfunções,6183180.133507,0.539157,0.092098
+41,PR,Paraná,Sul,2019,Suporte profilático e terapêutico,742995651.850484,64.787316,11.066887
+41,PR,Paraná,Sul,2019,Vigilância em saúde,56145094.339795,4.895708,0.836279
+41,PR,Paraná,Sul,2020,Administração geral,2389963230.714428,206.726574,31.337723
+41,PR,Paraná,Sul,2020,Alimentação e nutrição,89847012.298727,7.771569,1.178094
+41,PR,Paraná,Sul,2020,Assistência hospitalar e ambulatorial,3309766039.952961,286.287498,43.398379
+41,PR,Paraná,Sul,2020,Atenção básica,521076810.602842,45.072000,6.832474
+41,PR,Paraná,Sul,2020,Demais subfunções,6468238.706140,0.559488,0.084813
+41,PR,Paraná,Sul,2020,Suporte profilático e terapêutico,693100411.838762,59.951664,9.088085
+41,PR,Paraná,Sul,2020,Vigilância em saúde,616252102.016206,53.304454,8.080433
+41,PR,Paraná,Sul,2021,Administração geral,2491570760.939190,214.231034,32.874239
+41,PR,Paraná,Sul,2021,Alimentação e nutrição,135297033.466860,11.633153,1.785134
+41,PR,Paraná,Sul,2021,Assistência hospitalar e ambulatorial,2788614415.806750,239.771536,36.793487
+41,PR,Paraná,Sul,2021,Atenção básica,493321731.566400,42.416947,6.508977
+41,PR,Paraná,Sul,2021,Demais subfunções,6288049.485090,0.540661,0.082966
+41,PR,Paraná,Sul,2021,Suporte profilático e terapêutico,634590584.045910,54.563570,8.372904
+41,PR,Paraná,Sul,2021,Vigilância em saúde,1029415363.386390,88.511521,13.582294
+41,PR,Paraná,Sul,2022,Administração geral,2695381283.524060,230.636803,37.525326
+41,PR,Paraná,Sul,2022,Assistência hospitalar e ambulatorial,3069037009.712208,262.609557,42.727393
+41,PR,Paraná,Sul,2022,Atenção básica,521064624.975179,44.586152,7.254306
+41,PR,Paraná,Sul,2022,Demais subfunções,7022938.265639,0.600935,0.097774
+41,PR,Paraná,Sul,2022,Suporte profilático e terapêutico,671366667.647294,57.447109,9.346824
+41,PR,Paraná,Sul,2022,Vigilância em saúde,218959847.968388,18.735828,3.048378
+41,PR,Paraná,Sul,2023,Administração geral,3222880560.750000,274.197584,38.938383
+41,PR,Paraná,Sul,2023,Assistência hospitalar e ambulatorial,3486365534.340000,296.614469,42.121770
+41,PR,Paraná,Sul,2023,Atenção básica,712717121.500000,60.636846,8.610946
+41,PR,Paraná,Sul,2023,Demais subfunções,4038183.080000,0.343562,0.048789
+41,PR,Paraná,Sul,2023,Suporte profilático e terapêutico,773683865.670000,65.823800,9.347538
+41,PR,Paraná,Sul,2023,Vigilância em saúde,77187947.730000,6.567029,0.932574
+41,PR,Paraná,Sul,2024,Administração geral,3279185720.869968,277.317431,36.869077
+41,PR,Paraná,Sul,2024,Assistência hospitalar e ambulatorial,3781559820.399806,319.802702,42.517452
+41,PR,Paraná,Sul,2024,Atenção básica,828549513.804773,70.069597,9.315683
+41,PR,Paraná,Sul,2024,Demais subfunções,3363415.111398,0.284441,0.037816
+41,PR,Paraná,Sul,2024,Suporte profilático e terapêutico,896824015.998185,75.843503,10.083319
+41,PR,Paraná,Sul,2024,Vigilância em saúde,104653059.757415,8.850404,1.176652
+41,PR,Paraná,Sul,2025,Administração geral,3553746894.075195,298.870677,39.633135
+41,PR,Paraná,Sul,2025,Assistência hospitalar e ambulatorial,3549991202.511540,298.554823,39.591250
+41,PR,Paraná,Sul,2025,Atenção básica,814262093.672838,68.479571,9.081052
+41,PR,Paraná,Sul,2025,Demais subfunções,2474618.377803,0.208116,0.027598
+41,PR,Paraná,Sul,2025,Suporte profilático e terapêutico,973800632.753846,81.896788,10.860304
+41,PR,Paraná,Sul,2025,Vigilância em saúde,72330058.797646,6.082969,0.806660
+42,SC,Santa Catarina,Sul,2014,Assistência hospitalar e ambulatorial,1455551048.678069,214.943704,34.495795
+42,SC,Santa Catarina,Sul,2014,Atenção básica,153288074.656494,22.636311,3.632847
+42,SC,Santa Catarina,Sul,2014,Demais subfunções,2294813543.629907,338.879028,54.385875
+42,SC,Santa Catarina,Sul,2014,Suporte profilático e terapêutico,307245092.161747,45.371406,7.281547
+42,SC,Santa Catarina,Sul,2014,Vigilância em saúde,8605123.158189,1.270733,0.203937
+42,SC,Santa Catarina,Sul,2015,Assistência hospitalar e ambulatorial,1295608042.212085,188.044153,31.496723
+42,SC,Santa Catarina,Sul,2015,Atenção básica,149330755.430125,21.673820,3.630287
+42,SC,Santa Catarina,Sul,2015,Demais subfunções,2384836922.248016,346.134498,57.976290
+42,SC,Santa Catarina,Sul,2015,Suporte profilático e terapêutico,275736261.914740,40.020276,6.703253
+42,SC,Santa Catarina,Sul,2015,Vigilância em saúde,7957363.747997,1.154929,0.193447
+42,SC,Santa Catarina,Sul,2016,Administração geral,2264372997.321640,322.952538,56.536718
+42,SC,Santa Catarina,Sul,2016,Assistência hospitalar e ambulatorial,1254682097.082546,178.947005,31.326821
+42,SC,Santa Catarina,Sul,2016,Atenção básica,172323619.205764,24.577378,4.302565
+42,SC,Santa Catarina,Sul,2016,Demais subfunções,57647841.211106,8.221930,1.439348
+42,SC,Santa Catarina,Sul,2016,Suporte profilático e terapêutico,248817331.603389,35.487170,6.212455
+42,SC,Santa Catarina,Sul,2016,Vigilância em saúde,7293084.264548,1.040164,0.182093
+42,SC,Santa Catarina,Sul,2017,Administração geral,1603097995.090189,224.666415,39.902889
+42,SC,Santa Catarina,Sul,2017,Assistência hospitalar e ambulatorial,1842963464.008074,258.282398,45.873406
+42,SC,Santa Catarina,Sul,2017,Atenção básica,107215043.891045,15.025669,2.668701
+42,SC,Santa Catarina,Sul,2017,Demais subfunções,301607337.259011,42.268807,7.507341
+42,SC,Santa Catarina,Sul,2017,Suporte profilático e terapêutico,144883407.295492,20.304707,3.606309
+42,SC,Santa Catarina,Sul,2017,Vigilância em saúde,17731360.076760,2.484964,0.441353
+42,SC,Santa Catarina,Sul,2018,Administração geral,1661354352.544485,228.643726,35.791866
+42,SC,Santa Catarina,Sul,2018,Assistência hospitalar e ambulatorial,2204081410.685416,303.336483,47.484263
+42,SC,Santa Catarina,Sul,2018,Atenção básica,116070709.539298,15.974220,2.500603
+42,SC,Santa Catarina,Sul,2018,Demais subfunções,500032580.655164,68.816934,10.772596
+42,SC,Santa Catarina,Sul,2018,Suporte profilático e terapêutico,146784441.221406,20.201194,3.162293
+42,SC,Santa Catarina,Sul,2018,Vigilância em saúde,13385765.125177,1.842215,0.288380
+42,SC,Santa Catarina,Sul,2019,Administração geral,1445182801.148103,195.196768,34.197727
+42,SC,Santa Catarina,Sul,2019,Assistência hospitalar e ambulatorial,2338537003.723738,315.859602,55.337394
+42,SC,Santa Catarina,Sul,2019,Atenção básica,116914364.619351,15.791294,2.766574
+42,SC,Santa Catarina,Sul,2019,Demais subfunções,181642631.074908,24.533958,4.298256
+42,SC,Santa Catarina,Sul,2019,Suporte profilático e terapêutico,133351846.687611,18.011458,3.155539
+42,SC,Santa Catarina,Sul,2019,Vigilância em saúde,10332913.678875,1.395638,0.244510
+42,SC,Santa Catarina,Sul,2020,Administração geral,1680540808.594047,222.825030,32.813307
+42,SC,Santa Catarina,Sul,2020,Assistência hospitalar e ambulatorial,3045880129.150928,403.857097,59.472164
+42,SC,Santa Catarina,Sul,2020,Atenção básica,148153377.689750,19.643844,2.892761
+42,SC,Santa Catarina,Sul,2020,Demais subfunções,105126170.953283,13.938812,2.052635
+42,SC,Santa Catarina,Sul,2020,Suporte profilático e terapêutico,131212370.951324,17.397614,2.561980
+42,SC,Santa Catarina,Sul,2020,Vigilância em saúde,10609383.011784,1.406712,0.207153
+42,SC,Santa Catarina,Sul,2021,Administração geral,2038576591.962360,265.728640,37.503931
+42,SC,Santa Catarina,Sul,2021,Assistência hospitalar e ambulatorial,2949321691.636920,384.444345,54.259015
+42,SC,Santa Catarina,Sul,2021,Atenção básica,137952141.656760,17.982074,2.537922
+42,SC,Santa Catarina,Sul,2021,Demais subfunções,164647420.538130,21.461806,3.029038
+42,SC,Santa Catarina,Sul,2021,Suporte profilático e terapêutico,129830043.001320,16.923358,2.388498
+42,SC,Santa Catarina,Sul,2021,Vigilância em saúde,15306564.715740,1.995212,0.281597
+42,SC,Santa Catarina,Sul,2022,Administração geral,2082628918.381624,267.112710,33.635971
+42,SC,Santa Catarina,Sul,2022,Assistência hospitalar e ambulatorial,3587388242.298669,460.109330,57.938929
+42,SC,Santa Catarina,Sul,2022,Atenção básica,142967653.554429,18.336669,2.309032
+42,SC,Santa Catarina,Sul,2022,Demais subfunções,229647923.630257,29.454061,3.708981
+42,SC,Santa Catarina,Sul,2022,Suporte profilático e terapêutico,126876453.494866,16.272853,2.049147
+42,SC,Santa Catarina,Sul,2022,Vigilância em saúde,22162481.803875,2.842504,0.357940
+42,SC,Santa Catarina,Sul,2023,Administração geral,2208808385.280000,278.636220,34.221358
+42,SC,Santa Catarina,Sul,2023,Assistência hospitalar e ambulatorial,3743955390.570000,472.291569,58.005593
+42,SC,Santa Catarina,Sul,2023,Atenção básica,122747421.140000,15.484312,1.901742
+42,SC,Santa Catarina,Sul,2023,Demais subfunções,213499197.830000,26.932445,3.307771
+42,SC,Santa Catarina,Sul,2023,Suporte profilático e terapêutico,153761927.100000,19.396722,2.382254
+42,SC,Santa Catarina,Sul,2023,Vigilância em saúde,11700808.070000,1.476031,0.181282
+42,SC,Santa Catarina,Sul,2024,Administração geral,2330835663.394732,289.241513,31.210857
+42,SC,Santa Catarina,Sul,2024,Assistência hospitalar e ambulatorial,4624185229.201908,573.831245,61.919759
+42,SC,Santa Catarina,Sul,2024,Atenção básica,123732892.815252,15.354445,1.656835
+42,SC,Santa Catarina,Sul,2024,Demais subfunções,173792151.195399,21.566473,2.327149
+42,SC,Santa Catarina,Sul,2024,Suporte profilático e terapêutico,176706615.334808,21.928139,2.366175
+42,SC,Santa Catarina,Sul,2024,Vigilância em saúde,38775885.028359,4.811835,0.519225
+42,SC,Santa Catarina,Sul,2025,Administração geral,2404860563.254199,293.742729,30.061622
+42,SC,Santa Catarina,Sul,2025,Assistência hospitalar e ambulatorial,5047080868.085835,616.477867,63.090326
+42,SC,Santa Catarina,Sul,2025,Atenção básica,126368263.284182,15.435306,1.579649
+42,SC,Santa Catarina,Sul,2025,Demais subfunções,197203458.174265,24.087501,2.465114
+42,SC,Santa Catarina,Sul,2025,Suporte profilático e terapêutico,199342196.013909,24.348738,2.491849
+42,SC,Santa Catarina,Sul,2025,Vigilância em saúde,24914539.878436,3.043197,0.311441
+43,RS,Rio Grande do Sul,Sul,2014,Assistência hospitalar e ambulatorial,6583088719.101171,596.978630,81.291000
+43,RS,Rio Grande do Sul,Sul,2014,Atenção básica,382262108.946573,34.664930,4.720348
+43,RS,Rio Grande do Sul,Sul,2014,Demais subfunções,882403935.262665,80.019625,10.896329
+43,RS,Rio Grande do Sul,Sul,2014,Suporte profilático e terapêutico,220463849.365973,19.992470,2.722389
+43,RS,Rio Grande do Sul,Sul,2014,Vigilância em saúde,29957998.016194,2.716701,0.369935
+43,RS,Rio Grande do Sul,Sul,2015,Assistência hospitalar e ambulatorial,6199368533.435982,559.979258,82.273373
+43,RS,Rio Grande do Sul,Sul,2015,Atenção básica,266524437.293831,24.074735,3.537113
+43,RS,Rio Grande do Sul,Sul,2015,Demais subfunções,762395004.196157,68.865948,10.117935
+43,RS,Rio Grande do Sul,Sul,2015,Suporte profilático e terapêutico,283055313.888445,25.567944,3.756498
+43,RS,Rio Grande do Sul,Sul,2015,Vigilância em saúde,23741606.468924,2.144542,0.315081
+43,RS,Rio Grande do Sul,Sul,2016,Administração geral,669805993.620737,60.289784,8.912158
+43,RS,Rio Grande do Sul,Sul,2016,Assistência hospitalar e ambulatorial,6027143468.502461,542.508100,80.194647
+43,RS,Rio Grande do Sul,Sul,2016,Atenção básica,416506368.468645,37.490078,5.541859
+43,RS,Rio Grande do Sul,Sul,2016,Demais subfunções,57178065.726134,5.146644,0.760787
+43,RS,Rio Grande do Sul,Sul,2016,Suporte profilático e terapêutico,324512102.687666,29.209599,4.317822
+43,RS,Rio Grande do Sul,Sul,2016,Vigilância em saúde,20497106.069988,1.844961,0.272726
+43,RS,Rio Grande do Sul,Sul,2017,Administração geral,572618944.846483,51.397105,7.427419
+43,RS,Rio Grande do Sul,Sul,2017,Assistência hospitalar e ambulatorial,6409482809.591518,575.302059,83.137167
+43,RS,Rio Grande do Sul,Sul,2017,Atenção básica,371348535.584120,33.331485,4.816748
+43,RS,Rio Grande do Sul,Sul,2017,Demais subfunções,60566994.426306,5.436369,0.785612
+43,RS,Rio Grande do Sul,Sul,2017,Suporte profilático e terapêutico,277058510.486865,24.868205,3.593716
+43,RS,Rio Grande do Sul,Sul,2017,Vigilância em saúde,18451802.129388,1.656196,0.239338
+43,RS,Rio Grande do Sul,Sul,2018,Administração geral,566873699.030563,50.760880,7.136334
+43,RS,Rio Grande do Sul,Sul,2018,Assistência hospitalar e ambulatorial,6010743630.517026,538.233888,75.668835
+43,RS,Rio Grande do Sul,Sul,2018,Atenção básica,353747176.595726,31.676400,4.453299
+43,RS,Rio Grande do Sul,Sul,2018,Demais subfunções,58878337.621237,5.272279,0.741215
+43,RS,Rio Grande do Sul,Sul,2018,Suporte profilático e terapêutico,932526722.132685,83.503392,11.739514
+43,RS,Rio Grande do Sul,Sul,2018,Vigilância em saúde,20716850.122157,1.855097,0.260803
+43,RS,Rio Grande do Sul,Sul,2019,Administração geral,502574725.805804,44.895408,6.325140
+43,RS,Rio Grande do Sul,Sul,2019,Assistência hospitalar e ambulatorial,5911665604.238655,528.093879,74.401097
+43,RS,Rio Grande do Sul,Sul,2019,Atenção básica,429464754.249405,38.364435,5.405016
+43,RS,Rio Grande do Sul,Sul,2019,Demais subfunções,64268470.151663,5.741155,0.808849
+43,RS,Rio Grande do Sul,Sul,2019,Suporte profilático e terapêutico,1012222870.384949,90.422689,12.739302
+43,RS,Rio Grande do Sul,Sul,2019,Vigilância em saúde,25473564.717011,2.275574,0.320597
+43,RS,Rio Grande do Sul,Sul,2020,Administração geral,449414165.186607,40.053717,4.932074
+43,RS,Rio Grande do Sul,Sul,2020,Assistência hospitalar e ambulatorial,6617079910.356121,589.742535,72.618817
+43,RS,Rio Grande do Sul,Sul,2020,Atenção básica,412267810.379218,36.743075,4.524413
+43,RS,Rio Grande do Sul,Sul,2020,Demais subfunções,85780414.860383,7.645118,0.941393
+43,RS,Rio Grande do Sul,Sul,2020,Suporte profilático e terapêutico,1525089680.541965,135.922532,16.737021
+43,RS,Rio Grande do Sul,Sul,2020,Vigilância em saúde,22441418.571078,2.000075,0.246282
+43,RS,Rio Grande do Sul,Sul,2021,Administração geral,408533110.667730,36.385891,4.348119
+43,RS,Rio Grande do Sul,Sul,2021,Assistência hospitalar e ambulatorial,6994513197.251190,622.964432,74.444342
+43,RS,Rio Grande do Sul,Sul,2021,Atenção básica,835545963.003030,74.417676,8.892923
+43,RS,Rio Grande do Sul,Sul,2021,Demais subfunções,98816780.610900,8.801090,1.051732
+43,RS,Rio Grande do Sul,Sul,2021,Suporte profilático e terapêutico,1023432364.782180,91.151728,10.892645
+43,RS,Rio Grande do Sul,Sul,2021,Vigilância em saúde,34786231.701210,3.098226,0.370239
+43,RS,Rio Grande do Sul,Sul,2022,Administração geral,384146621.106251,34.236123,4.536381
+43,RS,Rio Grande do Sul,Sul,2022,Assistência hospitalar e ambulatorial,6576210256.024699,586.088565,77.658354
+43,RS,Rio Grande do Sul,Sul,2022,Atenção básica,460440356.369223,41.035614,5.437332
+43,RS,Rio Grande do Sul,Sul,2022,Demais subfunções,89396142.180074,7.967211,1.055678
+43,RS,Rio Grande do Sul,Sul,2022,Suporte profilático e terapêutico,926981879.269472,82.614980,10.946713
+43,RS,Rio Grande do Sul,Sul,2022,Vigilância em saúde,30954568.976926,2.758750,0.365542
+43,RS,Rio Grande do Sul,Sul,2023,Administração geral,407688836.430000,36.328482,4.274780
+43,RS,Rio Grande do Sul,Sul,2023,Assistência hospitalar e ambulatorial,6776241985.500000,603.819789,71.051593
+43,RS,Rio Grande do Sul,Sul,2023,Atenção básica,545339150.250000,48.594276,5.718098
+43,RS,Rio Grande do Sul,Sul,2023,Demais subfunções,345051794.810000,30.746998,3.618005
+43,RS,Rio Grande do Sul,Sul,2023,Suporte profilático e terapêutico,1438596616.680000,128.190981,15.084258
+43,RS,Rio Grande do Sul,Sul,2023,Vigilância em saúde,24154157.130000,2.152337,0.253266
+43,RS,Rio Grande do Sul,Sul,2024,Administração geral,390340568.553461,34.758996,3.920567
+43,RS,Rio Grande do Sul,Sul,2024,Assistência hospitalar e ambulatorial,7384999122.362476,657.618435,74.174666
+43,RS,Rio Grande do Sul,Sul,2024,Atenção básica,521453236.614081,46.434300,5.237458
+43,RS,Rio Grande do Sul,Sul,2024,Demais subfunções,201341751.438619,17.929054,2.022269
+43,RS,Rio Grande do Sul,Sul,2024,Suporte profilático e terapêutico,1392762077.410857,124.022495,13.988852
+43,RS,Rio Grande do Sul,Sul,2024,Vigilância em saúde,65331558.690335,5.817636,0.656188
+43,RS,Rio Grande do Sul,Sul,2025,Administração geral,425193343.004080,37.851276,4.276987
+43,RS,Rio Grande do Sul,Sul,2025,Assistência hospitalar e ambulatorial,7203456868.873130,641.261303,72.459013
+43,RS,Rio Grande do Sul,Sul,2025,Atenção básica,539278872.188439,48.007322,5.424564
+43,RS,Rio Grande do Sul,Sul,2025,Demais subfunções,206769994.065677,18.406940,2.079883
+43,RS,Rio Grande do Sul,Sul,2025,Suporte profilático e terapêutico,1482598915.213422,131.982926,14.913347
+43,RS,Rio Grande do Sul,Sul,2025,Vigilância em saúde,84124884.083299,7.488909,0.846206
+50,MS,Mato Grosso do Sul,Centro-Oeste,2014,Alimentação e nutrição,173653.447056,0.066301,0.014711
+50,MS,Mato Grosso do Sul,Centro-Oeste,2014,Assistência hospitalar e ambulatorial,653331040.057837,249.441443,55.348069
+50,MS,Mato Grosso do Sul,Centro-Oeste,2014,Atenção básica,52140230.541916,19.907112,4.417150
+50,MS,Mato Grosso do Sul,Centro-Oeste,2014,Demais subfunções,331347570.130695,126.508326,28.070682
+50,MS,Mato Grosso do Sul,Centro-Oeste,2014,Suporte profilático e terapêutico,113476142.024167,43.325131,9.613328
+50,MS,Mato Grosso do Sul,Centro-Oeste,2014,Vigilância em saúde,29935761.623371,11.429458,2.536060
+50,MS,Mato Grosso do Sul,Centro-Oeste,2015,Alimentação e nutrição,80370.796056,0.030295,0.005777
+50,MS,Mato Grosso do Sul,Centro-Oeste,2015,Assistência hospitalar e ambulatorial,805966637.255093,303.801421,57.930388
+50,MS,Mato Grosso do Sul,Centro-Oeste,2015,Atenção básica,71857993.705429,27.086184,5.164930
+50,MS,Mato Grosso do Sul,Centro-Oeste,2015,Demais subfunções,343460566.891257,129.464178,24.686883
+50,MS,Mato Grosso do Sul,Centro-Oeste,2015,Suporte profilático e terapêutico,120272512.614684,45.335574,8.644816
+50,MS,Mato Grosso do Sul,Centro-Oeste,2015,Vigilância em saúde,49629389.791140,18.707324,3.567207
+50,MS,Mato Grosso do Sul,Centro-Oeste,2016,Administração geral,407591272.442902,151.816877,28.332739
+50,MS,Mato Grosso do Sul,Centro-Oeste,2016,Alimentação e nutrição,31879462.231316,11.874249,2.216025
+50,MS,Mato Grosso do Sul,Centro-Oeste,2016,Assistência hospitalar e ambulatorial,807268715.503018,300.686064,56.115367
+50,MS,Mato Grosso do Sul,Centro-Oeste,2016,Atenção básica,60606908.794594,22.574457,4.212945
+50,MS,Mato Grosso do Sul,Centro-Oeste,2016,Demais subfunções,10494058.741629,3.908757,0.729470
+50,MS,Mato Grosso do Sul,Centro-Oeste,2016,Suporte profilático e terapêutico,100479706.160291,37.426010,6.984608
+50,MS,Mato Grosso do Sul,Centro-Oeste,2016,Vigilância em saúde,20267472.683373,7.549093,1.408845
+50,MS,Mato Grosso do Sul,Centro-Oeste,2017,Administração geral,410156774.375441,151.039648,24.955899
+50,MS,Mato Grosso do Sul,Centro-Oeste,2017,Alimentação e nutrição,32702371.149021,12.042602,1.989769
+50,MS,Mato Grosso do Sul,Centro-Oeste,2017,Assistência hospitalar e ambulatorial,963695873.041436,354.879634,58.635865
+50,MS,Mato Grosso do Sul,Centro-Oeste,2017,Atenção básica,72560928.312592,26.720459,4.414954
+50,MS,Mato Grosso do Sul,Centro-Oeste,2017,Demais subfunções,17343692.347964,6.386790,1.055273
+50,MS,Mato Grosso do Sul,Centro-Oeste,2017,Suporte profilático e terapêutico,133361666.643240,49.110244,8.114361
+50,MS,Mato Grosso do Sul,Centro-Oeste,2017,Vigilância em saúde,13705015.574188,5.046852,0.833879
+50,MS,Mato Grosso do Sul,Centro-Oeste,2018,Administração geral,809074878.185585,294.620337,48.251016
+50,MS,Mato Grosso do Sul,Centro-Oeste,2018,Assistência hospitalar e ambulatorial,617680052.135980,224.924923,36.836752
+50,MS,Mato Grosso do Sul,Centro-Oeste,2018,Atenção básica,118597252.694737,43.186562,7.072816
+50,MS,Mato Grosso do Sul,Centro-Oeste,2018,Demais subfunções,8925809.788400,3.250286,0.532311
+50,MS,Mato Grosso do Sul,Centro-Oeste,2018,Suporte profilático e terapêutico,100182426.147477,36.480900,5.974606
+50,MS,Mato Grosso do Sul,Centro-Oeste,2018,Vigilância em saúde,22343385.923059,8.136226,1.332499
+50,MS,Mato Grosso do Sul,Centro-Oeste,2019,Administração geral,854076124.757567,307.550419,50.486897
+50,MS,Mato Grosso do Sul,Centro-Oeste,2019,Assistência hospitalar e ambulatorial,623206765.961782,224.415010,36.839545
+50,MS,Mato Grosso do Sul,Centro-Oeste,2019,Atenção básica,100212081.244092,36.086090,5.923824
+50,MS,Mato Grosso do Sul,Centro-Oeste,2019,Demais subfunções,4148147.475624,1.493736,0.245209
+50,MS,Mato Grosso do Sul,Centro-Oeste,2019,Suporte profilático e terapêutico,87131254.562353,31.375721,5.150579
+50,MS,Mato Grosso do Sul,Centro-Oeste,2019,Vigilância em saúde,22904393.456866,8.247808,1.353945
+50,MS,Mato Grosso do Sul,Centro-Oeste,2020,Administração geral,574168358.568825,204.558521,29.260933
+50,MS,Mato Grosso do Sul,Centro-Oeste,2020,Alimentação e nutrição,40391310.592310,14.390181,2.058434
+50,MS,Mato Grosso do Sul,Centro-Oeste,2020,Assistência hospitalar e ambulatorial,923500404.408756,329.014782,47.063694
+50,MS,Mato Grosso do Sul,Centro-Oeste,2020,Atenção básica,81524662.433233,29.044729,4.154683
+50,MS,Mato Grosso do Sul,Centro-Oeste,2020,Demais subfunções,1497452.530968,0.533496,0.076314
+50,MS,Mato Grosso do Sul,Centro-Oeste,2020,Suporte profilático e terapêutico,78448022.626478,27.948617,3.997891
+50,MS,Mato Grosso do Sul,Centro-Oeste,2020,Vigilância em saúde,262705080.105893,93.593738,13.388052
+50,MS,Mato Grosso do Sul,Centro-Oeste,2021,Administração geral,577719510.164460,204.001108,27.131354
+50,MS,Mato Grosso do Sul,Centro-Oeste,2021,Alimentação e nutrição,49308684.838110,17.411609,2.315676
+50,MS,Mato Grosso do Sul,Centro-Oeste,2021,Assistência hospitalar e ambulatorial,1094399862.827850,386.448408,51.396135
+50,MS,Mato Grosso do Sul,Centro-Oeste,2021,Atenção básica,68659454.502000,24.244646,3.224444
+50,MS,Mato Grosso do Sul,Centro-Oeste,2021,Demais subfunções,2710531.059750,0.957128,0.127294
+50,MS,Mato Grosso do Sul,Centro-Oeste,2021,Suporte profilático e terapêutico,185479967.115270,65.495657,8.710668
+50,MS,Mato Grosso do Sul,Centro-Oeste,2021,Vigilância em saúde,151064732.514330,53.343140,7.094430
+50,MS,Mato Grosso do Sul,Centro-Oeste,2022,Administração geral,591492084.815704,207.222832,25.465490
+50,MS,Mato Grosso do Sul,Centro-Oeste,2022,Alimentação e nutrição,51407837.541453,18.010178,2.213260
+50,MS,Mato Grosso do Sul,Centro-Oeste,2022,Assistência hospitalar e ambulatorial,1457866845.618597,510.747825,62.765494
+50,MS,Mato Grosso do Sul,Centro-Oeste,2022,Atenção básica,61916941.598673,21.691928,2.665708
+50,MS,Mato Grosso do Sul,Centro-Oeste,2022,Demais subfunções,2898120.668219,1.015325,0.124773
+50,MS,Mato Grosso do Sul,Centro-Oeste,2022,Suporte profilático e terapêutico,96424643.758378,33.781327,4.151367
+50,MS,Mato Grosso do Sul,Centro-Oeste,2022,Vigilância em saúde,60713774.024809,21.270412,2.613908
+50,MS,Mato Grosso do Sul,Centro-Oeste,2023,Administração geral,661555004.990000,229.865509,28.256270
+50,MS,Mato Grosso do Sul,Centro-Oeste,2023,Alimentação e nutrição,47064027.280000,16.352981,2.010194
+50,MS,Mato Grosso do Sul,Centro-Oeste,2023,Assistência hospitalar e ambulatorial,1428594506.990000,496.382919,61.017984
+50,MS,Mato Grosso do Sul,Centro-Oeste,2023,Atenção básica,73845089.280000,25.658394,3.154064
+50,MS,Mato Grosso do Sul,Centro-Oeste,2023,Demais subfunções,3211611.490000,1.115914,0.137174
+50,MS,Mato Grosso do Sul,Centro-Oeste,2023,Suporte profilático e terapêutico,92353283.210000,32.089296,3.944584
+50,MS,Mato Grosso do Sul,Centro-Oeste,2023,Vigilância em saúde,34644438.600000,12.037641,1.479730
+50,MS,Mato Grosso do Sul,Centro-Oeste,2024,Administração geral,338725232.984891,116.725530,13.363732
+50,MS,Mato Grosso do Sul,Centro-Oeste,2024,Assistência hospitalar e ambulatorial,1917385543.808534,660.735672,75.646643
+50,MS,Mato Grosso do Sul,Centro-Oeste,2024,Atenção básica,140853770.681731,48.538548,5.557106
+50,MS,Mato Grosso do Sul,Centro-Oeste,2024,Demais subfunções,3749039.682007,1.291928,0.147911
+50,MS,Mato Grosso do Sul,Centro-Oeste,2024,Suporte profilático e terapêutico,93194393.186196,32.115012,3.676800
+50,MS,Mato Grosso do Sul,Centro-Oeste,2024,Vigilância em saúde,40752456.964498,14.043395,1.607807
+50,MS,Mato Grosso do Sul,Centro-Oeste,2025,Administração geral,330578914.031558,113.032692,12.860615
+50,MS,Mato Grosso do Sul,Centro-Oeste,2025,Assistência hospitalar e ambulatorial,1911549414.946433,653.603622,74.365604
+50,MS,Mato Grosso do Sul,Centro-Oeste,2025,Atenção básica,168666497.412824,57.671035,6.561685
+50,MS,Mato Grosso do Sul,Centro-Oeste,2025,Demais subfunções,2837203.368079,0.970106,0.110377
+50,MS,Mato Grosso do Sul,Centro-Oeste,2025,Suporte profilático e terapêutico,110748207.939263,37.867412,4.308472
+50,MS,Mato Grosso do Sul,Centro-Oeste,2025,Vigilância em saúde,46094973.722611,15.760954,1.793247
+51,MT,Mato Grosso,Centro-Oeste,2014,Assistência hospitalar e ambulatorial,1009320707.556064,308.275658,51.363672
+51,MT,Mato Grosso,Centro-Oeste,2014,Atenção básica,42880523.230889,13.096949,2.182162
+51,MT,Mato Grosso,Centro-Oeste,2014,Demais subfunções,805480865.974918,246.017091,40.990395
+51,MT,Mato Grosso,Centro-Oeste,2014,Suporte profilático e terapêutico,96040737.288523,29.333611,4.887450
+51,MT,Mato Grosso,Centro-Oeste,2014,Vigilância em saúde,11324973.818829,3.458974,0.576321
+51,MT,Mato Grosso,Centro-Oeste,2015,Assistência hospitalar e ambulatorial,1245406131.528508,374.275474,56.975610
+51,MT,Mato Grosso,Centro-Oeste,2015,Atenção básica,43375541.714530,13.035428,1.984371
+51,MT,Mato Grosso,Centro-Oeste,2015,Demais subfunções,808646597.536309,243.018387,36.994464
+51,MT,Mato Grosso,Centro-Oeste,2015,Suporte profilático e terapêutico,77699667.058271,23.350680,3.554652
+51,MT,Mato Grosso,Centro-Oeste,2015,Vigilância em saúde,10730431.954338,3.224761,0.490902
+51,MT,Mato Grosso,Centro-Oeste,2016,Administração geral,820938960.491187,242.874810,59.719723
+51,MT,Mato Grosso,Centro-Oeste,2016,Assistência hospitalar e ambulatorial,196030605.863755,57.995659,14.260370
+51,MT,Mato Grosso,Centro-Oeste,2016,Atenção básica,987633.101947,0.292191,0.071846
+51,MT,Mato Grosso,Centro-Oeste,2016,Demais subfunções,268797325.224068,79.523695,19.553831
+51,MT,Mato Grosso,Centro-Oeste,2016,Suporte profilático e terapêutico,75812342.766059,22.429083,5.515017
+51,MT,Mato Grosso,Centro-Oeste,2016,Vigilância em saúde,12086130.851313,3.575682,0.879213
+51,MT,Mato Grosso,Centro-Oeste,2017,Administração geral,806950390.536061,235.037882,36.837356
+51,MT,Mato Grosso,Centro-Oeste,2017,Assistência hospitalar e ambulatorial,986833604.461931,287.431896,45.049041
+51,MT,Mato Grosso,Centro-Oeste,2017,Atenção básica,73378036.119011,21.372588,3.349714
+51,MT,Mato Grosso,Centro-Oeste,2017,Demais subfunções,229516142.934719,66.850439,10.477432
+51,MT,Mato Grosso,Centro-Oeste,2017,Suporte profilático e terapêutico,81773465.317511,23.817898,3.732966
+51,MT,Mato Grosso,Centro-Oeste,2017,Vigilância em saúde,12124632.404762,3.531503,0.553491
+51,MT,Mato Grosso,Centro-Oeste,2018,Administração geral,881589420.425482,252.557525,36.485302
+51,MT,Mato Grosso,Centro-Oeste,2018,Alimentação e nutrição,0.000000,0.000000,0.000000
+51,MT,Mato Grosso,Centro-Oeste,2018,Assistência hospitalar e ambulatorial,957446463.916282,274.289033,39.624708
+51,MT,Mato Grosso,Centro-Oeste,2018,Atenção básica,90768216.707284,26.003257,3.756517
+51,MT,Mato Grosso,Centro-Oeste,2018,Demais subfunções,339745894.430323,97.330322,14.060663
+51,MT,Mato Grosso,Centro-Oeste,2018,Suporte profilático e terapêutico,132022372.956250,37.821738,5.463854
+51,MT,Mato Grosso,Centro-Oeste,2018,Vigilância em saúde,14714111.036057,4.215295,0.608956
+51,MT,Mato Grosso,Centro-Oeste,2019,Administração geral,865999440.512334,243.806423,37.730762
+51,MT,Mato Grosso,Centro-Oeste,2019,Assistência hospitalar e ambulatorial,923349704.555746,259.952349,40.229458
+51,MT,Mato Grosso,Centro-Oeste,2019,Atenção básica,64940954.664779,18.282947,2.829415
+51,MT,Mato Grosso,Centro-Oeste,2019,Demais subfunções,332603819.016189,93.638568,14.491228
+51,MT,Mato Grosso,Centro-Oeste,2019,Suporte profilático e terapêutico,94404767.264458,26.577949,4.113125
+51,MT,Mato Grosso,Centro-Oeste,2019,Vigilância em saúde,13909244.068993,3.915895,0.606012
+51,MT,Mato Grosso,Centro-Oeste,2020,Administração geral,904048056.614395,250.291060,36.312924
+51,MT,Mato Grosso,Centro-Oeste,2020,Assistência hospitalar e ambulatorial,1379593080.033275,381.948518,55.414154
+51,MT,Mato Grosso,Centro-Oeste,2020,Atenção básica,82853183.904743,22.938395,3.327966
+51,MT,Mato Grosso,Centro-Oeste,2020,Demais subfunções,15634259.971580,4.328437,0.627982
+51,MT,Mato Grosso,Centro-Oeste,2020,Suporte profilático e terapêutico,89884660.502666,24.885101,3.610400
+51,MT,Mato Grosso,Centro-Oeste,2020,Vigilância em saúde,17590893.328398,4.870143,0.706574
+51,MT,Mato Grosso,Centro-Oeste,2021,Administração geral,946462005.306900,258.125837,28.235220
+51,MT,Mato Grosso,Centro-Oeste,2021,Alimentação e nutrição,166985.019090,0.045541,0.004982
+51,MT,Mato Grosso,Centro-Oeste,2021,Assistência hospitalar e ambulatorial,2146894459.352100,585.516298,64.046984
+51,MT,Mato Grosso,Centro-Oeste,2021,Atenção básica,119606884.557660,32.620039,3.568159
+51,MT,Mato Grosso,Centro-Oeste,2021,Demais subfunções,17966541.937050,4.899963,0.535985
+51,MT,Mato Grosso,Centro-Oeste,2021,Suporte profilático e terapêutico,103104675.193590,28.119439,3.075858
+51,MT,Mato Grosso,Centro-Oeste,2021,Vigilância em saúde,17860201.617600,4.870961,0.532812
+51,MT,Mato Grosso,Centro-Oeste,2022,Administração geral,945011384.160569,253.969300,27.775104
+51,MT,Mato Grosso,Centro-Oeste,2022,Assistência hospitalar e ambulatorial,2179477418.531143,585.728768,64.057653
+51,MT,Mato Grosso,Centro-Oeste,2022,Atenção básica,112437929.796538,30.217395,3.304696
+51,MT,Mato Grosso,Centro-Oeste,2022,Demais subfunções,41998164.874592,11.286895,1.234380
+51,MT,Mato Grosso,Centro-Oeste,2022,Suporte profilático e terapêutico,83714504.228965,22.498051,2.460477
+51,MT,Mato Grosso,Centro-Oeste,2022,Vigilância em saúde,39729112.644530,10.677094,1.167690
+51,MT,Mato Grosso,Centro-Oeste,2023,Administração geral,967345147.070000,256.020528,25.795055
+51,MT,Mato Grosso,Centro-Oeste,2023,Assistência hospitalar e ambulatorial,2498201230.030000,661.181586,66.616593
+51,MT,Mato Grosso,Centro-Oeste,2023,Atenção básica,99039359.270000,26.212060,2.640966
+51,MT,Mato Grosso,Centro-Oeste,2023,Demais subfunções,43686367.630000,11.562168,1.164933
+51,MT,Mato Grosso,Centro-Oeste,2023,Suporte profilático e terapêutico,111831694.900000,29.597719,2.982084
+51,MT,Mato Grosso,Centro-Oeste,2023,Vigilância em saúde,30014806.970000,7.943811,0.800370
+51,MT,Mato Grosso,Centro-Oeste,2024,Administração geral,1025930299.968176,267.420125,25.148927
+51,MT,Mato Grosso,Centro-Oeste,2024,Assistência hospitalar e ambulatorial,2809169679.165940,732.241271,68.861991
+51,MT,Mato Grosso,Centro-Oeste,2024,Atenção básica,67575300.725068,17.614253,1.656493
+51,MT,Mato Grosso,Centro-Oeste,2024,Demais subfunções,26422531.030244,6.887326,0.647703
+51,MT,Mato Grosso,Centro-Oeste,2024,Suporte profilático e terapêutico,114805520.035510,29.925334,2.814261
+51,MT,Mato Grosso,Centro-Oeste,2024,Vigilância em saúde,35516417.109379,9.257749,0.870624
+51,MT,Mato Grosso,Centro-Oeste,2025,Administração geral,995067730.941191,255.561088,20.106705
+51,MT,Mato Grosso,Centro-Oeste,2025,Assistência hospitalar e ambulatorial,3660879786.572206,940.215819,73.973084
+51,MT,Mato Grosso,Centro-Oeste,2025,Atenção básica,73967830.318934,18.996998,1.494621
+51,MT,Mato Grosso,Centro-Oeste,2025,Demais subfunções,49644631.016522,12.750123,1.003138
+51,MT,Mato Grosso,Centro-Oeste,2025,Suporte profilático e terapêutico,144181550.285228,37.029835,2.913385
+51,MT,Mato Grosso,Centro-Oeste,2025,Vigilância em saúde,25193416.959315,6.470371,0.509067
+52,GO,Goiás,Centro-Oeste,2014,Alimentação e nutrição,101573.126160,0.015541,0.002191
+52,GO,Goiás,Centro-Oeste,2014,Assistência hospitalar e ambulatorial,3126321133.950086,478.348264,67.443744
+52,GO,Goiás,Centro-Oeste,2014,Atenção básica,82679600.004717,12.650538,1.783637
+52,GO,Goiás,Centro-Oeste,2014,Demais subfunções,1220366861.998840,186.724378,26.326825
+52,GO,Goiás,Centro-Oeste,2014,Suporte profilático e terapêutico,189201673.253606,28.949135,4.081625
+52,GO,Goiás,Centro-Oeste,2014,Vigilância em saúde,16779278.079967,2.567343,0.361977
+52,GO,Goiás,Centro-Oeste,2015,Alimentação e nutrição,87016.725733,0.013124,0.001920
+52,GO,Goiás,Centro-Oeste,2015,Assistência hospitalar e ambulatorial,3022857958.509376,455.906844,66.691814
+52,GO,Goiás,Centro-Oeste,2015,Atenção básica,81220915.904492,12.249723,1.791937
+52,GO,Goiás,Centro-Oeste,2015,Demais subfunções,1175868012.977644,177.344183,25.942592
+52,GO,Goiás,Centro-Oeste,2015,Suporte profilático e terapêutico,226496965.339676,34.160228,4.997090
+52,GO,Goiás,Centro-Oeste,2015,Vigilância em saúde,26046317.723295,3.928301,0.574647
+52,GO,Goiás,Centro-Oeste,2016,Administração geral,2392929257.700144,356.064012,51.291331
+52,GO,Goiás,Centro-Oeste,2016,Alimentação e nutrição,95472.351030,0.014206,0.002046
+52,GO,Goiás,Centro-Oeste,2016,Assistência hospitalar e ambulatorial,1790544499.448289,266.430132,38.379493
+52,GO,Goiás,Centro-Oeste,2016,Atenção básica,141550174.876379,21.062438,3.034062
+52,GO,Goiás,Centro-Oeste,2016,Demais subfunções,64430940.641061,9.587220,1.381047
+52,GO,Goiás,Centro-Oeste,2016,Suporte profilático e terapêutico,247080766.693498,36.765219,5.296062
+52,GO,Goiás,Centro-Oeste,2016,Vigilância em saúde,28736703.043707,4.275975,0.615958
+52,GO,Goiás,Centro-Oeste,2017,Administração geral,2489139187.373630,365.752330,49.214622
+52,GO,Goiás,Centro-Oeste,2017,Alimentação e nutrição,76251.455979,0.011204,0.001508
+52,GO,Goiás,Centro-Oeste,2017,Assistência hospitalar e ambulatorial,1958587746.854123,287.793481,38.724695
+52,GO,Goiás,Centro-Oeste,2017,Atenção básica,89340395.792100,13.127614,1.766415
+52,GO,Goiás,Centro-Oeste,2017,Demais subfunções,273853286.558831,40.239806,5.414557
+52,GO,Goiás,Centro-Oeste,2017,Suporte profilático e terapêutico,213883437.996886,31.427879,4.228849
+52,GO,Goiás,Centro-Oeste,2017,Vigilância em saúde,32842516.349794,4.825856,0.649354
+52,GO,Goiás,Centro-Oeste,2018,Alimentação e nutrição,72231.427602,0.010486,0.001384
+52,GO,Goiás,Centro-Oeste,2018,Assistência hospitalar e ambulatorial,1994700987.379402,289.571986,38.231863
+52,GO,Goiás,Centro-Oeste,2018,Atenção básica,105603784.207033,15.330567,2.024078
+52,GO,Goiás,Centro-Oeste,2018,Demais subfunções,2898833359.594910,420.825446,55.561110
+52,GO,Goiás,Centro-Oeste,2018,Suporte profilático e terapêutico,200032977.073117,29.038912,3.833975
+52,GO,Goiás,Centro-Oeste,2018,Vigilância em saúde,18135103.176101,2.632684,0.347590
+52,GO,Goiás,Centro-Oeste,2019,Administração geral,2724527897.309281,390.628104,48.774699
+52,GO,Goiás,Centro-Oeste,2019,Alimentação e nutrição,340293.231236,0.048789,0.006092
+52,GO,Goiás,Centro-Oeste,2019,Assistência hospitalar e ambulatorial,2025595756.054422,290.418986,36.262364
+52,GO,Goiás,Centro-Oeste,2019,Atenção básica,109200250.506903,15.656542,1.954911
+52,GO,Goiás,Centro-Oeste,2019,Demais subfunções,379553655.768040,54.418354,6.794797
+52,GO,Goiás,Centro-Oeste,2019,Suporte profilático e terapêutico,333828312.578944,47.862502,5.976219
+52,GO,Goiás,Centro-Oeste,2019,Vigilância em saúde,12898930.188294,1.849379,0.230918
+52,GO,Goiás,Centro-Oeste,2020,Administração geral,2594595281.595443,367.491319,46.460042
+52,GO,Goiás,Centro-Oeste,2020,Alimentação e nutrição,144985.447604,0.020535,0.002596
+52,GO,Goiás,Centro-Oeste,2020,Assistência hospitalar e ambulatorial,2488502648.613365,352.464651,44.560298
+52,GO,Goiás,Centro-Oeste,2020,Atenção básica,173455996.578467,24.567829,3.105985
+52,GO,Goiás,Centro-Oeste,2020,Demais subfunções,15503230.771486,2.195835,0.277608
+52,GO,Goiás,Centro-Oeste,2020,Suporte profilático e terapêutico,301585665.369516,42.715762,5.400335
+52,GO,Goiás,Centro-Oeste,2020,Vigilância em saúde,10785837.812261,1.527676,0.193136
+52,GO,Goiás,Centro-Oeste,2021,Administração geral,2972249123.013360,416.634187,44.714646
+52,GO,Goiás,Centro-Oeste,2021,Alimentação e nutrição,31503.091680,0.004416,0.000474
+52,GO,Goiás,Centro-Oeste,2021,Assistência hospitalar e ambulatorial,3292349697.738540,461.504195,49.530254
+52,GO,Goiás,Centro-Oeste,2021,Atenção básica,117492528.330450,16.469482,1.767563
+52,GO,Goiás,Centro-Oeste,2021,Demais subfunções,24272518.382730,3.402393,0.365157
+52,GO,Goiás,Centro-Oeste,2021,Suporte profilático e terapêutico,221420208.158190,31.037516,3.331055
+52,GO,Goiás,Centro-Oeste,2021,Vigilância em saúde,19333299.731850,2.710040,0.290851
+52,GO,Goiás,Centro-Oeste,2022,Administração geral,2570944867.703251,357.013496,41.127463
+52,GO,Goiás,Centro-Oeste,2022,Alimentação e nutrição,34778198.812408,4.829464,0.556348
+52,GO,Goiás,Centro-Oeste,2022,Assistência hospitalar e ambulatorial,3255681912.399184,452.099303,52.081218
+52,GO,Goiás,Centro-Oeste,2022,Atenção básica,195389376.698680,27.132688,3.125648
+52,GO,Goiás,Centro-Oeste,2022,Demais subfunções,19262677.670286,2.674906,0.308145
+52,GO,Goiás,Centro-Oeste,2022,Suporte profilático e terapêutico,162723380.382325,22.596534,2.603090
+52,GO,Goiás,Centro-Oeste,2022,Vigilância em saúde,12382804.319277,1.719534,0.198088
+52,GO,Goiás,Centro-Oeste,2023,Administração geral,986044084.300000,135.548711,20.079272
+52,GO,Goiás,Centro-Oeste,2023,Alimentação e nutrição,30242997.760000,4.157420,0.615852
+52,GO,Goiás,Centro-Oeste,2023,Assistência hospitalar e ambulatorial,3388928279.030000,465.866454,69.010316
+52,GO,Goiás,Centro-Oeste,2023,Atenção básica,104910574.690000,14.421762,2.136343
+52,GO,Goiás,Centro-Oeste,2023,Demais subfunções,42303851.130000,5.815392,0.861453
+52,GO,Goiás,Centro-Oeste,2023,Suporte profilático e terapêutico,314807738.470000,43.275736,6.410576
+52,GO,Goiás,Centro-Oeste,2023,Vigilância em saúde,43518545.060000,5.982372,0.886188
+52,GO,Goiás,Centro-Oeste,2024,Administração geral,1062208061.360042,144.508607,19.868813
+52,GO,Goiás,Centro-Oeste,2024,Alimentação e nutrição,17416362.555171,2.369417,0.325777
+52,GO,Goiás,Centro-Oeste,2024,Assistência hospitalar e ambulatorial,3570537785.015518,485.755533,66.787620
+52,GO,Goiás,Centro-Oeste,2024,Atenção básica,146296887.176427,19.903030,2.736512
+52,GO,Goiás,Centro-Oeste,2024,Demais subfunções,68198620.279680,9.278114,1.275669
+52,GO,Goiás,Centro-Oeste,2024,Suporte profilático e terapêutico,447004130.399999,60.812892,8.361301
+52,GO,Goiás,Centro-Oeste,2024,Vigilância em saúde,34445418.540468,4.686144,0.644308
+52,GO,Goiás,Centro-Oeste,2025,Administração geral,1158712734.189171,156.084408,20.236424
+52,GO,Goiás,Centro-Oeste,2025,Alimentação e nutrição,16157515.215370,2.176498,0.282184
+52,GO,Goiás,Centro-Oeste,2025,Assistência hospitalar e ambulatorial,3761026075.094152,506.629046,65.684717
+52,GO,Goiás,Centro-Oeste,2025,Atenção básica,209382819.972103,28.204914,3.656782
+52,GO,Goiás,Centro-Oeste,2025,Demais subfunções,91925394.235109,12.382811,1.605438
+52,GO,Goiás,Centro-Oeste,2025,Suporte profilático e terapêutico,460455125.677913,62.025611,8.041652
+52,GO,Goiás,Centro-Oeste,2025,Vigilância em saúde,28217282.193842,3.801009,0.492803
+53,DF,Distrito Federal,Centro-Oeste,2014,Alimentação e nutrição,245520959.226995,88.815730,4.327133
+53,DF,Distrito Federal,Centro-Oeste,2014,Assistência hospitalar e ambulatorial,1145150465.120666,414.251289,20.182466
+53,DF,Distrito Federal,Centro-Oeste,2014,Atenção básica,73065035.013794,26.430837,1.287720
+53,DF,Distrito Federal,Centro-Oeste,2014,Demais subfunções,3827118825.003106,1384.437204,67.450260
+53,DF,Distrito Federal,Centro-Oeste,2014,Suporte profilático e terapêutico,302967958.592495,109.596836,5.339596
+53,DF,Distrito Federal,Centro-Oeste,2014,Vigilância em saúde,80163483.770177,28.998658,1.412825
+53,DF,Distrito Federal,Centro-Oeste,2015,Alimentação e nutrição,253566926.420066,90.727430,2.467011
+53,DF,Distrito Federal,Centro-Oeste,2015,Assistência hospitalar e ambulatorial,1058328781.732015,378.674978,10.296723
+53,DF,Distrito Federal,Centro-Oeste,2015,Atenção básica,46162376.037989,16.517114,0.449124
+53,DF,Distrito Federal,Centro-Oeste,2015,Demais subfunções,8505401473.523590,3043.272350,82.750995
+53,DF,Distrito Federal,Centro-Oeste,2015,Suporte profilático e terapêutico,393854412.491238,140.922947,3.831900
+53,DF,Distrito Federal,Centro-Oeste,2015,Vigilância em saúde,20993264.483300,7.511488,0.204248
+53,DF,Distrito Federal,Centro-Oeste,2016,Administração geral,5942747748.623029,2104.692906,75.607250
+53,DF,Distrito Federal,Centro-Oeste,2016,Alimentação e nutrição,250827403.433503,88.833428,3.191179
+53,DF,Distrito Federal,Centro-Oeste,2016,Assistência hospitalar e ambulatorial,925723175.588335,327.855578,11.777613
+53,DF,Distrito Federal,Centro-Oeste,2016,Atenção básica,124351472.740702,44.040514,1.582075
+53,DF,Distrito Federal,Centro-Oeste,2016,Demais subfunções,264002237.548731,93.499448,3.358797
+53,DF,Distrito Federal,Centro-Oeste,2016,Suporte profilático e terapêutico,321213967.144471,113.761645,4.086679
+53,DF,Distrito Federal,Centro-Oeste,2016,Vigilância em saúde,31157700.859577,11.034860,0.396407
+53,DF,Distrito Federal,Centro-Oeste,2017,Administração geral,2930062133.570930,1027.978719,61.662554
+53,DF,Distrito Federal,Centro-Oeste,2017,Alimentação e nutrição,227115737.605122,79.680954,4.779604
+53,DF,Distrito Federal,Centro-Oeste,2017,Assistência hospitalar e ambulatorial,987036915.248408,346.290589,20.771989
+53,DF,Distrito Federal,Centro-Oeste,2017,Atenção básica,40021319.357488,14.041021,0.842240
+53,DF,Distrito Federal,Centro-Oeste,2017,Demais subfunções,136126819.609985,47.758535,2.864761
+53,DF,Distrito Federal,Centro-Oeste,2017,Suporte profilático e terapêutico,412965872.476303,144.884343,8.690782
+53,DF,Distrito Federal,Centro-Oeste,2017,Vigilância em saúde,18440206.004549,6.469535,0.388070
+53,DF,Distrito Federal,Centro-Oeste,2018,Administração geral,2807990080.666318,976.551918,59.432083
+53,DF,Distrito Federal,Centro-Oeste,2018,Alimentação e nutrição,203350355.391033,70.720399,4.303981
+53,DF,Distrito Federal,Centro-Oeste,2018,Assistência hospitalar e ambulatorial,1175431452.645827,408.787000,24.878414
+53,DF,Distrito Federal,Centro-Oeste,2018,Atenção básica,21506917.753733,7.479593,0.455201
+53,DF,Distrito Federal,Centro-Oeste,2018,Demais subfunções,147936698.205545,51.448852,3.131131
+53,DF,Distrito Federal,Centro-Oeste,2018,Suporte profilático e terapêutico,354536280.440055,123.299255,7.503883
+53,DF,Distrito Federal,Centro-Oeste,2018,Vigilância em saúde,13952322.329848,4.852285,0.295306
+53,DF,Distrito Federal,Centro-Oeste,2019,Administração geral,1716589898.786390,591.987158,42.264037
+53,DF,Distrito Federal,Centro-Oeste,2019,Alimentação e nutrição,201748325.177070,69.575394,4.967231
+53,DF,Distrito Federal,Centro-Oeste,2019,Assistência hospitalar e ambulatorial,1521438434.334257,524.686773,37.459226
+53,DF,Distrito Federal,Centro-Oeste,2019,Atenção básica,164722832.198876,56.806696,4.055629
+53,DF,Distrito Federal,Centro-Oeste,2019,Demais subfunções,119810956.763399,41.318283,2.949857
+53,DF,Distrito Federal,Centro-Oeste,2019,Suporte profilático e terapêutico,305618375.017694,105.396259,7.524608
+53,DF,Distrito Federal,Centro-Oeste,2019,Vigilância em saúde,31656483.597465,10.917128,0.779412
+53,DF,Distrito Federal,Centro-Oeste,2020,Administração geral,2375881494.811554,813.263391,51.170520
+53,DF,Distrito Federal,Centro-Oeste,2020,Alimentação e nutrição,172275323.551993,58.969782,3.710378
+53,DF,Distrito Federal,Centro-Oeste,2020,Assistência hospitalar e ambulatorial,1542493591.373242,527.995008,33.221438
+53,DF,Distrito Federal,Centro-Oeste,2020,Atenção básica,216764315.890769,74.198348,4.668559
+53,DF,Distrito Federal,Centro-Oeste,2020,Demais subfunções,48575087.240102,16.627235,1.046185
+53,DF,Distrito Federal,Centro-Oeste,2020,Suporte profilático e terapêutico,259928226.969796,88.973340,5.598201
+53,DF,Distrito Federal,Centro-Oeste,2020,Vigilância em saúde,27148907.741087,9.293061,0.584719
+53,DF,Distrito Federal,Centro-Oeste,2021,Administração geral,2132360897.283900,725.780379,40.143811
+53,DF,Distrito Federal,Centro-Oeste,2021,Alimentação e nutrição,152086992.955200,51.765044,2.863189
+53,DF,Distrito Federal,Centro-Oeste,2021,Assistência hospitalar e ambulatorial,2424511663.313940,825.218187,45.643839
+53,DF,Distrito Federal,Centro-Oeste,2021,Atenção básica,222956368.417080,75.886478,4.197375
+53,DF,Distrito Federal,Centro-Oeste,2021,Demais subfunções,53494242.561720,18.207552,1.007082
+53,DF,Distrito Federal,Centro-Oeste,2021,Suporte profilático e terapêutico,294776939.677860,100.331665,5.549469
+53,DF,Distrito Federal,Centro-Oeste,2021,Vigilância em saúde,31617772.573320,10.761574,0.595236
+53,DF,Distrito Federal,Centro-Oeste,2022,Administração geral,2294322840.301544,777.097492,41.673281
+53,DF,Distrito Federal,Centro-Oeste,2022,Alimentação e nutrição,160863072.996048,54.485048,2.921861
+53,DF,Distrito Federal,Centro-Oeste,2022,Assistência hospitalar e ambulatorial,2523368725.220236,854.676366,45.833591
+53,DF,Distrito Federal,Centro-Oeste,2022,Atenção básica,200708369.424744,67.980830,3.645597
+53,DF,Distrito Federal,Centro-Oeste,2022,Demais subfunções,52306879.371451,17.716576,0.950084
+53,DF,Distrito Federal,Centro-Oeste,2022,Suporte profilático e terapêutico,215511069.242802,72.994571,3.914468
+53,DF,Distrito Federal,Centro-Oeste,2022,Vigilância em saúde,58419888.240893,19.787080,1.061119
+53,DF,Distrito Federal,Centro-Oeste,2023,Administração geral,1509230882.550000,508.579280,36.231135
+53,DF,Distrito Federal,Centro-Oeste,2023,Alimentação e nutrição,71509946.160000,24.097358,1.716693
+53,DF,Distrito Federal,Centro-Oeste,2023,Assistência hospitalar e ambulatorial,2020300722.220000,680.799140,48.500060
+53,DF,Distrito Federal,Centro-Oeste,2023,Atenção básica,249090779.750000,83.938389,5.979762
+53,DF,Distrito Federal,Centro-Oeste,2023,Demais subfunções,47874352.460000,16.132657,1.149289
+53,DF,Distrito Federal,Centro-Oeste,2023,Suporte profilático e terapêutico,243516015.790000,82.059810,5.845932
+53,DF,Distrito Federal,Centro-Oeste,2023,Vigilância em saúde,24040611.020000,8.101184,0.577127
+53,DF,Distrito Federal,Centro-Oeste,2024,Administração geral,1930588681.843532,647.236500,38.534390
+53,DF,Distrito Federal,Centro-Oeste,2024,Alimentação e nutrição,145383438.146057,48.740298,2.901841
+53,DF,Distrito Federal,Centro-Oeste,2024,Assistência hospitalar e ambulatorial,2246829900.564247,753.257457,44.846538
+53,DF,Distrito Federal,Centro-Oeste,2024,Atenção básica,313991140.995084,105.266611,6.267237
+53,DF,Distrito Federal,Centro-Oeste,2024,Demais subfunções,44352544.988513,14.869343,0.885273
+53,DF,Distrito Federal,Centro-Oeste,2024,Suporte profilático e terapêutico,260902693.575741,87.468526,5.207596
+53,DF,Distrito Federal,Centro-Oeste,2024,Vigilância em saúde,67992488.177748,22.794716,1.357124
+53,DF,Distrito Federal,Centro-Oeste,2025,Administração geral,2495634613.011579,832.738979,43.589044
+53,DF,Distrito Federal,Centro-Oeste,2025,Alimentação e nutrição,125309264.847197,41.812976,2.188666
+53,DF,Distrito Federal,Centro-Oeste,2025,Assistência hospitalar e ambulatorial,2295451742.547755,765.942310,40.092626
+53,DF,Distrito Federal,Centro-Oeste,2025,Atenção básica,398379432.337216,132.930550,6.958141
+53,DF,Distrito Federal,Centro-Oeste,2025,Demais subfunções,48895323.631662,16.315306,0.854011
+53,DF,Distrito Federal,Centro-Oeste,2025,Suporte profilático e terapêutico,301099373.198045,100.470311,5.259037
+53,DF,Distrito Federal,Centro-Oeste,2025,Vigilância em saúde,60601609.174999,20.221439,1.058475
