@@ -50,6 +50,38 @@ O material da disciplina pede que mudanças de escopo sejam **justificadas e reg
 - **Motivo:** é a posição de 31 de dezembro, comparável entre estados e anos.
 - **Consequência:** disponível só a partir de 2015; `divida_pct_rcl` é ausente em 2014.
 
+### D17 · Gasto em saúde por idade: valor pago pelo SUS (SIH + SIA), não a despesa do estado
+- **Decisão:** a abertura por faixa etária é feita com o **valor aprovado pelo SUS** nas internações (SIH) e no atendimento ambulatorial (SIA), por UF de residência, em `gasto_sus_uf_ano_faixa.csv`. Período: 2014–2025.
+- **Motivo:** nenhuma fonte informa a idade do paciente na despesa dos governos estaduais (SICONFI). O valor aprovado pelo SUS é a única medida de gasto em saúde que pode ser separada por idade.
+- **Consequência (limitações):** (1) é o valor da tabela do SUS, não o custo real nem a despesa do governo estadual; (2) no ambulatório, só entram os registros que identificam o paciente (APAC e BPA individualizado); o boletim consolidado, sem idade nem residência, fica de fora, e a parcela coberta muda entre anos (`cobertura_sia_ano.csv`); (3) não inclui atenção básica, vigilância nem a rede privada. A comparação mais segura é **entre faixas etárias dentro do mesmo ano**.
+- **Por que só a partir de 2014:** as consultas ao TABNET para os anos anteriores não respondiam, e 2014 é também o início do painel. A coleta desta base foi lenta e instável (levou três sessões, entre 2 e 5/12/2026); por isso o coletor pede um semestre por vez, guarda cada arquivo assim que chega e, se o servidor travar, segue com os anos completos e avisa quais faltam.
+- **Data / quem:** 02/12/2026, João Pedro.
+
+### D18 · Composição da despesa estadual em saúde por subfunção
+- **Decisão:** a despesa da função Saúde (DCA, Anexo I-E) é aberta por subfunção em `saude_subfuncao_uf_ano.csv`: atenção básica, assistência hospitalar e ambulatorial, suporte profilático e terapêutico, vigilância, alimentação e nutrição, administração geral e demais.
+- **Motivo:** mostrar o que há no gasto estadual além da assistência hospitalar, com os dados que já tínhamos coletado.
+- **Consequência (limitação):** a classificação por subfunção **não é homogênea entre estados** (alguns lançam a folha de pagamento em “Administração geral”, outros na assistência) e a conta de administração só aparece de forma consistente a partir de 2018. A composição é descritiva; não entra na inferência nem no agrupamento.
+- **Data / quem:** 02/12/2026, João Pedro.
+
+### D19 · Cenário demográfico: só a população muda
+- **Decisão:** `cenario_demografico_uf_ano.csv` projeta internações e valor pago pelo SUS de 2023 a 2060 mantendo fixos, em cada UF e faixa etária, a taxa de internação e o valor por pessoa de 2023, e variando apenas a população conforme as Projeções do IBGE (Revisão 2024).
+- **Motivo:** é o “cenário tendencial” previsto na proposta; isola o efeito do tamanho e da idade da população.
+- **Consequência (limitação):** **não é previsão**. Tecnologia, preços, oferta de serviços, cobertura de planos e a própria saúde dos idosos mudam e ficam de fora; o ano-base é um único ano (2023). Os resultados devem ser redigidos sempre no condicional (“se as taxas de 2023 se mantivessem…”).
+- **Data / quem:** 05/12/2026, João Pedro.
+
+### D20 · Receita: não projetamos; comparamos o ritmo necessário com o ritmo passado
+- **Decisão:** em vez de projetar a receita dos estados, calculamos (a) o crescimento anual da demanda no cenário demográfico até 2040 (“ritmo necessário”) e o comparamos com o crescimento real da receita corrente entre 2014 e 2023 (“ritmo passado”, pela tendência do período); e (b) a demanda do cenário por pessoa de 15 a 59 anos.
+- **Motivo:** não existe projeção oficial de arrecadação ou de PIB por UF; qualquer taxa escolhida seria hipótese sem base. A população em idade ativa, ao contrário, tem projeção oficial do IBGE.
+- **Consequência (limitações):** o ritmo necessário é um piso (só demografia; exclui preço e tecnologia); o passado inclui recessão e pandemia e não garante o futuro; comparam-se ritmos de grandezas diferentes (valor da tabela do SUS e receita do governo estadual); o SUS também é financiado por União e municípios. As conclusões são condicionais (“se o ritmo da última década se repetisse…”).
+- **Casos frágeis:** DF (receita distorcida pelo salto de 2015–2016, caso C02) e RS (queda brusca da receita registrada em 2020, a conferir na DCA).
+- **Data / quem:** 05/12/2026, João Pedro.
+
+### D21 · Inferências complementares sobre idosos e SUS (exploratórias)
+- **Decisão:** além da pergunta principal (idosos × despesa estadual em saúde), o notebook 03 traz na seção 4.5 quatro testes complementares, com uma observação por UF: (A) taxa de internação de idosos × não idosos; (B) taxa de internação de idosos em 2014 × 2023; (C) efeito demografia × efeito taxa da decomposição; (D) % de idosos × valor pago pelo SUS por idoso. A, B e C usam Wilcoxon pareado com intervalo da mediana por *bootstrap*; D usa Spearman com permutação, *bootstrap* e correção de Holm.
+- **Motivo:** a pergunta principal fala do orçamento estadual; faltava base de teste para as afirmações sobre o uso do SUS pelos idosos, que até então eram só descritivas.
+- **Consequência (limitações):** os testes foram definidos depois da exploração e são **exploratórios**; a pergunta principal não muda. Em B, não rejeitar a hipótese nula não autoriza dizer que a taxa não mudou. C testa parcelas de uma decomposição contábil, que não prova causa. Em D, o valor por idoso pode refletir oferta de serviços, e não necessidade.
+- **Data / quem:** 05/12/2026, João Pedro. Interpretação a cargo de Lucas.
+
 ## Preparação
 
 ### D09 · Valores monetários a preços de 2023 (IPCA)
@@ -109,6 +141,7 @@ Origem: `docs/relatorio_qualidade.md`, seções 6 e 7. Nenhum valor foi alterado
 
 - [x] Aprovação do professor para o agrupamento (D01) — confirmada em 01/12/2026.
 - [ ] Conferir na fonte os casos C02, C05 e C06 da tabela acima.
+- [ ] Conferir na DCA a queda da receita corrente do RS em 2020 (afeta a comparação da D20).
 - [ ] Confirmar (antes de ver os resultados finais) a pergunta inferencial principal e o nível de significância do notebook 03.
 - [ ] (Opcional) Quantidade de contribuintes e de benefícios do RGPS (AEPS/BEPS), para a subpergunta 2.
 - [ ] (Opcional) Conferir a despesa em saúde de 2–3 UFs contra o SIOPS, para dimensionar a diferença de conceito (D05).

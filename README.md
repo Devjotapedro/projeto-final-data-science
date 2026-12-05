@@ -50,7 +50,8 @@ Todas as fontes são oficiais e públicas, e foram coletadas por código.
 |---|---|---|
 | Demografia | IBGE – Projeções da População (Revisão 2024) | população por idade, UF e ano, 2000–2070 |
 | Saúde – demanda | DATASUS – SIH/SUS, por local de residência | internações, valor aprovado, permanência e óbitos por faixa etária, 2008–2025 |
-| Saúde – gasto e finanças | Tesouro Nacional – SICONFI (DCA e RGF) | despesa por função, receitas e dívida dos governos estaduais, 2014–2025 |
+| Saúde – valor pago pelo SUS por idade | DATASUS – SIH/SUS e SIA/SUS, por local de residência | valor aprovado das internações e do atendimento ambulatorial com paciente identificado, por faixa etária, 2014–2025 |
+| Saúde – gasto e finanças | Tesouro Nacional – SICONFI (DCA e RGF) | despesa por função e por subfunção da saúde, receitas e dívida dos governos estaduais, 2014–2025 |
 | Economia | IBGE – Contas Regionais | PIB por UF, 2002–2023 |
 | Preços | IBGE – IPCA | correção monetária (reais de 2023) |
 | Previdência | Tesouro Nacional – Resultado do Tesouro Nacional | arrecadação e benefícios do RGPS, série **nacional** mensal desde 1997 |
@@ -156,6 +157,11 @@ Decisões centrais (todas em [`docs/decisoes.md`](docs/decisoes.md)): idoso = 60
 **Saúde, finanças e previdência (preliminar, em revisão)**
 - Em 2023, a taxa de internação no SUS foi de 91 por mil na faixa de 60–69 anos e de 192 por mil aos 80+, contra 65 por mil aos 20–29.
 - Entre 2014 e 2023, a taxa de internação por idoso ficou praticamente estável (112 → 117 por mil), mas o número de internações de idosos cresceu 42%, acompanhando o crescimento de 37% da população idosa.
+- Somando internações e atendimento ambulatorial com paciente identificado, o SUS pagou em 2023 cerca de R$ 490 por pessoa de 60+ e R$ 129 por pessoa de 0 a 59 anos (3,8 vezes). Os idosos eram 15,6% da população e responderam por 41% desse valor (35% em 2014). A despesa dos governos estaduais não pode ser separada por idade.
+- Entre 2014 e 2023, as internações de idosos cresceram 42%; a decomposição atribui 38,5 pontos ao aumento e ao envelhecimento da população idosa e 3,8 pontos à variação das taxas de internação. O efeito demográfico é o maior em 24 dos 27 estados.
+- Em um cenário em que cada faixa etária mantém a taxa de 2023 e só a população muda (projeções do IBGE), as internações de idosos seriam 71% maiores em 2040, com a população total 4% maior. É um cenário, não uma previsão.
+- Só pelo efeito da população, a demanda do cenário cresce 1,4% ao ano até 2040; entre 2014 e 2023, a receita corrente real dos estados cresceu 3,2% ao ano na mediana, e ficou abaixo do ritmo necessário em 6 dos 27 estados. A demanda do cenário por pessoa de 15 a 59 anos seria 29% maior em 2040. Não projetamos receita: as conclusões são condicionais.
+- Na soma dos estados, 70% da despesa estadual em saúde de 2023 foi para assistência hospitalar e ambulatorial e 3% para atenção básica; a classificação por subfunção varia muito entre estados.
 - O resultado do RGPS passou de −1,0% do PIB (2014) para −2,8% (2023).
 
 **Inferência (preliminar, em revisão)**
