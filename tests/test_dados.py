@@ -61,6 +61,38 @@ def test_internacoes_do_painel_batem_com_a_tabela_por_faixa(painel):
     assert (junto["internacoes_total"] == junto["soma"]).all()
 
 
+def test_subfuncoes_somam_a_despesa_em_saude_do_painel(painel):
+    sub = ler("saude_subfuncao_uf_ano")
+    soma = sub.groupby(["cod_uf", "ano"])["desp_subfuncao_real"].sum().rename("soma").reset_index()
+    junto = painel.merge(soma, on=["cod_uf", "ano"], validate="one_to_one")
+    assert ((junto["soma"] / junto["desp_saude_real"] - 1).abs() < 1e-6).all()
+    assert (sub.groupby(["cod_uf", "ano"])["pct_desp_saude"].sum() - 100).abs().max() < 1e-3
+
+
+def test_gasto_sus_por_faixa_bate_com_as_internacoes():
+    sus = ler("gasto_sus_uf_ano_faixa")
+    faixa = ler("internacoes_uf_ano_faixa")
+    chave = ["cod_uf", "ano", "faixa_etaria"]
+    assert not sus.duplicated(chave).any()
+    assert len(sus) == 27 * 12 * sus["ano"].nunique()   # 27 UFs x 12 faixas em cada ano
+    junto = sus.merge(faixa[chave + ["valor_sih_real"]], on=chave, suffixes=("", "_ref"), validate="one_to_one")
+    assert len(junto) == len(sus)
+    assert (junto["valor_sih_real"] - junto["valor_sih_real_ref"]).abs().max() < 1
+    assert (sus.groupby(["cod_uf", "ano"])["pct_valor_sus"].sum() - 100).abs().max() < 1e-3
+    assert ler("cobertura_sia_ano")["pct_sia_identificado"].between(0, 100).all()
+
+
+def test_cenario_parte_do_valor_observado(painel):
+    """No ano-base o cenário tem de reproduzir o que foi observado; depois só a população muda."""
+    cen = ler("cenario_demografico_uf_ano")
+    assert not cen.duplicated(["cod_uf", "ano"]).any() and cen["ano"].min() == config.PAINEL_FIM
+    base = cen[cen["ano"] == config.PAINEL_FIM].merge(painel[painel["ano"] == config.PAINEL_FIM],
+                                                     on="cod_uf", suffixes=("", "_obs"), validate="one_to_one")
+    assert (base["internacoes_cenario"] - base["internacoes_total"]).abs().max() < 1
+    assert (base["internacoes_60_mais_cenario"] - base["internacoes_60_mais"]).abs().max() < 1
+    assert (cen["internacoes_60_mais_cenario"] <= cen["internacoes_cenario"]).all()
+
+
 def test_previdencia_e_serie_nacional_unica_por_ano():
     prev = ler("previdencia_brasil_ano")
     assert prev["ano"].is_unique and "cod_uf" not in prev.columns

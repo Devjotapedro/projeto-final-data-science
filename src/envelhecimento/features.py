@@ -84,6 +84,84 @@ def _saude_uf_ano(faixa: pd.DataFrame) -> pd.DataFrame:
     return s.reset_index()
 
 
+def construir_gasto_sus_faixa() -> tuple[pd.DataFrame, pd.DataFrame]:
+    """Valor pago pelo SUS por faixa etária: internações (SIH) + atendimento ambulatorial identificado (SIA).
+
+    É a única medida de gasto em saúde que as fontes permitem abrir por idade. Não é a despesa do
+    governo estadual (SICONFI), que não tem idade: é o valor aprovado pela tabela do SUS.
+    """
+    defl = _deflator_anual()
+    sih = _ler("sih_uf_ano_faixa.csv")[["cod_uf", "ano", "faixa_etaria", "valor_sih"]]
+    sia = _ler("sia_uf_ano_faixa.csv")
+    pop = _ler("populacao_uf_ano_faixa.csv")
+    sih = sih[sih["ano"].isin(sia["ano"].unique())]  # o SIA cobre menos anos que o SIH
+    t = sih.merge(sia, on=["cod_uf", "ano", "faixa_etaria"], how="outer", validate="one_to_one")
+    t = t.merge(pop, on=["cod_uf", "ano", "faixa_etaria"], how="left", validate="one_to_one")
+    t = t.merge(defl, on="ano", how="left", validate="many_to_one")
+    assert t[["valor_sih", "valor_sia", "populacao"]].notna().all().all(), "SIH, SIA e população não casam"
+    t["valor_sih_real"] = t["valor_sih"] * t["deflator"]
+    t["valor_sia_real"] = t["valor_sia"] * t["deflator"]
+    t["valor_sus_real"] = t["valor_sih_real"] + t["valor_sia_real"]
+    t["valor_sus_pc_real"] = t["valor_sus_real"] / t["populacao"]
+    t["pct_valor_sus"] = 100 * t["valor_sus_real"] / t.groupby(["cod_uf", "ano"])["valor_sus_real"].transform("sum")
+    t["idoso"] = t["faixa_etaria"].isin(config.FAIXAS_IDOSO)
+    t = config.UFS.merge(t, on="cod_uf").drop(columns=["deflator", "valor_sih", "valor_sia"])
+    t = t.sort_values(["cod_uf", "ano", "faixa_etaria"]).reset_index(drop=True)
+
+    cob = _ler("sia_cobertura_ano.csv").merge(defl, on="ano", how="left")
+    cob["valor_sia_total_real"] = cob["valor_sia_total"] * cob["deflator"]
+    cob["valor_sia_identificado_real"] = cob["valor_sia_identificado"] * cob["deflator"]
+    cob = cob[["ano", "valor_sia_total_real", "valor_sia_identificado_real", "pct_sia_identificado"]]
+    return t, cob
+
+
+def construir_cenario_demografico(gasto_sus: pd.DataFrame) -> pd.DataFrame:
+    """Cenário "só demografia": o que aconteceria com internações e valor pago pelo SUS se cada faixa
+    etária de cada UF mantivesse a taxa de config.PAINEL_FIM e só a população mudasse, como projeta o IBGE.
+
+    Não é previsão: isola o efeito da mudança de tamanho e de idade da população. Tecnologia, preços,
+    oferta de serviços e a própria saúde dos idosos mudam e ficam de fora.
+    """
+    base_ano = config.PAINEL_FIM
+    chave = ["cod_uf", "faixa_etaria"]
+    sih = _ler("sih_uf_ano_faixa.csv")
+    sih = sih.loc[sih["ano"] == base_ano, chave + ["internacoes"]]
+    base = gasto_sus.loc[gasto_sus["ano"] == base_ano, chave + ["valor_sus_real", "populacao"]]
+    base = base.merge(sih, on=chave, validate="one_to_one")
+    base["taxa_internacao"] = base["internacoes"] / base["populacao"]
+    base["valor_por_pessoa"] = base["valor_sus_real"] / base["populacao"]
+
+    pop = _ler("populacao_uf_ano_faixa.csv")
+    pop = pop[pop["ano"].between(base_ano, 2060)]
+    c = pop.merge(base[chave + ["taxa_internacao", "valor_por_pessoa"]], on=chave, validate="many_to_one")
+    c["internacoes_cenario"] = c["taxa_internacao"] * c["populacao"]
+    c["valor_sus_cenario_real"] = c["valor_por_pessoa"] * c["populacao"]
+    idoso = c["faixa_etaria"].isin(config.FAIXAS_IDOSO)
+    ativa = c["faixa_etaria"].isin(["15-19", "20-29", "30-39", "40-49", "50-59"])  # idade de trabalhar
+    saida = pd.DataFrame({
+        "pop_total": c.groupby(CHAVE)["populacao"].sum(),
+        "pop_15_59": c[ativa].groupby(CHAVE)["populacao"].sum(),
+        "pop_60_mais": c[idoso].groupby(CHAVE)["populacao"].sum(),
+        "internacoes_cenario": c.groupby(CHAVE)["internacoes_cenario"].sum(),
+        "internacoes_60_mais_cenario": c[idoso].groupby(CHAVE)["internacoes_cenario"].sum(),
+        "valor_sus_cenario_real": c.groupby(CHAVE)["valor_sus_cenario_real"].sum(),
+        "valor_sus_60_mais_cenario_real": c[idoso].groupby(CHAVE)["valor_sus_cenario_real"].sum(),
+    }).reset_index()
+    return config.UFS.merge(saida, on="cod_uf").sort_values(CHAVE).reset_index(drop=True)
+
+
+def construir_saude_subfuncao() -> pd.DataFrame:
+    """Composição da despesa estadual em saúde por subfunção (UF x ano x subfunção)."""
+    s = _ler("saude_subfuncao_uf_ano.csv").merge(_deflator_anual(), on="ano", how="left", validate="many_to_one")
+    pop = _ler("populacao_uf_ano.csv")[CHAVE + ["pop_total"]]
+    s = s.merge(pop, on=CHAVE, how="left", validate="many_to_one")
+    s["desp_subfuncao_real"] = s["desp_subfuncao"] * s["deflator"]
+    s["desp_subfuncao_pc_real"] = s["desp_subfuncao_real"] / s["pop_total"]
+    s["pct_desp_saude"] = 100 * s["desp_subfuncao_real"] / s.groupby(CHAVE)["desp_subfuncao_real"].transform("sum")
+    s = config.UFS.merge(s, on="cod_uf").drop(columns=["deflator", "desp_subfuncao", "pop_total"])
+    return s.sort_values(CHAVE + ["subfuncao"]).reset_index(drop=True)
+
+
 # ------------------------------------------------------------------ demografia
 def construir_demografia() -> tuple[pd.DataFrame, pd.DataFrame]:
     uf = indicadores_demograficos(_ler("populacao_uf_ano.csv"))
@@ -205,6 +283,9 @@ def construir() -> dict[str, pd.DataFrame]:
     painel = construir_painel(demografia_uf, faixa)
     perfil = construir_perfil(painel)
     previdencia = construir_previdencia(demografia_br)
+    gasto_sus, cobertura_sia = construir_gasto_sus_faixa()
+    subfuncoes = construir_saude_subfuncao()
+    cenario = construir_cenario_demografico(gasto_sus)
 
     saidas = {
         "painel_uf_ano": painel,
@@ -213,6 +294,10 @@ def construir() -> dict[str, pd.DataFrame]:
         "demografia_brasil_ano": demografia_br,
         "internacoes_uf_ano_faixa": faixa,
         "previdencia_brasil_ano": previdencia,
+        "gasto_sus_uf_ano_faixa": gasto_sus,
+        "cobertura_sia_ano": cobertura_sia,
+        "saude_subfuncao_uf_ano": subfuncoes,
+        "cenario_demografico_uf_ano": cenario,
     }
     for nome, tabela in saidas.items():
         salvar_csv(tabela, config.PROCESSADO / f"{nome}.csv")
