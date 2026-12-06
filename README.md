@@ -9,7 +9,7 @@ Prof. Dr. André Fonseca · Apresentação: 7 de dezembro de 2026
 |---|---|
 | João Pedro | Arquitetura do projeto, coleta e preparação dos dados; demografia e economia regional |
 | Lucas | Saúde (internações e gasto); inferência estatística (associação entre envelhecimento e gasto estadual em saúde) |
-| Danilo | Capacidade fiscal e previdência; agrupamento dos estados por perfil demográfico, econômico e fiscal |
+| Danilo | Capacidade fiscal e previdência; agrupamento dos estados por perfil demográfico, econômico e de gasto em saúde |
 
 ---
 
@@ -36,10 +36,10 @@ Pergunta inferencial principal: *entre as unidades da federação, a participaç
 | 2 · Dados | [`data/README.md`](data/README.md), [`docs/dicionario_de_dados.md`](docs/dicionario_de_dados.md) | ✅ |
 | 3 · Preparação | [`notebooks/01_dados_e_preparacao.ipynb`](notebooks/01_dados_e_preparacao.ipynb), [`docs/decisoes.md`](docs/decisoes.md), [`docs/relatorio_qualidade.md`](docs/relatorio_qualidade.md) | ✅ |
 | 4 · Exploração | [`notebooks/02_exploracao.ipynb`](notebooks/02_exploracao.ipynb) | 🟡 demografia e economia concluídas; saúde, fiscal e previdência com gráficos prontos e interpretação em andamento |
-| 5 · Método · 6 · Resultados | [`notebooks/03_inferencia.ipynb`](notebooks/03_inferencia.ipynb) | 🟡 estrutura e código prontos; decisões e interpretação em andamento |
-| (complementar) Agrupamento | [`notebooks/04_agrupamento.ipynb`](notebooks/04_agrupamento.ipynb) | 🟡 escopo aprovado pelo professor; estrutura e código prontos, decisões e interpretação em andamento |
+| 5 · Método · 6 · Resultados | [`notebooks/03_inferencia.ipynb`](notebooks/03_inferencia.ipynb) | ✅ estrutura, código, decisões e interpretação revisados (em conferência final do grupo) |
+| (complementar) Agrupamento | [`notebooks/04_agrupamento.ipynb`](notebooks/04_agrupamento.ipynb) | ✅ escopo aprovado pelo professor; `k = 4`, validação externa, PCA, mapa geográfico e interpretação concluídos |
 | 7 · Limitações | seção 8 | 🟡 |
-| 8 · Conclusão · 9 · Contribuições | seções 7 e 9 | ⬜ |
+| 8 · Conclusão · 9 · Contribuições | seções 7 e 9 | 🟡 |
 
 ## 3. Dados
 
@@ -56,6 +56,8 @@ Todas as fontes são oficiais e públicas, e foram coletadas por código.
 | Preços | IBGE – IPCA | correção monetária (reais de 2023) |
 | Previdência | Tesouro Nacional – Resultado do Tesouro Nacional | arrecadação e benefícios do RGPS, série **nacional** mensal desde 1997 |
 
+As tabelas derivadas em `data/processed/` consolidam o painel estadual, o perfil estadual por faixa etária (`perfil_uf_saude_etaria.csv`, média 2021–2023) e os cenários de saúde por faixa etária e UF (`cenario_gasto_saude_uf_ano.csv`).
+
 Endereço, data de acesso e *hash* de cada arquivo: [`data/raw/MANIFESTO.csv`](data/raw/MANIFESTO.csv).
 Definição, unidade, fonte, cálculo e limitações de cada variável: [`docs/dicionario_de_dados.md`](docs/dicionario_de_dados.md).
 
@@ -63,74 +65,65 @@ Definição, unidade, fonte, cálculo e limitações de cada variável: [`docs/d
 
 Pré-requisitos: [Git](https://git-scm.com) e [Docker Desktop](https://www.docker.com/products/docker-desktop/) (aberto).
 
-```bash
-git clone https://github.com/Devjotapedro/projeto-final-data-science.git
-cd projeto-final-data-science
+    git clone https://github.com/Devjotapedro/projeto-final-data-science.git
+    cd projeto-final-data-science
 
-# 1) refaz limpeza, indicadores, dicionário e relatório de qualidade a partir de data/raw (~1 min)
-docker compose run --rm pipeline
+    # 1) refaz limpeza, indicadores, dicionário e relatório de qualidade a partir de data/raw (~1 min)
+    docker compose run --rm pipeline
 
-# 2) confere as tabelas (chaves, cobertura, unidades, consistência)
-docker compose run --rm pipeline pytest
+    # 2) confere as tabelas (chaves, cobertura, unidades, consistência)
+    docker compose run --rm pipeline pytest
 
-# 3) abre os notebooks em http://localhost:8888
-docker compose up jupyter
-```
+    # 3) abre os notebooks em http://localhost:8888
+    docker compose up jupyter
 
 Os notebooks devem ser executados em ordem (`01` → `04`), com *Run → Run All Cells*.
 
 Para baixar os dados novamente das fontes oficiais (1 a 2 horas; os portais são lentos):
 
-```bash
-docker compose run --rm pipeline python -m envelhecimento.pipeline --coletar --forcar
-```
+    docker compose run --rm pipeline python -m envelhecimento.pipeline --coletar --forcar
 
 <details>
 <summary>Sem Docker</summary>
 
 Python 3.12:
 
-```bash
-python -m venv .venv && source .venv/bin/activate      # Windows: .venv\Scripts\activate
-pip install -r requirements.txt && pip install -e .
-python -m envelhecimento.pipeline
-pytest
-jupyter lab
-```
+    python -m venv .venv && source .venv/bin/activate      # Windows: .venv\Scripts\activate
+    pip install -r requirements.txt && pip install -e .
+    python -m envelhecimento.pipeline
+    pytest
+    jupyter lab
+
 </details>
 
 ## 5. Organização do repositório
 
-```
-├── README.md
-├── requirements.txt · pyproject.toml     dependências (versões fixadas)
-├── Dockerfile · docker-compose.yml       ambiente reproduzível
-├── data/
-│   ├── raw/          arquivos originais das fontes + MANIFESTO.csv
-│   ├── interim/      uma tabela limpa por fonte
-│   └── processed/    tabelas de análise + dicionário de dados
-├── src/envelhecimento/
-│   ├── config.py     recorte temporal, ano-base dos preços, definição de idoso
-│   ├── fontes/       um módulo por fonte: baixar() e limpar()
-│   ├── features.py   indicadores e montagem do painel
-│   ├── validacao.py  relatório de qualidade
-│   ├── dicionario.py definição de cada variável
-│   ├── graficos.py   estilo único dos gráficos
-│   └── pipeline.py   execução de ponta a ponta
-├── notebooks/        01 preparação · 02 exploração · 03 inferência · 04 agrupamento
-├── docs/             decisões, dicionário de dados, relatório de qualidade
-├── figures/          gráficos exportados para os slides
-├── slides/           apresentação
-└── tests/            testes automáticos das tabelas finais
-```
+    ├── README.md
+    ├── requirements.txt · pyproject.toml     dependências (versões fixadas)
+    ├── Dockerfile · docker-compose.yml       ambiente reproduzível
+    ├── data/
+    │   ├── raw/          arquivos originais das fontes + MANIFESTO.csv
+    │   ├── interim/      uma tabela limpa por fonte
+    │   └── processed/    tabelas de análise + dicionário de dados
+    ├── src/envelhecimento/
+    │   ├── config.py     recorte temporal, ano-base dos preços, definição de idoso
+    │   ├── fontes/       um módulo por fonte: baixar() e limpar()
+    │   ├── features.py   indicadores e montagem do painel
+    │   ├── validacao.py  relatório de qualidade
+    │   ├── dicionario.py definição de cada variável
+    │   ├── graficos.py   estilo único dos gráficos
+    │   └── pipeline.py   execução de ponta a ponta
+    ├── notebooks/        01 preparação · 02 exploração · 03 inferência · 04 agrupamento
+    ├── docs/             decisões, dicionário de dados, relatório de qualidade
+    ├── figures/          gráficos exportados para os slides
+    ├── slides/           apresentação
+    └── tests/            testes automáticos das tabelas finais
 
 Fluxo dos dados:
 
-```
-portais oficiais ──baixar()──▶ data/raw ──limpar()──▶ data/interim ──features──▶ data/processed ──▶ notebooks
-                                  │                                                   │
-                            MANIFESTO.csv                          dicionário · relatório de qualidade · testes
-```
+    portais oficiais ──baixar()──▶ data/raw ──limpar()──▶ data/interim ──features──▶ data/processed ──▶ notebooks
+                                      │                                                   │
+                                MANIFESTO.csv                          dicionário · relatório de qualidade · testes
 
 ## 6. Preparação dos dados – resumo
 
@@ -147,7 +140,7 @@ Decisões centrais (todas em [`docs/decisoes.md`](docs/decisoes.md)): idoso = 60
 
 ## 7. Principais resultados
 
-> **Situação: preliminares.** Os resultados descritivos de demografia e economia estão consolidados. Os de saúde, finanças e previdência e o resultado inferencial já foram calculados, mas ainda passam pela revisão e interpretação do grupo; os números podem ser reorganizados até a entrega.
+> **Situação: preliminares.** Os resultados descritivos de demografia e economia estão consolidados. Os de saúde, finanças e previdência, a inferência e o agrupamento exploratório já foram calculados e revisados, mas passam pela conferência final do grupo antes da apresentação.
 
 **Demografia (consolidado)**
 - A participação de pessoas de 60+ na população brasileira passou de 8,7% (2000) para 15,6% (2023); as projeções do IBGE indicam 24,3% em 2040 e 37,8% em 2070, com mais idosos que crianças a partir de 2029.
@@ -157,7 +150,7 @@ Decisões centrais (todas em [`docs/decisoes.md`](docs/decisoes.md)): idoso = 60
 **Saúde, finanças e previdência (preliminar, em revisão)**
 - Em 2023, a taxa de internação no SUS foi de 91 por mil na faixa de 60–69 anos e de 192 por mil aos 80+, contra 65 por mil aos 20–29.
 - Entre 2014 e 2023, a taxa de internação por idoso ficou praticamente estável (112 → 117 por mil), mas o número de internações de idosos cresceu 42%, acompanhando o crescimento de 37% da população idosa.
-- Somando internações e atendimento ambulatorial com paciente identificado, o SUS pagou em 2023 cerca de R$ 490 por pessoa de 60+ e R$ 129 por pessoa de 0 a 59 anos (3,8 vezes). Os idosos eram 15,6% da população e responderam por 41% desse valor (35% em 2014). A despesa dos governos estaduais não pode ser separada por idade.
+- Somando internações e atendimento ambulatorial com paciente identificado, o SUS pagou em 2023 cerca de 490 reais por pessoa de 60+ e 129 reais por pessoa de 0 a 59 anos (3,8 vezes). Os idosos eram 15,6% da população e responderam por 41% desse valor (35% em 2014). A despesa dos governos estaduais não pode ser separada por idade.
 - Entre 2014 e 2023, as internações de idosos cresceram 42%; a decomposição atribui 38,5 pontos ao aumento e ao envelhecimento da população idosa e 3,8 pontos à variação das taxas de internação. O efeito demográfico é o maior em 24 dos 27 estados.
 - Em um cenário em que cada faixa etária mantém a taxa de 2023 e só a população muda (projeções do IBGE), as internações de idosos seriam 71% maiores em 2040, com a população total 4% maior. É um cenário, não uma previsão.
 - Só pelo efeito da população, a demanda do cenário cresce 1,4% ao ano até 2040; entre 2014 e 2023, a receita corrente real dos estados cresceu 3,2% ao ano na mediana, e ficou abaixo do ritmo necessário em 6 dos 27 estados. A demanda do cenário por pessoa de 15 a 59 anos seria 29% maior em 2040. Não projetamos receita: as conclusões são condicionais.
@@ -167,6 +160,9 @@ Decisões centrais (todas em [`docs/decisoes.md`](docs/decisoes.md)): idoso = 60
 **Inferência (preliminar, em revisão)**
 - Entre as 27 UFs (média 2021–2023), a participação de idosos e a despesa estadual em saúde por habitante têm associação **negativa** (ρ de Spearman = −0,59; IC 95% por *bootstrap*: −0,86 a −0,20; p por permutação = 0,002). Os governos dos estados mais jovens — pequenos estados do Norte, com receita por habitante elevada — são os que mais gastam em saúde por habitante. A associação não deve ser lida como efeito do envelhecimento: trata-se de despesa do governo estadual, fortemente ligada à receita disponível (ρ = 0,76 entre receita e gasto por habitante).
 - Não se encontrou evidência de associação entre a participação de idosos e a taxa de internação de idosos (ρ = 0,14; IC 95%: −0,29 a 0,50).
+
+**Agrupamento exploratório – perfis estaduais em 6 dimensões etárias e de gasto (k = 4, complementar)**
+- Com `k = 4` (silhueta média de 0,29, concordância ARI de 0,68 com Ward e estabilidade *leave-one-out* de 0,91), as 27 UFs se dividem em quatro perfis na média 2021–2023: Grupo 1 (6 UFs mais jovens, menor gasto atual por idoso e forte aceleração projetada até 2040), Grupo 2 (2 polos atípicos — AM e DF — de alta intensidade financeira e de assistência farmacêutica), Grupo 3 (10 UFs em transição etária avançada com menor uso/gasto por idoso no recorte) e Grupo 4 (9 UFs mais envelhecidas e com maior demanda/cobertura assistencial).
 
 Figuras em [`figures/`](figures/); tabelas e código nos notebooks.
 
@@ -188,7 +184,7 @@ Figuras em [`figures/`](figures/); tabelas e código nos notebooks.
 | Integrante | Contribuições |
 |---|---|
 | João Pedro | Estrutura do repositório e ambiente; coleta automatizada das seis fontes; limpeza, integração e indicadores; dicionário de dados, relatório de qualidade e testes; notebook 01; exploração de demografia e economia |
-| Lucas | _a preencher_ |
-| Danilo | _a preencher_ |
+| Lucas | Análise de saúde (internações, valor pago pelo SUS por faixa etária e cenários/decomposição); notebook 03 (inferência estatística, testes complementares e visualização) |
+| Danilo | Análise fiscal e previdenciária; notebook 04 (agrupamento exploratório em 6 dimensões etárias/de gasto, validação k = 4, PCA, mapa geográfico e registro de decisões) |
 
 A divisão foi ajustada em relação à proposta inicial: a integração dos dados, prevista para Danilo, ficou com João Pedro; a inferência passou para Lucas, por ser a continuação da análise de saúde; e Danilo ficou com a capacidade fiscal, a previdência e o agrupamento. O ajuste está registrado aqui conforme pede o material da disciplina. Todos os integrantes revisam as definições, os resultados e as conclusões.

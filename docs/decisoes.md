@@ -72,7 +72,7 @@ O material da disciplina pede que mudanças de escopo sejam **justificadas e reg
 ### D20 · Receita: não projetamos; comparamos o ritmo necessário com o ritmo passado
 - **Decisão:** em vez de projetar a receita dos estados, calculamos (a) o crescimento anual da demanda no cenário demográfico até 2040 (“ritmo necessário”) e o comparamos com o crescimento real da receita corrente entre 2014 e 2023 (“ritmo passado”, pela tendência do período); e (b) a demanda do cenário por pessoa de 15 a 59 anos.
 - **Motivo:** não existe projeção oficial de arrecadação ou de PIB por UF; qualquer taxa escolhida seria hipótese sem base. A população em idade ativa, ao contrário, tem projeção oficial do IBGE.
-- **Consequência (limitações):** o ritmo necessário é um piso (só demografia; exclui preço e tecnologia); o passado inclui recessão e pandemia e não garante o futuro; comparam-se ritmos de grandezas diferentes (valor da tabela do SUS e receita do governo estadual); o SUS também é financiado por União e municípios. As conclusões são condicionais (“se o ritmo da última década se repetisse…”).
+- **Consequência (limitação):** o ritmo necessário é um piso (só demografia; exclui preço e tecnologia); o passado inclui recessão e pandemia e não garante o futuro; comparam-se ritmos de grandezas diferentes (valor da tabela do SUS e receita do governo estadual); o SUS também é financiado por União e municípios. As conclusões são condicionais (“se o ritmo da última década se repetisse…”).
 - **Casos frágeis:** DF (receita distorcida pelo salto de 2015–2016, caso C02) e RS (queda brusca da receita registrada em 2020, a conferir na DCA).
 - **Data / quem:** 05/12/2026, João Pedro.
 
@@ -81,6 +81,24 @@ O material da disciplina pede que mudanças de escopo sejam **justificadas e reg
 - **Motivo:** a pergunta principal fala do orçamento estadual; faltava base de teste para as afirmações sobre o uso do SUS pelos idosos, que até então eram só descritivas.
 - **Consequência (limitações):** os testes foram definidos depois da exploração e são **exploratórios**; a pergunta principal não muda. Em B, não rejeitar a hipótese nula não autoriza dizer que a taxa não mudou. C testa parcelas de uma decomposição contábil, que não prova causa. Em D, o valor por idoso pode refletir oferta de serviços, e não necessidade.
 - **Data / quem:** 05/12/2026, João Pedro. Interpretação a cargo de Lucas.
+
+### D22 · Confirmação da pergunta principal e nível de significância da inferência (notebook 03)
+- **Decisão:** confirmar como pergunta inferencial principal a associação transversal entre a proporção de idosos (`pct_60_mais`) e a despesa estadual em saúde por habitante (`desp_saude_pc_real`) nas 27 UFs (média 2021–2023), adotando nível de significância de **5%** (alfa = 0,05) antes da leitura dos p-valores, com correlação de Spearman, teste de permutação (10.000 reamostragens), intervalo de confiança de 95% por *bootstrap* e correção de Holm para os testes secundários.
+- **Motivo:** cumprir a regra da Trilha A de fixar a hipótese e o critério de decisão antes de examinar os resultados, além de evitar pseudorreplicação (usando n = 27 médias estaduais em vez de 270 linhas de painel) e controlar a inflação de erro tipo I nas comparações múltiplas.
+- **Consequência (limitação):** análise observacional transversal sobre 27 UFs (não estabelece relação causal nem acompanha dinâmica temporal dentro de cada estado).
+- **Data / quem:** 06/12/2026, Lucas.
+
+### D23 · Variáveis e exclusão de indicadores macroeconômicos/fiscais no agrupamento (notebook 04)
+- **Decisão:** substituir os antigos indicadores macroeconômicos e fiscais (`pib_pc_real`, `dependencia_transferencias_pct`, `divida_pct_rcl`) por **6 dimensões demográficas, assistenciais e de gasto por faixa etária** (`pct_60_mais`, `prop_80_nos_idosos`, `tx_internacao_60_mais`, `permanencia_media_60_mais`, `gasto_por_idoso_real`, `razao_gasto_idoso_nao_idoso`), padronizadas via `StandardScaler` (`perfil_uf_saude_etaria.csv`, média 2021–2023). Variáveis externas (`pct_gasto_idosos`, `gasto_saude_etaria_pc_real`, `gasto_af_idoso_pc_real`, `desp_saude_siconfi_pc_real`, `cresc_gasto_proj_2023_2040_pct`) ficam fora do treino e são usadas apenas para validação externa.
+- **Motivo:** alinhar o agrupamento ao recorte final do estudo (saúde por faixa etária e pressão demográfica), evitando redundância extrema entre variáveis de entrada (|rho| <= 0,85) e impedindo que variáveis em reais dominem taxas e percentuais na distância euclidiana.
+- **Consequência:** os grupos passam a refletir perfis de envelhecimento, utilização hospitalar e intensidade geracional de gasto em saúde, e não capacidade fiscal geral.
+- **Data / quem:** 06/12/2026, Danilo e Lucas.
+
+### D24 · Número de grupos (`k = 4`) e tratamento dos casos extremos no agrupamento (notebook 04)
+- **Decisão:** adotar **`k = 4`** no K-Means (mantendo todas as 27 UFs, inclusive o DF e o AM) e incluir projeção PCA 2D e mapa geográfico das UFs apenas como recursos visuais.
+- **Motivo:** na faixa avaliada (k = 2..7), `k = 4` obteve a maior silhueta média (**0,29**), elevou a concordância entre K-Means e o método hierárquico de Ward (ARI subiu de **0,46** em `k = 3` para **0,68** em `k = 4`) e aumentou a estabilidade *leave-one-out* (ARI médio de **0,86** para **0,91**, mínimo de **0,69**), dividindo os estados em blocos interpretáveis (`6`, `2`, `10` e `9` UFs) sem isolar nenhuma UF em grupo unitário (como ocorre em `k = 5`).
+- **Consequência (limitação):** a silhueta de `0,29` indica estrutura moderada (tendências contínuas, não fronteiras rígidas); o agrupamento permanece complemento exploratório descritivo (não é *ranking* normativo e não implica causalidade).
+- **Data / quem:** 06/12/2026, Danilo e Lucas.
 
 ## Preparação
 
@@ -142,7 +160,7 @@ Origem: `docs/relatorio_qualidade.md`, seções 6 e 7. Nenhum valor foi alterado
 - [x] Aprovação do professor para o agrupamento (D01) — confirmada em 01/12/2026.
 - [ ] Conferir na fonte os casos C02, C05 e C06 da tabela acima.
 - [ ] Conferir na DCA a queda da receita corrente do RS em 2020 (afeta a comparação da D20).
-- [ ] Confirmar (antes de ver os resultados finais) a pergunta inferencial principal e o nível de significância do notebook 03.
+- [x] Confirmar (antes de ver os resultados finais) a pergunta inferencial principal e o nível de significância do notebook 03 — registrado em D22.
 - [ ] (Opcional) Quantidade de contribuintes e de benefícios do RGPS (AEPS/BEPS), para a subpergunta 2.
 - [ ] (Opcional) Conferir a despesa em saúde de 2–3 UFs contra o SIOPS, para dimensionar a diferença de conceito (D05).
 - [ ] (Opcional) Índice de volume do PIB das Contas Regionais no lugar do IPCA (D09).
@@ -157,4 +175,3 @@ Origem: `docs/relatorio_qualidade.md`, seções 6 e 7. Nenhum valor foi alterado
 - **Motivo:**
 - **Consequência:**
 - **Data / quem:**
-```
