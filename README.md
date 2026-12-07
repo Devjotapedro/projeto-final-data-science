@@ -11,7 +11,7 @@ Prof. Dr. André Fonseca · Apresentação: 7 de dezembro de 2026
 | Lucas | Saúde (internações e gasto por idade); inferência estatística |
 | Danilo | Tabelas de gasto por faixa etária e cenário demográfico; agrupamento dos estados |
 
-**Para ver os resultados de uma vez:** abra [`slides/apresentacao.html`](slides/apresentacao.html) no navegador (página única, funciona sem internet).
+**Para ver os resultados de uma vez:** abra a apresentação final, [`slides/apresentacao_final.pdf`](slides/apresentacao_final.pdf).
 
 ---
 
@@ -48,7 +48,7 @@ Pergunta inferencial principal: *entre as unidades da federação, a participaç
 | (complementar) Agrupamento | [`notebooks/04_agrupamento.ipynb`](notebooks/04_agrupamento.ipynb) | ✅ escopo aprovado pelo professor |
 | 7 · Limitações | seção 8 | ✅ |
 | 8 · Conclusão · 9 · Contribuições | seções 7 e 9 | ✅ |
-| Apresentação | [`slides/apresentacao.html`](slides/apresentacao.html) | ✅ |
+| Apresentação | [`slides/apresentacao_final.pdf`](slides/apresentacao_final.pdf) | ✅ |
 
 ## 3. Dados
 
@@ -126,7 +126,7 @@ Python 3.12:
     ├── notebooks/        01 preparação · 02 exploração · 03 inferência · 04 agrupamento
     ├── docs/             decisões, dicionário de dados, relatório de qualidade
     ├── figures/          gráficos exportados pelos notebooks
-    ├── slides/           apresentação (página HTML única)
+    ├── slides/           apresentação final (PDF)
     └── tests/            testes automáticos das tabelas finais
 
 Fluxo dos dados:
@@ -155,7 +155,7 @@ Decisões centrais (todas em [`docs/decisoes.md`](docs/decisoes.md)), com o moti
 | Ambulatório | expandido pela cobertura do ano (D27) | só 56% a 70% do valor tem idade; sempre mostramos também o resultado sem expansão |
 | Medicamentos | **não** repartidos por idade (D28) | a regra de 71% para idosos não se sustenta frente ao dado medido (19% a 38% no SIA) |
 | Série | 2014–2025 (D26) | SIH e SIA completos; resultados sobre taxas mostrados com três anos finais |
-| Ausentes e extremos | não imputados; investigados, não removidos | ausências são estruturais; extremos documentados caso a caso |
+| Ausentes e extremos | única imputação: a idade no ambulatório (D27); extremos investigados, não removidos | as demais ausências são estruturais; extremos documentados caso a caso |
 
 ## 7. Principais resultados
 
@@ -203,7 +203,7 @@ Figuras em [`figures/`](figures/); tabelas e código nos notebooks.
 
 | Integrante | Contribuições |
 |---|---|
-| João Pedro | Estrutura do repositório e ambiente; coleta automatizada das fontes; limpeza, integração e indicadores; dicionário de dados, relatório de qualidade e testes; exploração de demografia; revisão final (conferência do gasto com medicamentos, sensibilidades, registro das decisões D25 a D29, página de apresentação) |
+| João Pedro | Estrutura do repositório e ambiente; coleta automatizada das fontes; limpeza, integração e indicadores; dicionário de dados, relatório de qualidade e testes; exploração de demografia; revisão final (conferência do gasto com medicamentos, sensibilidades, registro das decisões D25 a D29, apresentação final) |
 | Lucas | Análise de saúde (internações, gasto por faixa etária, decomposição); notebook 03 (inferência estatística, testes pareados e interpretações); interpretações dos notebooks 01, 02 e 04 |
 | Danilo | Tabelas de gasto por faixa etária e cenário demográfico (notebook 01); notebook 04 (agrupamento exploratório, validação, PCA e mapa) |
 

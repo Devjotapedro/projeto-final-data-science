@@ -1,8 +1,5 @@
 # Apresentação
 
-Apresentação final do projeto, em página única: [`apresentacao.html`](apresentacao.html).
+Apresentação final do projeto, usada em 7 de dezembro de 2026: [`apresentacao_final.pdf`](apresentacao_final.pdf).
 
-Abra o arquivo no navegador (dois cliques). Ele funciona sem internet e usa os gráficos de [`../figures/`](../figures/),
-que são gravados pelos próprios notebooks. A página segue os pontos pedidos para a apresentação:
-objetivo e pergunta, dados e coleta, preparação e decisões, as perguntas e respostas da análise, métodos,
-validação, conclusão, limitações e demonstração.
+Os gráficos dos slides vêm de [`../figures/`](../figures/), gravados pelos próprios notebooks.
