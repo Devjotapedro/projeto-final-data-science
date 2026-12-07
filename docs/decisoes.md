@@ -92,13 +92,45 @@ O material da disciplina pede que mudanças de escopo sejam **justificadas e reg
 - **Decisão:** substituir os antigos indicadores macroeconômicos e fiscais (`pib_pc_real`, `dependencia_transferencias_pct`, `divida_pct_rcl`) por **6 dimensões demográficas, assistenciais e de gasto por faixa etária** (`pct_60_mais`, `prop_80_nos_idosos`, `tx_internacao_60_mais`, `permanencia_media_60_mais`, `gasto_por_idoso_real`, `razao_gasto_idoso_nao_idoso`), padronizadas via `StandardScaler` (`perfil_uf_saude_etaria.csv`, média 2021–2023). Variáveis externas (`pct_gasto_idosos`, `gasto_saude_etaria_pc_real`, `gasto_af_idoso_pc_real`, `desp_saude_siconfi_pc_real`, `cresc_gasto_proj_2023_2040_pct`) ficam fora do treino e são usadas apenas para validação externa.
 - **Motivo:** alinhar o agrupamento ao recorte final do estudo (saúde por faixa etária e pressão demográfica), evitando redundância extrema entre variáveis de entrada (|rho| <= 0,85) e impedindo que variáveis em reais dominem taxas e percentuais na distância euclidiana.
 - **Consequência:** os grupos passam a refletir perfis de envelhecimento, utilização hospitalar e intensidade geracional de gasto em saúde, e não capacidade fiscal geral.
-- **Data / quem:** 06/12/2026, Danilo e Lucas.
+- **Data / quem:** 06/12/2026, Danilo e Lucas. **Revisada pela D29** (06/12/2026): saem `razao_gasto_idoso_nao_idoso` e o rateio farmacêutico; ficam 5 variáveis.
 
 ### D24 · Número de grupos (`k = 4`) e tratamento dos casos extremos no agrupamento (notebook 04)
 - **Decisão:** adotar **`k = 4`** no K-Means (mantendo todas as 27 UFs, inclusive o DF e o AM) e incluir projeção PCA 2D e mapa geográfico das UFs apenas como recursos visuais.
 - **Motivo:** na faixa avaliada (k = 2..7), `k = 4` obteve a maior silhueta média (**0,29**), elevou a concordância entre K-Means e o método hierárquico de Ward (ARI subiu de **0,46** em `k = 3` para **0,68** em `k = 4`) e aumentou a estabilidade *leave-one-out* (ARI médio de **0,86** para **0,91**, mínimo de **0,69**), dividindo os estados em blocos interpretáveis (`6`, `2`, `10` e `9` UFs) sem isolar nenhuma UF em grupo unitário (como ocorre em `k = 5`).
 - **Consequência (limitação):** a silhueta de `0,29` indica estrutura moderada (tendências contínuas, não fronteiras rígidas); o agrupamento permanece complemento exploratório descritivo (não é *ranking* normativo e não implica causalidade).
-- **Data / quem:** 06/12/2026, Danilo e Lucas.
+- **Data / quem:** 06/12/2026, Danilo e Lucas. **Revisada pela D29** (06/12/2026): com a saída do rateio farmacêutico (D28), a escolha passou a `k = 3`.
+
+### D25 · Mudança de escopo: do tripé saúde–previdência–fiscal para o gasto em saúde por idade
+- **Decisão:** a pergunta do projeto passa a ser *como o envelhecimento populacional afeta, e afetará, os gastos em saúde no Brasil?* Previdência (RGPS), PIB e capacidade fiscal dos estados saem das análises. Os notebooks `01` a `04` trabalham com o painel UF × ano × faixa etária (`gasto_saude_faixa_etaria_uf_ano.csv`).
+- **Motivo:** só na saúde foi possível medir o gasto **por faixa etária** (SIH e SIA têm a idade do paciente); previdência só existe como série nacional e as finanças estaduais não têm abertura por idade. Concentrar o trabalho permitiu aprofundar a pergunta em vez de tratar três temas de forma rasa.
+- **Consequência:** as subperguntas 2 (previdência) e 3 (capacidade fiscal) da proposta não são respondidas. O código e as tabelas dessas frentes (`painel_uf_ano.csv`, `previdencia_brasil_ano.csv`, D17, D20) permanecem no repositório como registro, mas não alimentam os notebooks. O agrupamento, aprovado pelo professor (D01), passa a descrever perfis de envelhecimento e uso do SUS (D23, D29).
+- **Data / quem:** 05–06/12/2026, grupo.
+
+### D26 · Série estendida até 2025
+- **Decisão:** o painel por faixa etária cobre 2014–2025 (12 anos), e não mais 2014–2023.
+- **Motivo:** SIH e SIA já têm 2024 e 2025 completos, e o recorte de 2023 era imposto pelo PIB estadual, que saiu do escopo (D25).
+- **Consequência (limitação):** a população de 2023 em diante é projeção do IBGE, o que afeta o denominador das taxas. Resultados sobre a variação das taxas dependem do ano final: a taxa de internação de idosos não muda de forma detectável até 2023 e sobe em 2024–2025. Os notebooks `02` e `03` mostram os três recortes (2019, 2023 e 2025).
+- **Data / quem:** 05/12/2026, Danilo.
+
+### D27 · Ambulatório (SIA) expandido pela cobertura do ano
+- **Decisão:** o valor ambulatorial com idade registrada é multiplicado por `100 / pct_sia_identificado` do ano (1,76 em 2014; 1,53 em 2023; 1,44 em 2025), gerando `valor_sia_est_real`.
+- **Motivo:** a parcela identificada sobe de 56% para 70% no período; sem a correção, a melhora do registro seria lida como aumento de gasto.
+- **Consequência (limitação):** supõe que a parcela sem idade (boletins consolidados, BPA-C) tem o mesmo perfil etário da identificada, o que não é verificável. Por isso os resultados principais são sempre acompanhados da versão sem expansão (`gasto_saude_faixa_id_real`): a razão de gasto idoso/não idoso é 3,86 com expansão e 3,80 sem (Brasil, 2023).
+- **Data / quem:** 05/12/2026, Danilo; sensibilidade acrescentada em 06/12/2026, João Pedro.
+
+### D28 · Despesa estadual com medicamentos não é repartida por idade
+- **Decisão:** a despesa dos governos estaduais na subfunção `10.303` (medicamentos e insumos) **não entra** no gasto por faixa etária. A medida principal é o **gasto assistencial**: `gasto_saude_faixa_real = valor_sih_real + valor_sia_est_real`. O rateio antes adotado (71% para 60+, parâmetro de usuários do Programa Farmácia Popular) é mantido apenas como análise de sensibilidade (`valor_af_est_real`, `gasto_saude_faixa_com_af_real`).
+- **Motivo:** conferimos o parâmetro com dado medido. No SIA/SUS, grupo de procedimento 06 (medicamentos dispensados com autorização individual, idade em 100% do valor), a fatia dos idosos é de 19,0% (2021), 25,6% (2022) e 37,5% (2023); entre as UFs, a mediana é 16,9% e nenhuma chega a 71%. Além disso, o parâmetro vem de um programa federal e conta usuários, não gasto, e a subfunção depende de como cada estado classifica a despesa (zero em RR, PA e AP).
+- **Consequência:** sem o rateio, AM e DF deixam de aparecer como extremos de gasto por idoso (no AM, 64% do valor vinha do rateio). O gasto por idoso em 2023 passa de R$ 796 para R$ 620 e a razão idoso/não idoso de 4,58 para 3,86. **Limitação:** o gasto por idade deixa de fora os medicamentos de compra centralizada; os registrados no SIA (R$ 1,0 bilhão em 2023) já estão no valor ambulatorial.
+- **Dado novo:** `data/raw/datasus_sia/sia_medicamentos_valor_aprovado_{2021,2022,2023}.html`, coletados em 06/12/2026 (ver MANIFESTO); limpeza em `fontes/sia.py`; conferência no notebook `01`, seção 4.2.
+- **Data / quem:** 06/12/2026, João Pedro, com revisão do grupo.
+
+### D29 · Revisão do agrupamento: 5 variáveis e `k = 3` (substitui parte de D23 e D24)
+- **Decisão:** o agrupamento usa 5 variáveis (`pct_60_mais`, `prop_80_nos_idosos`, `tx_internacao_60_mais`, `permanencia_media_60_mais`, `gasto_por_idoso_real`) e `k = 3`.
+- **Motivo:** (a) com a D28, `gasto_por_idoso_real` deixa de carregar o rateio farmacêutico, e o grupo formado só por AM e DF desaparece; (b) `razao_gasto_idoso_nao_idoso` é derivada do gasto por idoso (ρ = 0,59), duplicaria a dimensão financeira e é dominada por um estado com registro atípico (AP); (c) `k = 4` eleva a silhueta em 0,01 (0,29 contra 0,28) isolando uma UF em grupo unitário (RR).
+- **Validação:** silhueta 0,28; concordância K-Means × Ward (ARI) 0,59; estabilidade *leave-one-out* 0,94 (mínimo 0,56, sem RR). A partição é **idêntica** (ARI = 1,00) com a razão incluída, com o rateio farmacêutico e sem a expansão do SIA.
+- **Consequência (limitação):** estrutura moderada (tendências, não fronteiras rígidas); a concordância de 0,59 com Ward mostra que parte das UFs de fronteira muda de grupo conforme o método. Continua sendo complemento exploratório descritivo.
+- **Data / quem:** 06/12/2026, João Pedro, com revisão do grupo.
 
 ## Preparação
 
@@ -161,6 +193,9 @@ Origem: `docs/relatorio_qualidade.md`, seções 6 e 7. Nenhum valor foi alterado
 - [ ] Conferir na fonte os casos C02, C05 e C06 da tabela acima.
 - [ ] Conferir na DCA a queda da receita corrente do RS em 2020 (afeta a comparação da D20).
 - [x] Confirmar (antes de ver os resultados finais) a pergunta inferencial principal e o nível de significância do notebook 03 — registrado em D22.
+- [x] Registrar a mudança de escopo e as premissas do gasto por idade — D25 a D29.
+- [ ] (Depois da apresentação) Levar a montagem das tabelas por faixa etária do notebook 01 para `src/envelhecimento/features.py`.
+- [ ] (Depois da apresentação) Baixar os medicamentos do SIA (grupo 06) para todos os anos, para ter uma série medida de medicamentos por idade.
 - [ ] (Opcional) Quantidade de contribuintes e de benefícios do RGPS (AEPS/BEPS), para a subpergunta 2.
 - [ ] (Opcional) Conferir a despesa em saúde de 2–3 UFs contra o SIOPS, para dimensionar a diferença de conceito (D05).
 - [ ] (Opcional) Índice de volume do PIB das Contas Regionais no lugar do IPCA (D09).

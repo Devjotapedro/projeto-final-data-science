@@ -15,7 +15,7 @@ Os arquivos originais estão versionados aqui para que o projeto rode sem depend
 |---|---|---|---|
 | `ibge_populacao/` | IBGE – Projeções da População, **Revisão 2024** | população por idade simples, sexo, UF e ano (2000–2070) | [ftp.ibge.gov.br](https://ftp.ibge.gov.br/Projecao_da_Populacao/Projecao_da_Populacao_2024/) |
 | `datasus_sih/` | Ministério da Saúde – DATASUS, **SIH/SUS** (TABNET) | internações, valor, permanência e óbitos por UF de residência, faixa etária e ano (2008–2025) | [TABNET](http://tabnet.datasus.gov.br/cgi/deftohtm.exe?sih/cnv/nruf.def) |
-| `datasus_sia/` | Ministério da Saúde – DATASUS, **SIA/SUS** (TABNET) | valor aprovado da produção ambulatorial por UF de residência e faixa etária (2014–2025, um arquivo por semestre) | [TABNET](http://tabnet.datasus.gov.br/cgi/deftohtm.exe?sia/cnv/qbuf.def) |
+| `datasus_sia/` | Ministério da Saúde – DATASUS, **SIA/SUS** (TABNET) | valor aprovado da produção ambulatorial por UF de residência e faixa etária (2014–2025, um arquivo por semestre); e o mesmo recorte só para o grupo de procedimento 06 Medicamentos (2021–2023, um arquivo por ano) | [TABNET](http://tabnet.datasus.gov.br/cgi/deftohtm.exe?sia/cnv/qbuf.def) |
 | `siconfi/` | Tesouro Nacional – **SICONFI** (DCA Anexos I-C e I-E; RGF Anexo 02) | receitas, despesas por função e dívida dos governos estaduais (2014–2025) | [API SICONFI](https://apidatalake.tesouro.gov.br/docs/siconfi/) |
 | `ibge_pib/` | IBGE – Contas Regionais (SIDRA, tabela 5938) | PIB a preços correntes por UF (2002–2023) | [SIDRA](https://sidra.ibge.gov.br/tabela/5938) |
 | `bcb_pib/` | Banco Central – SGS, série 1207 | PIB anual do Brasil a preços correntes | [SGS](https://www3.bcb.gov.br/sgspub/) |
