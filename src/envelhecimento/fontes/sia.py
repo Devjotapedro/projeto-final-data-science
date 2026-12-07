@@ -62,6 +62,35 @@ def _consultar(ano: int, semestre: int) -> bytes:
     return r.content
 
 
+# --- Medicamentos (grupo de procedimento 06): parte do SIA que já vem com idade em 100% do valor.
+# Usada só para conferir, com dado medido, a fatia dos idosos no valor dos medicamentos (decisão D28).
+GRUPO_MEDICAMENTOS = "6"            # código da opção "06 Medicamentos" no formulário do TABNET
+MEDICAMENTOS_ANOS = config.PERFIL_ANOS
+
+
+def _arquivo_medicamentos(ano: int):
+    return PASTA / f"sia_medicamentos_valor_aprovado_{ano}.html"
+
+
+def _consultar_medicamentos(ano: int) -> bytes:
+    campos = [("Linha", "Unidade_da_Federação"), ("Coluna", "Faixa_etária"), ("Incremento", "Valor_aprovado")]
+    campos += [("Arquivos", f"qbuf{ano % 100:02d}{mes:02d}.dbf") for mes in range(1, 13)]
+    campos += [(f, GRUPO_MEDICAMENTOS if f == "SGrupo_procedimento" else "TODAS_AS_CATEGORIAS__") for f in _FILTROS]
+    campos += [("zeradas", "exibirlz"), ("formato", "prn"), ("mostre", "Mostra")]
+    corpo = urllib.parse.urlencode(campos, encoding="latin-1")
+    r = requisitar("POST", URL, data=corpo, timeout=240, tentativas=8, espera=20.0,
+                   headers={"Content-Type": "application/x-www-form-urlencoded"})
+    if b"<PRE>" not in r.content.upper():
+        raise RuntimeError(f"TABNET não devolveu tabela para os medicamentos do SIA em {ano}")
+    return r.content
+
+
+def _registrar_medicamentos(arq, ano: int) -> None:
+    if not ja_registrado(arq):
+        registrar(arq, FONTE, URL, f"conteúdo=Valor aprovado; linha=UF de residência; coluna=Faixa etária; "
+                                   f"filtro=Grupo procedimento 06 Medicamentos; período={ano} (12 meses)")
+
+
 def _registrar(arq, ano: int, semestre: int) -> None:
     if not ja_registrado(arq):
         registrar(arq, FONTE, URL, f"conteúdo=Valor aprovado; linha=UF de residência; coluna=Faixa etária; "
@@ -96,11 +125,23 @@ def baixar(forcar: bool = False) -> None:
             print(f"    {arq.name}", flush=True)
             time.sleep(1.0)
         print(f"  SIA {ano} ok")
+    for ano in MEDICAMENTOS_ANOS:
+        arq = _arquivo_medicamentos(ano)
+        if arq.exists() and not forcar:
+            _registrar_medicamentos(arq, ano)
+            continue
+        try:
+            arq.write_bytes(_consultar_medicamentos(ano))
+        except RuntimeError as erro:
+            print(f"  AVISO: medicamentos do SIA {ano} não baixados ({erro}).")
+            return
+        _registrar_medicamentos(arq, ano)
+        print(f"    {arq.name}", flush=True)
 
 
-def ler_tabela(ano: int, semestre: int) -> pd.DataFrame:
+def ler_tabela(ano: int, semestre: int | None = None, arquivo=None) -> pd.DataFrame:
     """Converte a página do TABNET em tabela longa. A linha "Ignorado/exterior" é mantida com cod_uf = 0."""
-    texto = _arquivo(ano, semestre).read_bytes().decode("latin-1")
+    texto = (arquivo or _arquivo(ano, semestre)).read_bytes().decode("latin-1")
     bloco = html.unescape(re.search(r"<PRE>(.*?)</PRE>", texto, flags=re.S | re.I).group(1))
     linhas = [l for l in bloco.splitlines() if l.strip().startswith('"')]
     tab = pd.read_csv(io.StringIO("\n".join(linhas)), sep=";", dtype=str)
@@ -148,4 +189,19 @@ def limpar() -> dict[str, pd.DataFrame]:
 
     salvar_csv(tab, config.INTERMEDIARIO / "sia_uf_ano_faixa.csv")
     salvar_csv(cobertura, config.INTERMEDIARIO / "sia_cobertura_ano.csv")
-    return {"sia": tab, "cobertura": cobertura}
+    saida = {"sia": tab, "cobertura": cobertura}
+
+    # --- medicamentos (grupo 06): valor por UF, ano e faixa etária, para conferir a fatia dos idosos
+    anos_med = [a for a in MEDICAMENTOS_ANOS if _arquivo_medicamentos(a).exists()]
+    if anos_med:
+        for a in anos_med:
+            _registrar_medicamentos(_arquivo_medicamentos(a), a)
+        med = pd.concat([ler_tabela(a, arquivo=_arquivo_medicamentos(a)) for a in anos_med], ignore_index=True)
+        med = med[med["cod_uf"].isin(config.CODIGOS_UF) & med["faixa_original"].isin(FAIXAS_SIA)].copy()
+        med["faixa_etaria"] = med["faixa_original"].map(FAIXAS_SIA)
+        med = (med.groupby(["cod_uf", "ano", "faixa_etaria"], as_index=False)["valor_sia"].sum()
+                  .rename(columns={"valor_sia": "valor_sia_medicamentos"}))
+        assert med.groupby("ano")["cod_uf"].nunique().eq(27).all(), "Faltam UFs nos medicamentos do SIA"
+        salvar_csv(med, config.INTERMEDIARIO / "sia_medicamentos_uf_ano_faixa.csv")
+        saida["medicamentos"] = med
+    return saida

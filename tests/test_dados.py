@@ -116,3 +116,55 @@ def test_todo_arquivo_bruto_esta_no_manifesto():
     em_disco = {p.relative_to(config.BRUTO).as_posix() for p in config.BRUTO.rglob("*")
                 if p.is_file() and p.name not in ("MANIFESTO.csv", "README.md")}
     assert em_disco == manifesto
+
+
+# ---------------------------------------------------------------- tabelas por faixa etária (notebook 01, decisões D25 a D28)
+FAIXAS_IDOSO = ["60-69", "70-79", "80+"]
+
+
+@pytest.fixture(scope="module")
+def gasto_faixa() -> pd.DataFrame:
+    return ler("gasto_saude_faixa_etaria_uf_ano")
+
+
+@pytest.fixture(scope="module")
+def perfil_etario() -> pd.DataFrame:
+    return ler("perfil_uf_saude_etaria")
+
+
+def test_painel_por_faixa_completo(gasto_faixa):
+    assert not gasto_faixa.duplicated(["cod_uf", "ano", "faixa_etaria"]).any()
+    assert len(gasto_faixa) == 27 * 12 * 12                      # 27 UFs x 2014-2025 x 12 faixas
+    assert set(gasto_faixa["cod_uf"]) == set(config.CODIGOS_UF)
+    assert sorted(gasto_faixa["ano"].unique()) == list(range(2014, 2026))
+    assert gasto_faixa["gasto_saude_faixa_real"].notna().all() and (gasto_faixa["gasto_saude_faixa_real"] > 0).all()
+
+
+def test_gasto_principal_nao_inclui_rateio_farmaceutico(gasto_faixa):
+    """D28: a medida principal é internações + ambulatório; o rateio de 71% fica só nas colunas de sensibilidade."""
+    g = gasto_faixa
+    assert (g["gasto_saude_faixa_real"] - g["valor_sih_real"] - g["valor_sia_est_real"]).abs().max() < 1e-3
+    assert (g["gasto_saude_faixa_com_af_real"] - g["gasto_saude_faixa_real"] - g["valor_af_est_real"]).abs().max() < 1e-3
+    assert (g["gasto_saude_faixa_id_real"] <= g["gasto_saude_faixa_real"] + 1e-6).all()   # sem expansão nunca é maior
+
+
+def test_perfil_etario_uma_linha_por_uf(perfil_etario):
+    assert len(perfil_etario) == 27 and perfil_etario["cod_uf"].is_unique
+    assert (perfil_etario["razao_gasto_idoso_nao_idoso"] > 1).all()      # idoso custa mais em todas as UFs
+    assert perfil_etario["pct_60_mais"].between(5, 25).all()
+
+
+def test_cenario_parte_do_valor_observado_em_2023(gasto_faixa):
+    cen = ler("cenario_gasto_saude_uf_ano")
+    assert len(cen) == 27 * 48 and not cen.duplicated(["cod_uf", "ano"]).any()        # 2023 a 2070
+    obs = gasto_faixa[gasto_faixa["ano"] == 2023].groupby("cod_uf")["gasto_saude_faixa_real"].sum()
+    ini = cen[cen["ano"] == 2023].set_index("cod_uf")["gasto_saude_cenario_real"]
+    assert ((ini - obs).abs() / obs).max() < 1e-9
+
+
+def test_medicamentos_sia_medidos_ficam_abaixo_da_regra_de_71():
+    """D28: no dado medido (SIA, grupo 06), a fatia dos idosos no valor dos medicamentos fica bem abaixo de 71%."""
+    med = pd.read_csv(config.INTERMEDIARIO / "sia_medicamentos_uf_ano_faixa.csv")
+    assert set(med["ano"]) == {2021, 2022, 2023} and med["cod_uf"].nunique() == 27
+    por_ano = med.assign(idoso=med["faixa_etaria"].isin(FAIXAS_IDOSO)).groupby(["ano", "idoso"])["valor_sia_medicamentos"].sum().unstack()
+    assert (100 * por_ano[True] / por_ano.sum(axis=1) < 50).all()
