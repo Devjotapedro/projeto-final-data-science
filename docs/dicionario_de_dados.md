@@ -194,3 +194,73 @@ Contas do RGPS e contexto demográfico. Série NACIONAL (não existe por UF).
 | `cresc_rgps_beneficios_real_pct` | Crescimento real dos benefícios do RGPS | % ao ano | Tesouro, Resultado do Tesouro Nacional | variação sobre o ano anterior | - |
 | `pos_reforma_2019` | Ano posterior à Reforma da Previdência (EC 103/2019) | verdadeiro/falso | - | ano >= 2020 | Marcador de contexto; os efeitos da reforma são graduais. |
 | `pandemia` | Ano de pandemia de COVID-19 | verdadeiro/falso | - | ano em {2020, 2021} | Marcador de contexto. |
+
+## `data/processed/gasto_sus_uf_ano_faixa.csv`
+
+Valor pago pelo SUS por UF de residência, ano e faixa etária: internações e ambulatório identificado.  
+**Cobertura:** 27 UFs x 2014-2025 x 12 faixas - **3,888 linhas, 13 colunas.**
+
+| Variável | Definição | Unidade | Fonte | Cálculo | Limitações |
+|---|---|---|---|---|---|
+| `cod_uf` | Código IBGE da unidade da federação | código (2 dígitos) | IBGE | - | - |
+| `sigla_uf` | Sigla da UF | texto | IBGE | - | - |
+| `nome_uf` | Nome da UF | texto | IBGE | - | - |
+| `regiao` | Grande região | texto | IBGE | - | - |
+| `ano` | Ano de referência | ano | - | - | No SIH é o ano de processamento; nas finanças, o exercício. |
+| `faixa_etaria` | Faixa etária (padrão 'Faixa Etária 1' do TABNET) | texto | DATASUS, SIH/SUS (TABNET, por residência) | - | Faixas decenais a partir dos 20 anos. |
+| `populacao` | População residente na faixa etária | pessoas | IBGE, Projeções da População (Rev. 2024) | soma das idades simples da faixa | Estimativa em 1º de julho. |
+| `valor_sih_real` | Valor total aprovado das internações | R$ de 2023 | DATASUS, SIH/SUS (TABNET, por residência) | valor total deflacionado pelo IPCA para reais de 2023 | Valor aprovado na tabela SUS, não o custo real; não é o gasto total com saúde. |
+| `valor_sia_real` | Valor aprovado da produção ambulatorial do SUS com paciente identificado | R$ de 2023 | DATASUS, SIA/SUS (TABNET, por residência) | valor aprovado deflacionado pelo IPCA para reais de 2023 | Ambulatório: só registros com paciente identificado (APAC e BPA-I); o boletim consolidado fica de fora. |
+| `valor_sus_real` | Valor pago pelo SUS: internações mais ambulatório identificado | R$ de 2023 | DATASUS, SIH/SUS (TABNET, por residência) + SIA/SUS | valor_sih_real + valor_sia_real | Ambulatório: só registros com paciente identificado (APAC e BPA-I); o boletim consolidado fica de fora. Valor aprovado na tabela SUS, não o custo real; não é o gasto total com saúde. |
+| `valor_sus_pc_real` | Valor pago pelo SUS por habitante da faixa etária | R$ de 2023 por hab. da faixa | DATASUS, SIH/SUS (TABNET, por residência) + SIA/SUS + IBGE | valor_sus_real / populacao | Ambulatório: só registros com paciente identificado (APAC e BPA-I); o boletim consolidado fica de fora. Não é o gasto total em saúde por pessoa. |
+| `pct_valor_sus` | Parcela do valor pago pelo SUS na UF e no ano que coube à faixa etária | % | DATASUS, SIH/SUS (TABNET, por residência) + SIA/SUS | 100 x valor_sus_real / soma das faixas | Ambulatório: só registros com paciente identificado (APAC e BPA-I); o boletim consolidado fica de fora. |
+| `idoso` | Indica se a faixa etária é de 60 anos ou mais | verdadeiro/falso | - | faixa em {60-69, 70-79, 80+} | - |
+
+## `data/processed/cobertura_sia_ano.csv`
+
+Quanto do valor ambulatorial do SUS tem UF e idade conhecidas, ano a ano.  
+**Cobertura:** Brasil x 2014-2025 - **12 linhas, 4 colunas.**
+
+| Variável | Definição | Unidade | Fonte | Cálculo | Limitações |
+|---|---|---|---|---|---|
+| `ano` | Ano de referência | ano | - | - | No SIH é o ano de processamento; nas finanças, o exercício. |
+| `valor_sia_total_real` | Valor ambulatorial total do SUS no país, com ou sem paciente identificado | R$ de 2023 | DATASUS, SIA/SUS (TABNET, por residência) | soma de todas as linhas e colunas, deflacionado pelo IPCA para reais de 2023 | Inclui o boletim consolidado (BPA-C), sem idade nem residência. |
+| `valor_sia_identificado_real` | Valor ambulatorial com UF de residência e idade conhecidas | R$ de 2023 | DATASUS, SIA/SUS (TABNET, por residência) | soma das 27 UFs e das faixas com idade, deflacionado pelo IPCA para reais de 2023 | É a parte que entra na análise por idade. |
+| `pct_sia_identificado` | Cobertura: parcela do valor ambulatorial que tem UF e idade | % | DATASUS, SIA/SUS (TABNET, por residência) | 100 x identificado / total | Varia entre anos; conferir antes de comparar períodos. |
+
+## `data/processed/saude_subfuncao_uf_ano.csv`
+
+Composição da despesa estadual em saúde por subfunção.  
+**Cobertura:** 27 UFs x 2014-2025 x até 7 subfunções - **1,939 linhas, 9 colunas.**
+
+| Variável | Definição | Unidade | Fonte | Cálculo | Limitações |
+|---|---|---|---|---|---|
+| `cod_uf` | Código IBGE da unidade da federação | código (2 dígitos) | IBGE | - | - |
+| `sigla_uf` | Sigla da UF | texto | IBGE | - | - |
+| `nome_uf` | Nome da UF | texto | IBGE | - | - |
+| `regiao` | Grande região | texto | IBGE | - | - |
+| `ano` | Ano de referência | ano | - | - | No SIH é o ano de processamento; nas finanças, o exercício. |
+| `subfuncao` | Subfunção da despesa em saúde (grupo de contas da função 10) | texto | Tesouro, SICONFI (DCA) Anexo I-E | agrupamento das contas 10.xxx | A classificação por subfunção varia entre estados (alguns lançam a folha em Administração geral) e mudou em 2018. |
+| `desp_subfuncao_real` | Despesa do governo estadual na subfunção | R$ de 2023 | Tesouro, SICONFI (DCA) Anexo I-E | despesa empenhada deflacionado pelo IPCA para reais de 2023 | Só o governo estadual (não soma municípios nem União). Despesa empenhada. A classificação por subfunção varia entre estados (alguns lançam a folha em Administração geral) e mudou em 2018. |
+| `desp_subfuncao_pc_real` | Despesa na subfunção por habitante | R$ de 2023 por hab. | Tesouro, SICONFI (DCA) | desp_subfuncao_real / pop_total | A classificação por subfunção varia entre estados (alguns lançam a folha em Administração geral) e mudou em 2018. |
+| `pct_desp_saude` | Parcela da despesa estadual em saúde que foi para a subfunção | % da função Saúde | Tesouro, SICONFI (DCA) | 100 x desp_subfuncao_real / soma das subfunções | A classificação por subfunção varia entre estados (alguns lançam a folha em Administração geral) e mudou em 2018. |
+
+## `data/processed/cenario_demografico_uf_ano.csv`
+
+Cenário 'só demografia': internações e valor pago pelo SUS se as taxas de 2023 se mantivessem e só a população mudasse.  
+**Cobertura:** 27 UFs x 2023-2060 - **1,026 linhas, 12 colunas.**
+
+| Variável | Definição | Unidade | Fonte | Cálculo | Limitações |
+|---|---|---|---|---|---|
+| `cod_uf` | Código IBGE da unidade da federação | código (2 dígitos) | IBGE | - | - |
+| `sigla_uf` | Sigla da UF | texto | IBGE | - | - |
+| `nome_uf` | Nome da UF | texto | IBGE | - | - |
+| `regiao` | Grande região | texto | IBGE | - | - |
+| `ano` | Ano de referência | ano | - | - | No SIH é o ano de processamento; nas finanças, o exercício. |
+| `pop_total` | População residente total | pessoas | IBGE, Projeções da População (Rev. 2024) | soma de todas as idades | Estimativa/projeção, não contagem. |
+| `pop_15_59` | População de 15 a 59 anos (idade ativa, coerente com idoso = 60+) | pessoas | IBGE, Projeções da População (Rev. 2024) | soma das idades 15-59 | - |
+| `pop_60_mais` | População de 60 anos ou mais (pessoas idosas) | pessoas | IBGE, Projeções da População (Rev. 2024) | soma das idades 60 a 90+ | - |
+| `internacoes_cenario` | Internações no cenário em que cada faixa etária mantém a taxa de 2023 | internações | DATASUS SIH/SUS + IBGE Projeções | taxa de internação de 2023 por UF e faixa x população projetada | Cenário, não previsão: só a população muda; taxas, preços, tecnologia e oferta de serviços ficam fixos. |
+| `internacoes_60_mais_cenario` | Idem, só pessoas de 60+ | internações | DATASUS SIH/SUS + IBGE Projeções | soma das faixas 60-69, 70-79 e 80+ | Cenário, não previsão: só a população muda; taxas, preços, tecnologia e oferta de serviços ficam fixos. |
+| `valor_sus_cenario_real` | Valor pago pelo SUS no cenário em que cada faixa etária mantém o valor por pessoa de 2023 | R$ de 2023 | DATASUS, SIH/SUS (TABNET, por residência) + SIA/SUS + IBGE | valor por pessoa de 2023 por UF e faixa x população projetada | Cenário, não previsão: só a população muda; taxas, preços, tecnologia e oferta de serviços ficam fixos. Ambulatório: só registros com paciente identificado (APAC e BPA-I); o boletim consolidado fica de fora. |
+| `valor_sus_60_mais_cenario_real` | Idem, só pessoas de 60+ | R$ de 2023 | DATASUS, SIH/SUS (TABNET, por residência) + SIA/SUS + IBGE | soma das faixas 60-69, 70-79 e 80+ | Cenário, não previsão: só a população muda; taxas, preços, tecnologia e oferta de serviços ficam fixos. |

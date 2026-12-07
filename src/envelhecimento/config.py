@@ -25,6 +25,7 @@ PAINEL_FIM = 2023
 
 # Anos pedidos a cada fonte (mais largos que o painel: sobram para contexto).
 SIH_ANOS = range(2008, 2026)       # SIH/SUS por local de residência começa em 2008
+SIA_ANOS = range(2014, 2026)       # SIA/SUS: do início do painel em diante (anos antigos travam no TABNET)
 SICONFI_ANOS = range(2014, 2026)   # DCA disponível na API a partir de 2014
 RGF_ANOS = range(2015, 2026)       # RGF disponível na API a partir de 2015
 

@@ -9,9 +9,9 @@ from __future__ import annotations
 import argparse
 
 from . import config, dicionario, features, validacao
-from .fontes import malha, pib, populacao, precos, rgps, siconfi, sih
+from .fontes import malha, pib, populacao, precos, rgps, sia, siconfi, sih
 
-FONTES = [populacao, precos, pib, sih, siconfi, rgps]
+FONTES = [populacao, precos, pib, sih, sia, siconfi, rgps]
 
 
 def main() -> None:

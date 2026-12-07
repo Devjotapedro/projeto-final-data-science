@@ -13,6 +13,10 @@ B = config.ANO_BASE_PRECOS
 IBGE_POP = "IBGE, Projeções da População (Rev. 2024)"
 SIH = "DATASUS, SIH/SUS (TABNET, por residência)"
 SIH_POP = "DATASUS SIH/SUS + IBGE Projeções"
+SIA = "DATASUS, SIA/SUS (TABNET, por residência)"
+L_SIA = "Ambulatório: só registros com paciente identificado (APAC e BPA-I); o boletim consolidado fica de fora."
+L_CEN = "Cenário, não previsão: só a população muda; taxas, preços, tecnologia e oferta de serviços ficam fixos."
+L_SUB ="A classificação por subfunção varia entre estados (alguns lançam a folha em Administração geral) e mudou em 2018."
 DCA = "Tesouro, SICONFI (DCA)"
 RGF = "Tesouro, SICONFI (RGF Anexo 02)"
 PIB = "IBGE, Contas Regionais (SIDRA 5938)"
@@ -74,6 +78,24 @@ VARIAVEIS = [
     ("permanencia_media_60_mais", "Duração média da internação de idosos", "dias", SIH, "dias de permanência 60+ / internacoes_60_mais", "-"),
     ("tx_mortalidade_hosp_60_mais", "Mortalidade hospitalar de idosos", "% das internações", SIH, "100 x óbitos 60+ / internacoes_60_mais", "-"),
     ("valor_sih_pc_real", "Valor aprovado de internações por habitante", f"R$ de {B} por hab.", SIH_POP, "valor_sih_real / pop_total", L_VALOR),
+    # ---- saúde: valor pago pelo SUS por idade (internações + ambulatório)
+    ("valor_sia_real", "Valor aprovado da produção ambulatorial do SUS com paciente identificado", f"R$ de {B}", SIA, f"valor aprovado {IPCA}", L_SIA),
+    ("valor_sus_real", "Valor pago pelo SUS: internações mais ambulatório identificado", f"R$ de {B}", SIH + " + SIA/SUS", "valor_sih_real + valor_sia_real", L_SIA + " " + L_VALOR),
+    ("valor_sus_pc_real", "Valor pago pelo SUS por habitante da faixa etária", f"R$ de {B} por hab. da faixa", SIH + " + SIA/SUS + IBGE", "valor_sus_real / populacao", L_SIA + " Não é o gasto total em saúde por pessoa."),
+    ("pct_valor_sus", "Parcela do valor pago pelo SUS na UF e no ano que coube à faixa etária", "%", SIH + " + SIA/SUS", "100 x valor_sus_real / soma das faixas", L_SIA),
+    ("valor_sia_total_real", "Valor ambulatorial total do SUS no país, com ou sem paciente identificado", f"R$ de {B}", SIA, f"soma de todas as linhas e colunas, {IPCA}", "Inclui o boletim consolidado (BPA-C), sem idade nem residência."),
+    ("valor_sia_identificado_real", "Valor ambulatorial com UF de residência e idade conhecidas", f"R$ de {B}", SIA, f"soma das 27 UFs e das faixas com idade, {IPCA}", "É a parte que entra na análise por idade."),
+    ("pct_sia_identificado", "Cobertura: parcela do valor ambulatorial que tem UF e idade", "%", SIA, "100 x identificado / total", "Varia entre anos; conferir antes de comparar períodos."),
+    # ---- cenário "só demografia"
+    ("internacoes_cenario", f"Internações no cenário em que cada faixa etária mantém a taxa de {config.PAINEL_FIM}", "internações", SIH_POP, f"taxa de internação de {config.PAINEL_FIM} por UF e faixa x população projetada", L_CEN),
+    ("internacoes_60_mais_cenario", "Idem, só pessoas de 60+", "internações", SIH_POP, "soma das faixas 60-69, 70-79 e 80+", L_CEN),
+    ("valor_sus_cenario_real", f"Valor pago pelo SUS no cenário em que cada faixa etária mantém o valor por pessoa de {config.PAINEL_FIM}", f"R$ de {B}", SIH + " + SIA/SUS + IBGE", f"valor por pessoa de {config.PAINEL_FIM} por UF e faixa x população projetada", L_CEN + " " + L_SIA),
+    ("valor_sus_60_mais_cenario_real", "Idem, só pessoas de 60+", f"R$ de {B}", SIH + " + SIA/SUS + IBGE", "soma das faixas 60-69, 70-79 e 80+", L_CEN),
+    # ---- saúde: composição da despesa estadual
+    ("subfuncao", "Subfunção da despesa em saúde (grupo de contas da função 10)", "texto", DCA + " Anexo I-E", "agrupamento das contas 10.xxx", L_SUB),
+    ("desp_subfuncao_real", "Despesa do governo estadual na subfunção", f"R$ de {B}", DCA + " Anexo I-E", f"despesa empenhada {IPCA}", L_GOV + " " + L_SUB),
+    ("desp_subfuncao_pc_real", "Despesa na subfunção por habitante", f"R$ de {B} por hab.", DCA, "desp_subfuncao_real / pop_total", L_SUB),
+    ("pct_desp_saude", "Parcela da despesa estadual em saúde que foi para a subfunção", "% da função Saúde", DCA, "100 x desp_subfuncao_real / soma das subfunções", L_SUB),
     # ---- economia
     ("pib_real", "Produto Interno Bruto da UF", f"R$ de {B}", PIB, f"PIB a preços correntes {IPCA}", L_PIB),
     ("pib_pc_real", "PIB por habitante", f"R$ de {B} por hab.", PIB + " + IBGE Projeções", "pib_real / pop_total", L_PIB),
@@ -121,6 +143,10 @@ TABELAS = {
     "demografia_brasil_ano": ("Estrutura etária do Brasil por ano, incluindo as projeções.", "Brasil x 2000-2070"),
     "internacoes_uf_ano_faixa": ("Internações do SUS por UF de residência, ano e faixa etária.", "27 UFs x 2008-2025 x 12 faixas"),
     "previdencia_brasil_ano": ("Contas do RGPS e contexto demográfico. Série NACIONAL (não existe por UF).", "Brasil x 1997-2025"),
+    "gasto_sus_uf_ano_faixa": ("Valor pago pelo SUS por UF de residência, ano e faixa etária: internações e ambulatório identificado.", "27 UFs x 2014-2025 x 12 faixas"),
+    "cobertura_sia_ano": ("Quanto do valor ambulatorial do SUS tem UF e idade conhecidas, ano a ano.", "Brasil x 2014-2025"),
+    "cenario_demografico_uf_ano": (f"Cenário 'só demografia': internações e valor pago pelo SUS se as taxas de {config.PAINEL_FIM} se mantivessem e só a população mudasse.", f"27 UFs x {config.PAINEL_FIM}-2060"),
+    "saude_subfuncao_uf_ano": ("Composição da despesa estadual em saúde por subfunção.", "27 UFs x 2014-2025 x até 7 subfunções"),
 }
 
 COLUNAS = ["variavel", "definicao", "unidade", "fonte", "calculo", "limitacoes"]

@@ -102,6 +102,38 @@ def _limpar_despesas() -> pd.DataFrame:
     return tab.rename_axis(columns=None).rename_axis(["cod_uf", "ano"]).reset_index()
 
 
+# subfunções da função 10 (Saúde): código da conta -> nome do grupo
+SUBFUNCOES_SAUDE = {
+    "10.301": "Atenção básica",
+    "10.302": "Assistência hospitalar e ambulatorial",
+    "10.303": "Suporte profilático e terapêutico",
+    "10.304": "Vigilância em saúde",
+    "10.305": "Vigilância em saúde",
+    "10.306": "Alimentação e nutrição",
+    "10.122": "Administração geral",
+}
+DEMAIS_SUBFUNCOES = "Demais subfunções"
+
+
+def _limpar_subfuncoes() -> pd.DataFrame:
+    """Em que o governo estadual gasta dentro da função Saúde (despesa empenhada, por subfunção)."""
+    bruto = _ler("dca_anexo_I-E_despesas_funcao")
+    # linhas da função 10 abaixo do total: "10.301 - Atenção Básica", ..., e o resíduo "FU10 - Demais Subfunções"
+    eh_sub = bruto["conta"].astype(str).str.match(r"^(10\.\d{3} |FU10 )")
+    sel = bruto[eh_sub & (bruto["coluna"] == "Despesas Empenhadas")].copy()
+    sel["subfuncao"] = sel["conta"].str[:6].map(SUBFUNCOES_SAUDE).fillna(DEMAIS_SUBFUNCOES)
+    tab = (sel.groupby(["cod_ibge", "exercicio", "subfuncao"], as_index=False)["valor"].sum()
+              .rename(columns={"cod_ibge": "cod_uf", "exercicio": "ano", "valor": "desp_subfuncao"}))
+
+    # conferência: as subfunções somam exatamente o total da função Saúde
+    total = bruto[(bruto["conta"] == "10 - Saúde") & (bruto["coluna"] == "Despesas Empenhadas")]
+    total = total.set_index(["cod_ibge", "exercicio"])["valor"]
+    soma = tab.groupby(["cod_uf", "ano"])["desp_subfuncao"].sum()
+    desvio = (soma / total.rename_axis(["cod_uf", "ano"]) - 1).abs().max()
+    assert desvio < 1e-6, f"Subfunções não somam o total da função Saúde (desvio {desvio:.4%})"
+    return tab
+
+
 def _limpar_divida() -> pd.DataFrame:
     bruto = _ler("rgf_anexo_02_divida")
     # Só o fechamento do ano (3º quadrimestre): é a posição de 31 de dezembro.
@@ -120,4 +152,6 @@ def limpar() -> dict[str, pd.DataFrame]:
     fiscal = fiscal.sort_values(["cod_uf", "ano"]).reset_index(drop=True)
     assert not fiscal.duplicated(["cod_uf", "ano"]).any()
     salvar_csv(fiscal, config.INTERMEDIARIO / "fiscal_uf_ano.csv")
-    return {"fiscal": fiscal}
+    subfuncoes = _limpar_subfuncoes()
+    salvar_csv(subfuncoes, config.INTERMEDIARIO / "saude_subfuncao_uf_ano.csv")
+    return {"fiscal": fiscal, "subfuncoes": subfuncoes}
