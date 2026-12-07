@@ -5,12 +5,14 @@ populacao,Pessoas,População residente estimada/projetada pelo IBGE (Revisão 2
 valor_sih_real,R$ de 2023,"Valor aprovado das internações hospitalares (SIH/SUS), deflacionado pelo IPCA."
 valor_sia_id_real,R$ de 2023,"Valor ambulatorial (SIA/SUS) com idade identificada (APAC/BPA-I), deflacionado."
 valor_sia_est_real,R$ de 2023,Valor ambulatorial expandido pelo inverso da cobertura anual (100 / pct_sia_identificado).
-valor_af_est_real,R$ de 2023,Despesa estadual com Suporte Profilático e Terapêutico (10.303) rateada (71% 60+ / 29% 0-59).
-gasto_saude_faixa_real,R$ de 2023,Gasto total estimado na faixa: valor_sih_real + valor_sia_est_real + valor_af_est_real.
-gasto_saude_faixa_pc_real,R$ de 2023/hab,Gasto total estimado per capita na faixa etária (gasto_saude_faixa_real / populacao).
-valor_sih_faixa_pc_real,R$ de 2023/hab,Gasto hospitalar SIH per capita na faixa etária.
-valor_sia_faixa_pc_real,R$ de 2023/hab,Gasto ambulatorial SIA expandido per capita na faixa etária.
-valor_af_faixa_pc_real,R$ de 2023/hab,Gasto farmacêutico rateado per capita na faixa etária.
+gasto_saude_faixa_real,R$ de 2023,Gasto assistencial do SUS na faixa (medida principal): valor_sih_real + valor_sia_est_real.
+gasto_saude_faixa_pc_real,R$ de 2023/hab,Gasto assistencial por habitante da faixa (gasto_saude_faixa_real / populacao).
+gasto_saude_faixa_id_real,R$ de 2023,SENSIBILIDADE: valor_sih_real + valor_sia_id_real (ambulatório sem expansão).
+valor_af_est_real,R$ de 2023,SENSIBILIDADE: despesa estadual na subfunção 10.303 repartida pela regra fixa de 71% para 60+ (não medida; ver D28).
+gasto_saude_faixa_com_af_real,R$ de 2023,SENSIBILIDADE: gasto_saude_faixa_real + valor_af_est_real.
+valor_sih_faixa_pc_real,R$ de 2023/hab,Valor das internações por habitante da faixa.
+valor_sia_faixa_pc_real,R$ de 2023/hab,Valor ambulatorial expandido por habitante da faixa.
+valor_af_faixa_pc_real,R$ de 2023/hab,SENSIBILIDADE: valor_af_est_real por habitante da faixa.
 tx_internacao_faixa,Internações/1.000,Taxa de internação hospitalar SUS por 1.000 habitantes da faixa.
 permanencia_media_faixa,Dias,Tempo médio de permanência hospitalar (dias_permanencia / internacoes).
 tx_mortalidade_hosp_faixa,%,Taxa de mortalidade hospitalar (100 * obitos_hospitalares / internacoes).

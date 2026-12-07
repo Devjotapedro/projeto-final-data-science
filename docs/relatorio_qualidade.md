@@ -12,7 +12,7 @@ O relatório **aponta** problemas; ele não corrige nem remove nada.
 | IBGE - Projeções da População (Revisão 2024) | 1 | 4.61 | 2026-12-01 02:10 |
 | IBGE - SIDRA tabela 1737 (IPCA, número-índice, dez/1993 = 100) | 1 | 0.17 | 2026-12-01 02:10 |
 | IBGE - SIDRA tabela 5938 (PIB a preços correntes por UF) | 1 | 0.17 | 2026-12-01 02:10 |
-| Ministério da Saúde - DATASUS, SIA/SUS (TABNET, produção ambulatorial por local de residência) | 24 | 0.26 | 2026-12-05 03:36 |
+| Ministério da Saúde - DATASUS, SIA/SUS (TABNET, produção ambulatorial por local de residência) | 27 | 0.29 | 2026-12-07 01:46 |
 | Ministério da Saúde - DATASUS, SIH/SUS (TABNET, morbidade hospitalar por local de residência) | 72 | 0.43 | 2026-12-01 03:11 |
 | Tesouro Nacional - Resultado do Tesouro Nacional (série histórica) | 1 | 4.34 | 2026-12-01 03:11 |
 | Tesouro Nacional - SICONFI (API de dados abertos) | 35 | 3.99 | 2026-12-01 02:54 |
@@ -34,6 +34,7 @@ Detalhe arquivo a arquivo (endereço, data e SHA-256): `data/raw/MANIFESTO.csv`.
 | rgps_mensal.csv | 358 | Brasil | 1997-2026 | ano + mes | 0 |
 | saude_subfuncao_uf_ano.csv | 1939 | 27 | 2014-2025 | cod_uf + ano | 1615 |
 | sia_cobertura_ano.csv | 12 | Brasil | 2014-2025 | ano | 0 |
+| sia_medicamentos_uf_ano_faixa.csv | 972 | 27 | 2021-2023 | cod_uf + ano + faixa_etaria | 0 |
 | sia_uf_ano_faixa.csv | 3888 | 27 | 2014-2025 | cod_uf + ano + faixa_etaria | 0 |
 | sih_uf_ano_faixa.csv | 5832 | 27 | 2008-2025 | cod_uf + ano + faixa_etaria | 0 |
 
